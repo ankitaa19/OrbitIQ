@@ -1,0 +1,73 @@
+{
+  "timestamp_utc": "2026-12-08T07:22:38.343074+00:00",
+  "provider_configured": "gemini",
+  "configured_model": "gemini-3.8-flash",
+  "sdk": "google-genai 2.34.0",
+  "environment_loaded_from": "backend/.env",
+  "gemini_key_configured": true,
+  "model_documented_supported": true,
+  "account_generation_access": "blocked: Google returned HTTP 403 stating Gemini API free tier is unavailable for this project; billing required",
+  "endpoint_test": {
+    "method": "POST",
+    "path": "/api/ask",
+    "question": "What is a geostationary orbit?",
+    "http_status": 502,
+    "provider_response_status": 403,
+    "status": "provider_entitlement_denied",
+    "answer": null,
+    "provider_returned_model": null,
+    "usage": null,
+    "citation_ids": [],
+    "citation_validity": "not applicable; no generated answer",
+    "endpoint_latency_ms": 1732.15,
+    "retrieval_evidence": [
+      {
+        "chunk_id": "orb-003",
+        "document_id": "nasa-launchpad-satellite-orbits",
+        "title": "NASA Launchpad: Satellite Orbits",
+        "source_url": "https://assets.science.nasa.gov/content/dam/science/cds/eclips/assets/documents/educator-guide-launchpad-satellite-orbits.pdf",
+        "score": 0.7379,
+        "chunk_text": "Low Earth orbit (LEO) generally extends from about 160 km to 2,000 km altitude. Geostationary orbit (GEO) is a circular equatorial orbit with a period equal to Earth's sidereal rotation, about 23 hours 56 minutes, at roughly 35,786 km altitude. A geostationary satellite appears fixed over one longitude. LEO satellites move quickly across the sky and often require constellations for continuous coverage."
+      },
+      {
+        "chunk_id": "orb-001",
+        "document_id": "nasa-orbits",
+        "title": "Orbits and gravity",
+        "source_url": "https://science.nasa.gov/solar-system/orbits-and-keplers-laws/",
+        "score": 0.6508,
+        "chunk_text": "An orbit is the curved path of an object around a planet, moon, or star under the influence of gravity. A satellite remains in orbit because its forward velocity carries it sideways while gravity continuously accelerates it toward Earth. It is continually falling around Earth rather than hovering without gravity. The balance between forward motion and gravitational acceleration determines the orbit."
+      },
+      {
+        "chunk_id": "nasa-planetary-orbits-001",
+        "document_id": "nasa-planetary-orbits",
+        "title": "Chapter 5: Planetary Orbits",
+        "source_url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+        "score": 0.4766,
+        "chunk_text": "Upon completion of this chapter you will be able to describe in general terms the characteristics of various types of planetary orbits. You will be able to describe the general concepts and advantages of geosynchronous orbits, polar orbits, walking orbits, Sun-synchronous orbits, and some requirements for achieving them.\n\nOrbital Parameters and Elements\n\nThe terms orbital period, periapsis, and apoapsis were introduced in Chapter 3.\n\nThe direction a spacecraft or other body travels in orbit can be direct, or\n\n, in which the spacecraft moves in the same direction as the planet rotates, or\n\n, going in a direction opposite the planet's rotation.\n\nis a term used to describe the locations of various points in an orbit. It is the angular distance of a point in an orbit past the point of periapsis, measured in degrees. For example, a spacecraft might cross a planet's equator at 10° true anomaly.\n\nare points where an orbit crosses a reference plane, such as the ecliptic or the celestial equator. As an orbiting body crosses the reference plane going north, the node is referred to as the\n\nThe reference plane to use in defining the ascending node will depend on what you're doing. If you wish to reference your spacecraft's motion to the body it's orbiting, you would use a plane local to that body: orbiting the Earth you'd use the celestial equator, an extension of the Earth's equatorial plane. Orbiting the Sun you would choose the ecliptic plane, orbiting and studying Venus it would make sense to use an extension of Venus's equatorial plane, etc.\n\nTo completely describe an orbit mathematically, six quantities must be calculated. These quantities are called orbital elements, or Keplerian elements, after\n\n, which together are the basic measurements of the size and shape of the"
+      },
+      {
+        "chunk_id": "nasa-reference-systems-001",
+        "document_id": "nasa-reference-systems",
+        "title": "Chapter 2: Reference Systems",
+        "source_url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter2-1/",
+        "score": 0.438,
+        "chunk_text": "Precession of Earth's Axis Over 26,000 Years\n\nUpon completion of this chapter you will be able to describe the system of terrestrial coordinates, the rotation of Earth, precession, nutation, and the revolution of Earth about the Sun. You will be able to describe how the locations of celestial objects are stated in the coordinate systems of the celestial sphere. You will be able to describe the use of epochs and various conventions of timekeeping.\n\nSpatial coordinates and timing conventions are adopted in order to consistently identify locations and motions of an observer, of natural objects in the solar system, and of spacecraft traversing interplanetary space or orbiting planets or other bodies. Without these conventions it would be impossible to navigate the solar system.\n\nA great circle is an imaginary circle on the surface of a sphere whose center is the center of the sphere. Great circles that pass through both the north and south poles are called meridians, or lines of\n\n. For any point on the surface of Earth a meridian can be defined.\n\nThe prime meridian, the starting point measuring the east-west locations of other meridians, marks the site of the old Royal Observatory in Greenwich, England. Longitude is expressed in degrees, minutes, and seconds of arc from 0 to 180 degrees eastward or westward from the prime meridian. For example, downtown Pasadena, California, is located at 118 degrees, 8 minutes, 41 seconds of arc west of the prime meridian: 118° 8' 41\" W.\n\nThe starting point for measuring north-south locations on Earth is the equator, a great circle which is everywhere equidistant from the poles. Circles in planes parallel to the equator define north-south measurements called parallels, or lines of\n\n. Latitude is expressed as an arc subtended between the"
+      },
+      {
+        "chunk_id": "nasa-gravity-mechanics-002",
+        "document_id": "nasa-gravity-mechanics",
+        "title": "Chapter 3: Gravity & Mechanics",
+        "source_url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter3-4/",
+        "score": 0.4331,
+        "chunk_text": "ast the south pole, and climb right back up to the same altitude from which it was fired, just like the cartoon shows. Its orbit is an ellipse.\n\nThis is basically how a spacecraft achieves orbit. It gets an initial boost from a rocket, and then simply falls for the rest of its orbital life. Modern spacecraft are more capable than cannonballs, and they have rocket thrusters that permit the occasional adjustment in orbit, as described below. Apart from any such rocket engine burns, they're just falling. Launched in 1958 and long silent, the\n\nSatellite is still falling around Earth.\n\nIn the third animation, you'll see that part of the orbit comes closer to Earth's surface than the rest of it does. This is called the\n\nof the orbit. The mountain represents the highest point in the orbit. That's called the\n\n. The altitude affects the time an orbit takes, called the orbit period. The period of the space shuttle's orbit, at say 200 kilometers, used to be about 90 minutes.\n\n, by the way, has an orbital period of 134.2 minutes, with its periapsis altitude of 654 km, and apoapsis altitude of 3,969 km.\n\nBasically all of space flight involves the following concept, whether orbiting a planet or travelling among the planets while orbiting the Sun.\n\nAs you watch the third cartoon's animation, imagine that the cannon has been packed with still more gunpowder, sending the cannonball out a little faster. With this extra energy, the cannonball would miss Earth's surface at periapsis by a greater margin, right?\n\nRight. By applying more energy at apoapsis, you have raised the periapsis altitude.\n\nA spacecraft's periapsis altitude can be raised by increasing the spacecraft's energy at apoapsis.\n\nThis can be accomplished by firing on-board rocket thrusters when at apoapsis.\n\nAnd of course, as"
+      }
+    ]
+  },
+  "other_requested_smoke_questions": {
+    "atmospheric_drag": "not attempted after account entitlement denial",
+    "earth_observation_climate": "not attempted after account entitlement denial",
+    "live_iss_position": "deterministic abstention covered by local API test; no provider call"
+  },
+  "billing_changed": false,
+  "generation_token_usage": null
+}

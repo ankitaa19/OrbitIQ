@@ -1,0 +1,92 @@
+{
+  "total_queries": 50,
+  "failed_at_top_5": 3,
+  "success_rate_top_5": 0.94,
+  "failed_queries": [
+    {
+      "domain": "Satellites and Spacecraft",
+      "query_id": "sat-08",
+      "question": "Why can a low Earth orbit spacecraft move out of view of an individual ground antenna?",
+      "expected": [
+        "nasa-tdrs"
+      ],
+      "retrieved_top_5": [
+        "nasa-scan",
+        "nasa-scan",
+        "nasa-scan",
+        "nasa-launchpad-satellite-orbits",
+        "nasa-spacecraft-telecom"
+      ],
+      "retrieved_top_10": [
+        "nasa-scan",
+        "nasa-scan",
+        "nasa-scan",
+        "nasa-launchpad-satellite-orbits",
+        "nasa-spacecraft-telecom",
+        "nasa-cruise",
+        "nasa-spacecraft-classification",
+        "nasa-tdrs",
+        "nasa-orbits",
+        "nasa-spacecraft-telecom"
+      ]
+    },
+    {
+      "domain": "Orbital Mechanics",
+      "query_id": "orb-03",
+      "question": "What do periapsis and apoapsis mean in an elliptical orbit?",
+      "expected": [
+        "nasa-gravity-mechanics"
+      ],
+      "retrieved_top_5": [
+        "nasa-planetary-orbits",
+        "nasa-planetary-orbits",
+        "nasa-orbits",
+        "nasa-orbits",
+        "nasa-orbits"
+      ],
+      "retrieved_top_10": [
+        "nasa-planetary-orbits",
+        "nasa-planetary-orbits",
+        "nasa-orbits",
+        "nasa-orbits",
+        "nasa-orbits",
+        "nasa-trajectories",
+        "nasa-trajectories",
+        "nasa-reference-systems",
+        "nasa-gravity-mechanics",
+        "nasa-planetary-systems"
+      ]
+    },
+    {
+      "domain": "Orbital Mechanics",
+      "query_id": "orb-09",
+      "question": "How does atmospheric drag cause orbital decay for low-orbit satellites?",
+      "expected": [
+        "nasa-gravity-mechanics"
+      ],
+      "retrieved_top_5": [
+        "nasa-orbits",
+        "esa-space-debris",
+        "nasa-orbits",
+        "nasa-launchpad-satellite-orbits",
+        "nasa-atmosphere"
+      ],
+      "retrieved_top_10": [
+        "nasa-orbits",
+        "esa-space-debris",
+        "nasa-orbits",
+        "nasa-launchpad-satellite-orbits",
+        "nasa-atmosphere",
+        "nasa-atmosphere",
+        "nasa-trajectories",
+        "nasa-gravity-mechanics",
+        "nasa-spacecraft-classification",
+        "nasa-gravity-mechanics"
+      ]
+    }
+  ],
+  "expected_document_availability": {
+    "nasa-tdrs": 2,
+    "nasa-gravity-mechanics": 5
+  }
+}

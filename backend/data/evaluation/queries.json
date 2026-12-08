@@ -1,0 +1,21 @@
+{
+  "judgment_provenance":"Author-curated relevance labels for a demonstration set; not independently or human-panel verified.",
+  "splits": {
+    "development": [
+      {"query_id":"d1","query":"Why do satellites stay in orbit?","relevant_chunk_ids":["orb-001"]},
+      {"query_id":"d2","query":"How can a spacecraft keep moving around Earth without falling?","relevant_chunk_ids":["orb-001"]},
+      {"query_id":"d3","query":"Explain the difference between LEO and GEO.","relevant_chunk_ids":["orb-003"]}
+    ],
+    "validation": [
+      {"query_id":"v1","query":"How does orbital altitude affect orbital speed?","relevant_chunk_ids":["orb-002"]},
+      {"query_id":"v2","query":"What causes an object in orbit to move faster near periapsis?","relevant_chunk_ids":["kepler"]},
+      {"query_id":"v3","query":"What spacecraft systems provide power and control orientation?","relevant_chunk_ids":["sat-components"]}
+    ],
+    "test": [
+      {"query_id":"t1","query":"How are satellites used to monitor floods and crops?","relevant_chunk_ids":["earth-observation"]},
+      {"query_id":"t2","query":"How does GPS calculate a receiver location?","relevant_chunk_ids":["gps"]},
+      {"query_id":"t3","query":"What are the risks of space junk?","relevant_chunk_ids":["esa-debris"]},
+      {"query_id":"t4","query":"Can you provide a satellite's exact live location?","relevant_chunk_ids":[],"expected_abstention":true}
+    ]
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "description": "Production-engine retrieval ablations evaluated on isolated dev, validation, and held-out test splits.",
+  "ablations": {
+    "method_comparison": {
+      "development": {
+        "tfidf": {
+          "hit_at_k": 0.9667,
+          "latency_mean_ms": 1.733,
+          "latency_median_ms": 0.601,
+          "queries": 30
+        },
+        "dense": {
+          "hit_at_k": 0.9667,
+          "latency_mean_ms": 66.481,
+          "latency_median_ms": 7.154,
+          "queries": 30
+        },
+        "hybrid": {
+          "hit_at_k": 1.0,
+          "latency_mean_ms": 8.087,
+          "latency_median_ms": 7.786,
+          "queries": 30
+        }
+      },
+      "validation": {
+        "tfidf": {
+          "hit_at_k": 0.7,
+          "latency_mean_ms": 1.274,
+          "latency_median_ms": 0.617,
+          "queries": 10
+        },
+        "dense": {
+          "hit_at_k": 0.9,
+          "latency_mean_ms": 7.862,
+          "latency_median_ms": 7.081,
+          "queries": 10
+        },
+        "hybrid": {
+          "hit_at_k": 0.8,
+          "latency_mean_ms": 8.029,
+          "latency_median_ms": 7.624,
+          "queries": 10
+        }
+      },
+      "test": {
+        "tfidf": {
+          "hit_at_k": 0.4,
+          "latency_mean_ms": 0.649,
+          "latency_median_ms": 0.594,
+          "queries": 10
+        },
+        "dense": {
+          "hit_at_k": 0.6,
+          "latency_mean_ms": 7.684,
+          "latency_median_ms": 7.234,
+          "queries": 10
+        },
+        "hybrid": {
+          "hit_at_k": 0.5,
+          "latency_mean_ms": 8.035,
+          "latency_median_ms": 7.84,
+          "queries": 10
+        }
+      }
+    },
+    "top_k_dense": {
+      "development": {
+        "1": {
+          "hit_at_k": 0.7,
+          "latency_mean_ms": 8.151,
+          "latency_median_ms": 8.214,
+          "queries": 30
+        },
+        "3": {
+          "hit_at_k": 0.9,
+          "latency_mean_ms": 7.632,
+          "latency_median_ms": 7.629,
+          "queries": 30
+        },
+        "5": {
+          "hit_at_k": 0.9667,
+          "latency_mean_ms": 7.828,
+          "latency_median_ms": 7.405,
+          "queries": 30
+        },
+        "10": {
+          "hit_at_k": 1.0,
+          "latency_mean_ms": 11.631,
+          "latency_median_ms": 8.469,
+          "queries": 30
+        },
+        "20": {
+          "hit_at_k": 1.0,
+          "latency_mean_ms": 7.773,
+          "latency_median_ms": 7.347,
+          "queries": 30
+        }
+      },
+      "validation": {
+        "1": {
+          "hit_at_k": 0.7,
+          "latency_mean_ms": 7.305,
+          "latency_median_ms": 7.121,
+          "queries": 10
+        },
+        "3": {
+          "hit_at_k": 0.8,
+          "latency_mean_ms": 7.142,
+          "latency_median_ms": 6.959,
+          "queries": 10
+        },
+        "5": {
+          "hit_at_k": 0.9,
+          "latency_mean_ms": 7.146,
+          "latency_median_ms": 7.129,
+          "queries": 10
+        },
+        "10": {
+          "hit_at_k": 1.0,
+          "latency_mean_ms": 6.951,
+          "latency_median_ms": 6.77,
+          "queries": 10
+        },
+        "20": {
+          "hit_at_k": 1.0,
+          "latency_mean_ms": 7.234,
+          "latency_median_ms": 7.117,
+          "queries": 10
+        }
+      },
+      "test": {
+        "1": {
+          "hit_at_k": 0.5,
+          "latency_mean_ms": 7.373,
+          "latency_median_ms": 7.031,
+          "queries": 10
+        },
+        "3": {
+          "hit_at_k": 0.5,
+          "latency_mean_ms": 7.681,
+          "latency_median_ms": 7.644,
+          "queries": 10
+        },
+        "5": {
+          "hit_at_k": 0.6,
+          "latency_mean_ms": 6.972,
+          "latency_median_ms": 6.966,
+          "queries": 10
+        },
+        "10": {
+          "hit_at_k": 0.7,
+          "latency_mean_ms": 7.203,
+          "latency_median_ms": 7.119,
+          "queries": 10
+        },
+        "20": {
+          "hit_at_k": 0.9,
+          "latency_mean_ms": 7.439,
+          "latency_median_ms": 7.154,
+          "queries": 10
+        }
+      }
+    },
+    "deduplication_dense": {
+      "development": {
+        "with_document_dedup_hit_at_10": 1.0,
+        "without_document_dedup_hit_at_10": 1.0
+      },
+      "validation": {
+        "with_document_dedup_hit_at_10": 1.0,
+        "without_document_dedup_hit_at_10": 1.0
+      },
+      "test": {
+        "with_document_dedup_hit_at_10": 0.7,
+        "without_document_dedup_hit_at_10": 0.7
+      }
+    },
+    "test_policy": "Test was evaluated after method selection, not used to tune RRF or top-k."
+  }
+}

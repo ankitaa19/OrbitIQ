@@ -1,0 +1,26 @@
+{
+  "total_questions": 16,
+  "total_generated_responses": 80,
+  "strategies_evaluated": [
+    "basic",
+    "citation",
+    "grounded",
+    "role",
+    "uncertainty"
+  ],
+  "citation_statistics": {
+    "total_citation_ids": 92,
+    "total_valid": 71,
+    "total_invalid": 21
+  },
+  "evaluation_framework": {
+    "evidence_score": "1-5: How well does the answer use the provided evidence?",
+    "grounding_score": "1-5: Are claims supported by cited sources?",
+    "correctness_score": "1-5: Is the scientific content factually correct?",
+    "completeness_score": "1-5: Does the answer fully address the question?",
+    "clarity_score": "1-5: Is the answer clear and well-structured?",
+    "unsupported_claims": "List any claims not supported by evidence",
+    "abstention_appropriate": "Yes/No: If abstained, was it appropriate?",
+    "notes": "Any additional observations"
+  }
+}

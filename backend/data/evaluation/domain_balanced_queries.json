@@ -1,0 +1,66 @@
+{
+  "description": "Fifty manually authored retrieval checks, ten for each Phase 3 knowledge domain. Expected document IDs are source-level relevance judgments, not independently or panel validated.",
+  "top_k": 5,
+  "domains": {
+    "Satellites and Spacecraft": [
+      {"query_id":"sat-01","question":"What system relays communications between the ISS in low Earth orbit and NASA ground stations?","expected_document_ids":["nasa-tdrs"]},
+      {"query_id":"sat-02","question":"How do NASA spacecraft exchange commands and science data with Earth?","expected_document_ids":["nasa-scan"]},
+      {"query_id":"sat-03","question":"What is the operational difference between a planetary flyby and an orbiter?","expected_document_ids":["nasa-spacecraft-classification"]},
+      {"query_id":"sat-04","question":"How does a sample-return spacecraft differ from a rover mission?","expected_document_ids":["nasa-spacecraft-classification"]},
+      {"query_id":"sat-05","question":"What is the difference between active and passive remote sensing instruments?","expected_document_ids":["nasa-science-instruments"]},
+      {"query_id":"sat-06","question":"How do navigation teams estimate a spacecraft trajectory and decide whether to correct it?","expected_document_ids":["nasa-spacecraft-navigation"]},
+      {"query_id":"sat-07","question":"Explain uplink, downlink, and crosslink in spacecraft telecommunications.","expected_document_ids":["nasa-spacecraft-telecom"]},
+      {"query_id":"sat-08","question":"Why can a low Earth orbit spacecraft move out of view of an individual ground antenna?","expected_document_ids":["nasa-tdrs"]},
+      {"query_id":"sat-09","question":"How can a spectrometer measure information that is not visible in a normal spacecraft image?","expected_document_ids":["nasa-science-instruments"]},
+      {"query_id":"sat-10","question":"What spacecraft onboard systems manage electrical power, thermal control, and attitude?","expected_document_ids":["nasa-satellite"]}
+    ],
+    "Orbital Mechanics": [
+      {"query_id":"orb-01","question":"Which of Kepler's laws relates orbital period to the size of an orbit?","expected_document_ids":["nasa-orbits"]},
+      {"query_id":"orb-02","question":"Why does a geostationary satellite stay above approximately one longitude?","expected_document_ids":["nasa-launchpad-satellite-orbits"]},
+      {"query_id":"orb-03","question":"What do periapsis and apoapsis mean in an elliptical orbit?","expected_document_ids":["nasa-gravity-mechanics"]},
+      {"query_id":"orb-04","question":"How can a spacecraft burn at apoapsis to raise its periapsis?","expected_document_ids":["nasa-gravity-mechanics"]},
+      {"query_id":"orb-05","question":"How does a Hohmann transfer move a spacecraft between two orbits?","expected_document_ids":["nasa-trajectories"]},
+      {"query_id":"orb-06","question":"How can a planet's gravity assist change a spacecraft's heliocentric velocity?","expected_document_ids":["nasa-trajectories"]},
+      {"query_id":"orb-07","question":"How is a geostationary orbit different from a geosynchronous orbit?","expected_document_ids":["nasa-planetary-orbits"]},
+      {"query_id":"orb-08","question":"What does orbital inclination describe, and how does it affect ground coverage?","expected_document_ids":["nasa-planetary-orbits"]},
+      {"query_id":"orb-09","question":"How does atmospheric drag cause orbital decay for low-orbit satellites?","expected_document_ids":["nasa-gravity-mechanics"]},
+      {"query_id":"orb-10","question":"Why do navigation teams define Earth-fixed and inertial reference systems?","expected_document_ids":["nasa-reference-systems"]}
+    ],
+    "Space Missions and Exploration": [
+      {"query_id":"mis-01","question":"What activities are included in mission inception before detailed spacecraft design?","expected_document_ids":["nasa-mission-inception"]},
+      {"query_id":"mis-02","question":"What happens to a spacecraft during the cruise phase of a mission?","expected_document_ids":["nasa-cruise"]},
+      {"query_id":"mis-03","question":"Why do flight teams monitor spacecraft telemetry and perform checkout after launch?","expected_document_ids":["nasa-cruise"]},
+      {"query_id":"mis-04","question":"Why does a rocket carry oxidizer instead of taking oxygen from the air?","expected_document_ids":["nasa-launch"]},
+      {"query_id":"mis-05","question":"Why do interplanetary missions use launch windows tied to planetary alignment?","expected_document_ids":["nasa-launch"]},
+      {"query_id":"mis-06","question":"What is Europa Clipper trying to determine about Europa's environment?","expected_document_ids":["nasa-europa-clipper"]},
+      {"query_id":"mis-07","question":"Why will Europa Clipper orbit Jupiter and make multiple close passes by Europa?","expected_document_ids":["nasa-europa-clipper"]},
+      {"query_id":"mis-08","question":"How do Artemis science plans combine human exploration and robotic systems?","expected_document_ids":["nasa-artemis-science"]},
+      {"query_id":"mis-09","question":"How does mission feasibility analysis inform whether a proposed mission can meet its science goals?","expected_document_ids":["nasa-mission-inception"]},
+      {"query_id":"mis-10","question":"What operations prepare a spacecraft and its instruments for a target encounter during cruise?","expected_document_ids":["nasa-cruise"]}
+    ],
+    "Earth Observation and Space Applications": [
+      {"query_id":"ear-01","question":"What does remote sensing mean for observing Earth from a satellite?","expected_document_ids":["nasa-earth-remote-sensing"]},
+      {"query_id":"ear-02","question":"How do radar and optical satellite sensors differ?","expected_document_ids":["nasa-earth-remote-sensing"]},
+      {"query_id":"ear-03","question":"How can satellite observations help monitor crop water use and irrigation needs?","expected_document_ids":["nasa-earth-now-dashboard"]},
+      {"query_id":"ear-04","question":"Which Earth system measurements are made by NASA Earth science missions?","expected_document_ids":["nasa-earth-science-missions"]},
+      {"query_id":"ear-05","question":"What atmospheric gases, aerosols, and processes does NASA study?","expected_document_ids":["nasa-atmosphere"]},
+      {"query_id":"ear-06","question":"What is NASA's Earth System Observatory designed to measure with complementary missions?","expected_document_ids":["nasa-earth-system-observatory"]},
+      {"query_id":"ear-07","question":"How do satellite precipitation and water-cycle observations help Earth scientists?","expected_document_ids":["nasa-earth-science-missions"]},
+      {"query_id":"ear-08","question":"Why combine satellite measurements with aircraft, ships, and ground observations?","expected_document_ids":["nasa-earth-science-missions"]},
+      {"query_id":"ear-09","question":"How can near-real-time Earth observations help people monitor floods, fires, or other hazards?","expected_document_ids":["nasa-earth-now-dashboard"]},
+      {"query_id":"ear-10","question":"How can measurements of aerosols and clouds contribute to climate and air quality research?","expected_document_ids":["nasa-atmosphere"]}
+    ],
+    "Space Environment and Astronomy": [
+      {"query_id":"env-01","question":"What particles make up the solar wind?","expected_document_ids":["noaa-solar-wind"]},
+      {"query_id":"env-02","question":"What is a geomagnetic storm and how does it disturb Earth's magnetosphere?","expected_document_ids":["noaa-geomagnetic-storms"]},
+      {"query_id":"env-03","question":"How can a coronal mass ejection transfer energy into Earth's magnetic environment?","expected_document_ids":["noaa-geomagnetic-storms"]},
+      {"query_id":"env-04","question":"What is Earth's magnetosphere and how does it interact with solar material?","expected_document_ids":["nasa-magnetosphere"]},
+      {"query_id":"env-05","question":"How does the solar wind compress the dayside and stretch the nightside magnetosphere?","expected_document_ids":["nasa-magnetosphere"]},
+      {"query_id":"env-06","question":"What is the difference between a solar flare and a coronal mass ejection?","expected_document_ids":["nasa-solar-storms"]},
+      {"query_id":"env-07","question":"How can solar activity create radiation hazards for orbiting satellites?","expected_document_ids":["nasa-solar-storms"]},
+      {"query_id":"env-08","question":"What is the difference between a meteoroid, a meteor, and a meteorite?","expected_document_ids":["nasa-asteroids-comets"]},
+      {"query_id":"env-09","question":"What is an exoplanet and where does it orbit?","expected_document_ids":["nasa-exoplanets"]},
+      {"query_id":"env-10","question":"How does the transit method detect an exoplanet and estimate its size?","expected_document_ids":["nasa-exoplanets"]}
+    ]
+  }
+}

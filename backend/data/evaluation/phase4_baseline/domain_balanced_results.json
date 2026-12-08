@@ -1,0 +1,1394 @@
+{
+  "description": "Fifty manually authored retrieval checks, ten for each Phase 3 knowledge domain. Expected document IDs are source-level relevance judgments, not independently or panel validated.",
+  "method": "actual /api/search dense endpoint",
+  "cutoffs": [
+    5,
+    10
+  ],
+  "domains": {
+    "Satellites and Spacecraft": {
+      "query_count": 10,
+      "queries": [
+        {
+          "query_id": "sat-01",
+          "question": "What system relays communications between the ISS in low Earth orbit and NASA ground stations?",
+          "expected_document_ids": [
+            "nasa-tdrs"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-tdrs",
+            "nasa-scan",
+            "nasa-spacecraft-telecom",
+            "nasa-spacecraft-classification",
+            "nasa-spacecraft-telecom",
+            "nasa-scan",
+            "nasa-tdrs",
+            "nasa-spacecraft-telecom",
+            "nasa-scan",
+            "nasa-scan"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-tdrs"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-tdrs"
+          ]
+        },
+        {
+          "query_id": "sat-02",
+          "question": "How do NASA spacecraft exchange commands and science data with Earth?",
+          "expected_document_ids": [
+            "nasa-scan"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-spacecraft-classification",
+            "nasa-science-instruments",
+            "nasa-scan",
+            "nasa-atmosphere",
+            "nasa-scan",
+            "nasa-earth-science-missions",
+            "nasa-earth-now-dashboard",
+            "nasa-scan",
+            "nasa-atmosphere",
+            "nasa-earthdata"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-scan"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-scan"
+          ]
+        },
+        {
+          "query_id": "sat-03",
+          "question": "What is the operational difference between a planetary flyby and an orbiter?",
+          "expected_document_ids": [
+            "nasa-spacecraft-classification"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-spacecraft-classification",
+            "nasa-cruise",
+            "nasa-planetary-systems",
+            "nasa-orbits",
+            "nasa-planetary-orbits",
+            "nasa-spacecraft-classification",
+            "nasa-trajectories",
+            "nasa-spacecraft-classification",
+            "nasa-orbits",
+            "nasa-trajectories"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-spacecraft-classification"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-spacecraft-classification"
+          ]
+        },
+        {
+          "query_id": "sat-04",
+          "question": "How does a sample-return spacecraft differ from a rover mission?",
+          "expected_document_ids": [
+            "nasa-spacecraft-classification"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-perseverance",
+            "nasa-spacecraft-classification",
+            "nasa-science-instruments",
+            "nasa-spacecraft-classification",
+            "nasa-spacecraft-classification",
+            "nasa-spacecraft-classification",
+            "nasa-science-instruments",
+            "nasa-perseverance",
+            "nasa-spacecraft-navigation",
+            "nasa-science-instruments"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-spacecraft-classification"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-spacecraft-classification"
+          ]
+        },
+        {
+          "query_id": "sat-05",
+          "question": "What is the difference between active and passive remote sensing instruments?",
+          "expected_document_ids": [
+            "nasa-science-instruments"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-scan",
+            "nasa-earth-remote-sensing",
+            "nasa-scan",
+            "nasa-science-instruments",
+            "nasa-earth-remote-sensing",
+            "nasa-earth-remote-sensing",
+            "nasa-earthdata",
+            "nasa-science-instruments",
+            "nasa-earth-remote-sensing",
+            "nasa-science-instruments"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-science-instruments"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-science-instruments"
+          ]
+        },
+        {
+          "query_id": "sat-06",
+          "question": "How do navigation teams estimate a spacecraft trajectory and decide whether to correct it?",
+          "expected_document_ids": [
+            "nasa-spacecraft-navigation"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-spacecraft-navigation",
+            "nasa-spacecraft-navigation",
+            "nasa-spacecraft-navigation",
+            "nasa-spacecraft-navigation",
+            "nasa-spacecraft-navigation",
+            "nasa-cruise",
+            "nasa-spacecraft-navigation",
+            "nasa-spacecraft-navigation",
+            "nasa-spacecraft-navigation",
+            "nasa-spacecraft-navigation"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-spacecraft-navigation"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-spacecraft-navigation"
+          ]
+        },
+        {
+          "query_id": "sat-07",
+          "question": "Explain uplink, downlink, and crosslink in spacecraft telecommunications.",
+          "expected_document_ids": [
+            "nasa-spacecraft-telecom"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-spacecraft-telecom",
+            "nasa-spacecraft-telecom",
+            "nasa-spacecraft-telecom",
+            "nasa-spacecraft-telecom",
+            "nasa-spacecraft-telecom",
+            "nasa-spacecraft-telecom",
+            "nasa-spacecraft-telecom",
+            "nasa-spacecraft-telecom",
+            "nasa-spacecraft-telecom",
+            "nasa-spacecraft-telecom"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-spacecraft-telecom"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-spacecraft-telecom"
+          ]
+        },
+        {
+          "query_id": "sat-08",
+          "question": "Why can a low Earth orbit spacecraft move out of view of an individual ground antenna?",
+          "expected_document_ids": [
+            "nasa-tdrs"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-scan",
+            "nasa-scan",
+            "nasa-scan",
+            "nasa-launchpad-satellite-orbits",
+            "nasa-spacecraft-telecom",
+            "nasa-cruise",
+            "nasa-spacecraft-classification",
+            "nasa-tdrs",
+            "nasa-orbits",
+            "nasa-spacecraft-telecom"
+          ],
+          "hit_at_5": false,
+          "matched_expected_document_ids_at_5": [],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-tdrs"
+          ]
+        },
+        {
+          "query_id": "sat-09",
+          "question": "How can a spectrometer measure information that is not visible in a normal spacecraft image?",
+          "expected_document_ids": [
+            "nasa-science-instruments"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-science-instruments",
+            "nasa-earth-remote-sensing",
+            "nasa-science-instruments",
+            "nasa-science-instruments",
+            "nasa-science-instruments",
+            "nasa-earth-remote-sensing",
+            "nasa-science-instruments",
+            "nasa-science-instruments",
+            "nasa-earth-remote-sensing",
+            "nasa-science-instruments"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-science-instruments"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-science-instruments"
+          ]
+        },
+        {
+          "query_id": "sat-10",
+          "question": "What spacecraft onboard systems manage electrical power, thermal control, and attitude?",
+          "expected_document_ids": [
+            "nasa-satellite"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-satellite",
+            "nasa-voyager-spacecraft",
+            "nasa-science-instruments",
+            "nasa-spacecraft-classification",
+            "nasa-launch",
+            "nasa-spacecraft-classification",
+            "nasa-earth-science-missions",
+            "nasa-spacecraft-classification",
+            "nasa-spacecraft-navigation",
+            "nasa-scan"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-satellite"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-satellite"
+          ]
+        }
+      ],
+      "hit_at_5_count": 9,
+      "hit_at_10_count": 10
+    },
+    "Orbital Mechanics": {
+      "query_count": 10,
+      "queries": [
+        {
+          "query_id": "orb-01",
+          "question": "Which of Kepler's laws relates orbital period to the size of an orbit?",
+          "expected_document_ids": [
+            "nasa-orbits"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-orbits",
+            "nasa-orbits",
+            "nasa-planetary-orbits",
+            "nasa-orbits",
+            "nasa-planetary-orbits",
+            "nasa-launchpad-satellite-orbits",
+            "nasa-reference-systems",
+            "nasa-reference-systems",
+            "nasa-reference-systems",
+            "nasa-planetary-systems"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-orbits"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-orbits"
+          ]
+        },
+        {
+          "query_id": "orb-02",
+          "question": "Why does a geostationary satellite stay above approximately one longitude?",
+          "expected_document_ids": [
+            "nasa-launchpad-satellite-orbits"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-launchpad-satellite-orbits",
+            "gps-basics",
+            "nasa-reference-systems",
+            "nasa-orbits",
+            "nasa-tdrs",
+            "nasa-tdrs",
+            "nasa-earth-remote-sensing",
+            "nasa-gravity-mechanics",
+            "nasa-reference-systems",
+            "nasa-scan"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-launchpad-satellite-orbits"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-launchpad-satellite-orbits"
+          ]
+        },
+        {
+          "query_id": "orb-03",
+          "question": "What do periapsis and apoapsis mean in an elliptical orbit?",
+          "expected_document_ids": [
+            "nasa-gravity-mechanics"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-planetary-orbits",
+            "nasa-planetary-orbits",
+            "nasa-orbits",
+            "nasa-orbits",
+            "nasa-orbits",
+            "nasa-trajectories",
+            "nasa-trajectories",
+            "nasa-reference-systems",
+            "nasa-gravity-mechanics",
+            "nasa-planetary-systems"
+          ],
+          "hit_at_5": false,
+          "matched_expected_document_ids_at_5": [],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-gravity-mechanics"
+          ]
+        },
+        {
+          "query_id": "orb-04",
+          "question": "How can a spacecraft burn at apoapsis to raise its periapsis?",
+          "expected_document_ids": [
+            "nasa-gravity-mechanics"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-trajectories",
+            "nasa-gravity-mechanics",
+            "nasa-trajectories",
+            "nasa-planetary-orbits",
+            "nasa-gravity-mechanics",
+            "nasa-gravity-mechanics",
+            "nasa-planetary-orbits",
+            "nasa-spacecraft-navigation",
+            "nasa-trajectories",
+            "nasa-spacecraft-classification"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-gravity-mechanics"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-gravity-mechanics"
+          ]
+        },
+        {
+          "query_id": "orb-05",
+          "question": "How does a Hohmann transfer move a spacecraft between two orbits?",
+          "expected_document_ids": [
+            "nasa-trajectories"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-trajectories",
+            "nasa-trajectories",
+            "nasa-orbits",
+            "nasa-spacecraft-navigation",
+            "nasa-trajectories",
+            "nasa-spacecraft-navigation",
+            "nasa-launch",
+            "nasa-spacecraft-classification",
+            "nasa-trajectories",
+            "nasa-trajectories"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-trajectories"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-trajectories"
+          ]
+        },
+        {
+          "query_id": "orb-06",
+          "question": "How can a planet's gravity assist change a spacecraft's heliocentric velocity?",
+          "expected_document_ids": [
+            "nasa-trajectories"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-trajectories",
+            "nasa-trajectories",
+            "nasa-trajectories",
+            "nasa-trajectories",
+            "nasa-trajectories",
+            "nasa-spacecraft-navigation",
+            "nasa-spacecraft-classification",
+            "nasa-orbits",
+            "nasa-trajectories",
+            "nasa-spacecraft-navigation"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-trajectories"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-trajectories"
+          ]
+        },
+        {
+          "query_id": "orb-07",
+          "question": "How is a geostationary orbit different from a geosynchronous orbit?",
+          "expected_document_ids": [
+            "nasa-planetary-orbits"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-launchpad-satellite-orbits",
+            "nasa-orbits",
+            "nasa-planetary-orbits",
+            "nasa-orbits",
+            "nasa-gravity-mechanics",
+            "nasa-launch",
+            "nasa-launch",
+            "nasa-tdrs",
+            "nasa-launch",
+            "nasa-tdrs"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-planetary-orbits"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-planetary-orbits"
+          ]
+        },
+        {
+          "query_id": "orb-08",
+          "question": "What does orbital inclination describe, and how does it affect ground coverage?",
+          "expected_document_ids": [
+            "nasa-planetary-orbits"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-planetary-orbits",
+            "nasa-planetary-orbits",
+            "nasa-orbits",
+            "nasa-orbits",
+            "noaa-solar-wind",
+            "nasa-launchpad-satellite-orbits",
+            "nasa-orbits",
+            "nasa-launch",
+            "nasa-reference-systems",
+            "nasa-earthdata"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-planetary-orbits"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-planetary-orbits"
+          ]
+        },
+        {
+          "query_id": "orb-09",
+          "question": "How does atmospheric drag cause orbital decay for low-orbit satellites?",
+          "expected_document_ids": [
+            "nasa-gravity-mechanics"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-orbits",
+            "esa-space-debris",
+            "nasa-orbits",
+            "nasa-launchpad-satellite-orbits",
+            "nasa-atmosphere",
+            "nasa-atmosphere",
+            "nasa-trajectories",
+            "nasa-gravity-mechanics",
+            "nasa-spacecraft-classification",
+            "nasa-gravity-mechanics"
+          ],
+          "hit_at_5": false,
+          "matched_expected_document_ids_at_5": [],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-gravity-mechanics"
+          ]
+        },
+        {
+          "query_id": "orb-10",
+          "question": "Why do navigation teams define Earth-fixed and inertial reference systems?",
+          "expected_document_ids": [
+            "nasa-reference-systems"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-reference-systems",
+            "nasa-reference-systems",
+            "nasa-spacecraft-navigation",
+            "nasa-spacecraft-navigation",
+            "nasa-spacecraft-navigation",
+            "nasa-spacecraft-navigation",
+            "nasa-spacecraft-navigation",
+            "nasa-earthdata",
+            "nasa-spacecraft-navigation",
+            "gps-basics"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-reference-systems"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-reference-systems"
+          ]
+        }
+      ],
+      "hit_at_5_count": 8,
+      "hit_at_10_count": 10
+    },
+    "Space Missions and Exploration": {
+      "query_count": 10,
+      "queries": [
+        {
+          "query_id": "mis-01",
+          "question": "What activities are included in mission inception before detailed spacecraft design?",
+          "expected_document_ids": [
+            "nasa-mission-inception"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-mission-inception",
+            "nasa-mission-inception",
+            "nasa-spacecraft-navigation",
+            "nasa-mission-inception",
+            "nasa-launch",
+            "nasa-cruise",
+            "nasa-cruise",
+            "nasa-spacecraft-navigation",
+            "nasa-spacecraft-navigation",
+            "nasa-spacecraft-navigation"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-mission-inception"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-mission-inception"
+          ]
+        },
+        {
+          "query_id": "mis-02",
+          "question": "What happens to a spacecraft during the cruise phase of a mission?",
+          "expected_document_ids": [
+            "nasa-cruise"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-cruise",
+            "nasa-launch",
+            "nasa-launch",
+            "nasa-cruise",
+            "nasa-launch",
+            "nasa-mission-inception",
+            "nasa-launch",
+            "nasa-spacecraft-navigation",
+            "nasa-spacecraft-navigation",
+            "nasa-cruise"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-cruise"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-cruise"
+          ]
+        },
+        {
+          "query_id": "mis-03",
+          "question": "Why do flight teams monitor spacecraft telemetry and perform checkout after launch?",
+          "expected_document_ids": [
+            "nasa-cruise"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-science-instruments",
+            "nasa-cruise",
+            "nasa-launch",
+            "nasa-mission-inception",
+            "nasa-launch",
+            "nasa-cruise",
+            "nasa-cruise",
+            "nasa-mission-inception",
+            "nasa-launch",
+            "nasa-cruise"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-cruise"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-cruise"
+          ]
+        },
+        {
+          "query_id": "mis-04",
+          "question": "Why does a rocket carry oxidizer instead of taking oxygen from the air?",
+          "expected_document_ids": [
+            "nasa-launch"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-launch",
+            "nasa-trajectories",
+            "nasa-spacecraft-classification",
+            "nasa-gravity-mechanics",
+            "nasa-launch",
+            "nasa-launch",
+            "nasa-gravity-mechanics",
+            "nasa-gravity-mechanics",
+            "nasa-spacecraft-classification",
+            "nasa-trajectories"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-launch"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-launch"
+          ]
+        },
+        {
+          "query_id": "mis-05",
+          "question": "Why do interplanetary missions use launch windows tied to planetary alignment?",
+          "expected_document_ids": [
+            "nasa-launch"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-launch",
+            "nasa-launch",
+            "nasa-launch",
+            "nasa-planetary-systems",
+            "nasa-exoplanets",
+            "nasa-reference-systems",
+            "nasa-spacecraft-navigation",
+            "nasa-trajectories",
+            "nasa-launch",
+            "nasa-reference-systems"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-launch"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-launch"
+          ]
+        },
+        {
+          "query_id": "mis-06",
+          "question": "What is Europa Clipper trying to determine about Europa's environment?",
+          "expected_document_ids": [
+            "nasa-europa-clipper"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-europa-clipper",
+            "nasa-europa-clipper",
+            "nasa-europa-clipper",
+            "nasa-earth-science-missions",
+            "nasa-earth-system-observatory",
+            "nasa-earth-remote-sensing",
+            "nasa-earth-science-missions",
+            "nasa-science-instruments",
+            "nasa-earth-system-observatory",
+            "nasa-atmosphere"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-europa-clipper"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-europa-clipper"
+          ]
+        },
+        {
+          "query_id": "mis-07",
+          "question": "Why will Europa Clipper orbit Jupiter and make multiple close passes by Europa?",
+          "expected_document_ids": [
+            "nasa-europa-clipper"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-europa-clipper",
+            "nasa-europa-clipper",
+            "nasa-europa-clipper",
+            "nasa-trajectories",
+            "nasa-trajectories",
+            "nasa-trajectories",
+            "nasa-orbits",
+            "nasa-spacecraft-classification",
+            "nasa-cruise",
+            "nasa-exoplanets"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-europa-clipper"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-europa-clipper"
+          ]
+        },
+        {
+          "query_id": "mis-08",
+          "question": "How do Artemis science plans combine human exploration and robotic systems?",
+          "expected_document_ids": [
+            "nasa-artemis-science"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-artemis-science",
+            "nasa-perseverance",
+            "nasa-mission-inception",
+            "nasa-europa-clipper",
+            "nasa-spacecraft-classification",
+            "nasa-spacecraft-classification",
+            "nasa-europa-clipper",
+            "nasa-spacecraft-classification",
+            "nasa-exoplanets",
+            "nasa-earth-remote-sensing"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-artemis-science"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-artemis-science"
+          ]
+        },
+        {
+          "query_id": "mis-09",
+          "question": "How does mission feasibility analysis inform whether a proposed mission can meet its science goals?",
+          "expected_document_ids": [
+            "nasa-mission-inception"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-mission-inception",
+            "nasa-mission-inception",
+            "nasa-mission-inception",
+            "nasa-spacecraft-navigation",
+            "nasa-spacecraft-navigation",
+            "nasa-mission-inception",
+            "nasa-perseverance",
+            "nasa-science-instruments",
+            "nasa-earth-system-observatory",
+            "nasa-launch"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-mission-inception"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-mission-inception"
+          ]
+        },
+        {
+          "query_id": "mis-10",
+          "question": "What operations prepare a spacecraft and its instruments for a target encounter during cruise?",
+          "expected_document_ids": [
+            "nasa-cruise"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-cruise",
+            "nasa-science-instruments",
+            "nasa-cruise",
+            "nasa-launch",
+            "nasa-mission-inception",
+            "nasa-scan",
+            "nasa-asteroids-comets",
+            "nasa-spacecraft-navigation",
+            "nasa-science-instruments",
+            "nasa-cruise"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-cruise"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-cruise"
+          ]
+        }
+      ],
+      "hit_at_5_count": 10,
+      "hit_at_10_count": 10
+    },
+    "Earth Observation and Space Applications": {
+      "query_count": 10,
+      "queries": [
+        {
+          "query_id": "ear-01",
+          "question": "What does remote sensing mean for observing Earth from a satellite?",
+          "expected_document_ids": [
+            "nasa-earth-remote-sensing"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-earthdata",
+            "nasa-earth-remote-sensing",
+            "nasa-earth-remote-sensing",
+            "nasa-earth-now-dashboard",
+            "nasa-earth-remote-sensing",
+            "nasa-earth-remote-sensing",
+            "nasa-earth-remote-sensing",
+            "nasa-scan",
+            "nasa-earth-science-missions",
+            "nasa-atmosphere"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-earth-remote-sensing"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-earth-remote-sensing"
+          ]
+        },
+        {
+          "query_id": "ear-02",
+          "question": "How do radar and optical satellite sensors differ?",
+          "expected_document_ids": [
+            "nasa-earth-remote-sensing"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-earth-remote-sensing",
+            "nasa-science-instruments",
+            "nasa-earth-remote-sensing",
+            "nasa-earthdata",
+            "nasa-scan",
+            "nasa-science-instruments",
+            "nasa-scan",
+            "nasa-scan",
+            "nasa-earth-remote-sensing",
+            "nasa-scan"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-earth-remote-sensing"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-earth-remote-sensing"
+          ]
+        },
+        {
+          "query_id": "ear-03",
+          "question": "How can satellite observations help monitor crop water use and irrigation needs?",
+          "expected_document_ids": [
+            "nasa-earth-now-dashboard"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-earthdata",
+            "nasa-earth-science-missions",
+            "nasa-earth-now-dashboard",
+            "nasa-earth-science-missions",
+            "nasa-earth-remote-sensing",
+            "nasa-scan",
+            "nasa-earth-remote-sensing",
+            "nasa-earth-remote-sensing",
+            "nasa-earth-remote-sensing",
+            "nasa-earth-system-observatory"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-earth-now-dashboard"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-earth-now-dashboard"
+          ]
+        },
+        {
+          "query_id": "ear-04",
+          "question": "Which Earth system measurements are made by NASA Earth science missions?",
+          "expected_document_ids": [
+            "nasa-earth-science-missions"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-earth-science-missions",
+            "nasa-earth-remote-sensing",
+            "nasa-earthdata",
+            "nasa-earth-science-missions",
+            "nasa-earth-remote-sensing",
+            "nasa-earth-system-observatory",
+            "nasa-science-instruments",
+            "nasa-earth-now-dashboard",
+            "nasa-earth-remote-sensing",
+            "nasa-atmosphere"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-earth-science-missions"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-earth-science-missions"
+          ]
+        },
+        {
+          "query_id": "ear-05",
+          "question": "What atmospheric gases, aerosols, and processes does NASA study?",
+          "expected_document_ids": [
+            "nasa-atmosphere"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-atmosphere",
+            "nasa-atmosphere",
+            "nasa-atmosphere",
+            "nasa-atmosphere",
+            "nasa-atmosphere",
+            "nasa-atmosphere",
+            "nasa-atmosphere",
+            "nasa-earth-now-dashboard",
+            "nasa-atmosphere",
+            "nasa-earth-science-missions"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-atmosphere"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-atmosphere"
+          ]
+        },
+        {
+          "query_id": "ear-06",
+          "question": "What is NASA's Earth System Observatory designed to measure with complementary missions?",
+          "expected_document_ids": [
+            "nasa-earth-system-observatory"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-earth-system-observatory",
+            "nasa-earth-science-missions",
+            "nasa-earthdata",
+            "nasa-scan",
+            "nasa-earth-science-missions",
+            "nasa-atmosphere",
+            "nasa-earth-remote-sensing",
+            "nasa-earth-now-dashboard",
+            "nasa-earth-remote-sensing",
+            "nasa-science-instruments"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-earth-system-observatory"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-earth-system-observatory"
+          ]
+        },
+        {
+          "query_id": "ear-07",
+          "question": "How do satellite precipitation and water-cycle observations help Earth scientists?",
+          "expected_document_ids": [
+            "nasa-earth-science-missions"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-earth-science-missions",
+            "nasa-earthdata",
+            "nasa-earth-remote-sensing",
+            "nasa-earth-system-observatory",
+            "nasa-earth-now-dashboard",
+            "nasa-earth-remote-sensing",
+            "nasa-earth-system-observatory",
+            "nasa-earth-now-dashboard",
+            "nasa-earth-remote-sensing",
+            "nasa-earth-science-missions"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-earth-science-missions"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-earth-science-missions"
+          ]
+        },
+        {
+          "query_id": "ear-08",
+          "question": "Why combine satellite measurements with aircraft, ships, and ground observations?",
+          "expected_document_ids": [
+            "nasa-earth-science-missions"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-earthdata",
+            "nasa-scan",
+            "nasa-spacecraft-navigation",
+            "nasa-scan",
+            "nasa-earth-science-missions",
+            "nasa-earth-remote-sensing",
+            "nasa-satellite",
+            "nasa-scan",
+            "nasa-science-instruments",
+            "nasa-spacecraft-navigation"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-earth-science-missions"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-earth-science-missions"
+          ]
+        },
+        {
+          "query_id": "ear-09",
+          "question": "How can near-real-time Earth observations help people monitor floods, fires, or other hazards?",
+          "expected_document_ids": [
+            "nasa-earth-now-dashboard"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-earthdata",
+            "nasa-earth-now-dashboard",
+            "nasa-earth-remote-sensing",
+            "nasa-asteroids-comets",
+            "nasa-earth-system-observatory",
+            "nasa-earth-remote-sensing",
+            "nasa-scan",
+            "nasa-earth-remote-sensing",
+            "nasa-earth-science-missions",
+            "nasa-atmosphere"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-earth-now-dashboard"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-earth-now-dashboard"
+          ]
+        },
+        {
+          "query_id": "ear-10",
+          "question": "How can measurements of aerosols and clouds contribute to climate and air quality research?",
+          "expected_document_ids": [
+            "nasa-atmosphere"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-atmosphere",
+            "nasa-atmosphere",
+            "nasa-atmosphere",
+            "nasa-atmosphere",
+            "nasa-atmosphere",
+            "nasa-atmosphere",
+            "nasa-earth-system-observatory",
+            "nasa-earth-now-dashboard",
+            "nasa-earth-remote-sensing",
+            "nasa-earth-science-missions"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-atmosphere"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-atmosphere"
+          ]
+        }
+      ],
+      "hit_at_5_count": 10,
+      "hit_at_10_count": 10
+    },
+    "Space Environment and Astronomy": {
+      "query_count": 10,
+      "queries": [
+        {
+          "query_id": "env-01",
+          "question": "What particles make up the solar wind?",
+          "expected_document_ids": [
+            "noaa-solar-wind"
+          ],
+          "retrieved_document_ids_top_10": [
+            "noaa-solar-wind",
+            "noaa-geomagnetic-storms",
+            "nasa-sun-facts",
+            "noaa-solar-wind",
+            "nasa-solar-storms",
+            "nasa-solar-storms",
+            "nasa-solar-system-facts",
+            "nasa-earth-science-missions",
+            "noaa-geomagnetic-storms",
+            "nasa-atmosphere"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "noaa-solar-wind"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "noaa-solar-wind"
+          ]
+        },
+        {
+          "query_id": "env-02",
+          "question": "What is a geomagnetic storm and how does it disturb Earth's magnetosphere?",
+          "expected_document_ids": [
+            "noaa-geomagnetic-storms"
+          ],
+          "retrieved_document_ids_top_10": [
+            "noaa-geomagnetic-storms",
+            "noaa-geomagnetic-storms",
+            "noaa-solar-wind",
+            "nasa-solar-storms",
+            "nasa-solar-storms",
+            "nasa-magnetosphere",
+            "nasa-magnetosphere",
+            "noaa-solar-wind",
+            "nasa-science-instruments",
+            "nasa-atmosphere"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "noaa-geomagnetic-storms"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "noaa-geomagnetic-storms"
+          ]
+        },
+        {
+          "query_id": "env-03",
+          "question": "How can a coronal mass ejection transfer energy into Earth's magnetic environment?",
+          "expected_document_ids": [
+            "noaa-geomagnetic-storms"
+          ],
+          "retrieved_document_ids_top_10": [
+            "noaa-geomagnetic-storms",
+            "nasa-solar-storms",
+            "nasa-magnetosphere",
+            "nasa-magnetosphere",
+            "nasa-solar-storms",
+            "noaa-geomagnetic-storms",
+            "noaa-solar-wind",
+            "noaa-solar-wind",
+            "nasa-science-instruments",
+            "nasa-science-instruments"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "noaa-geomagnetic-storms"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "noaa-geomagnetic-storms"
+          ]
+        },
+        {
+          "query_id": "env-04",
+          "question": "What is Earth's magnetosphere and how does it interact with solar material?",
+          "expected_document_ids": [
+            "nasa-magnetosphere"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-magnetosphere",
+            "noaa-geomagnetic-storms",
+            "noaa-geomagnetic-storms",
+            "noaa-solar-wind",
+            "nasa-magnetosphere",
+            "nasa-solar-storms",
+            "noaa-solar-wind",
+            "nasa-solar-storms",
+            "nasa-science-instruments",
+            "nasa-earth-science-missions"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-magnetosphere"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-magnetosphere"
+          ]
+        },
+        {
+          "query_id": "env-05",
+          "question": "How does the solar wind compress the dayside and stretch the nightside magnetosphere?",
+          "expected_document_ids": [
+            "nasa-magnetosphere"
+          ],
+          "retrieved_document_ids_top_10": [
+            "noaa-geomagnetic-storms",
+            "noaa-solar-wind",
+            "noaa-solar-wind",
+            "nasa-magnetosphere",
+            "nasa-magnetosphere",
+            "noaa-geomagnetic-storms",
+            "nasa-sun-facts",
+            "nasa-solar-storms",
+            "nasa-webb-orbit",
+            "nasa-reference-systems"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-magnetosphere"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-magnetosphere"
+          ]
+        },
+        {
+          "query_id": "env-06",
+          "question": "What is the difference between a solar flare and a coronal mass ejection?",
+          "expected_document_ids": [
+            "nasa-solar-storms"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-solar-storms",
+            "nasa-solar-storms",
+            "noaa-geomagnetic-storms",
+            "noaa-solar-wind",
+            "nasa-magnetosphere",
+            "noaa-geomagnetic-storms",
+            "noaa-solar-wind",
+            "nasa-sun-facts",
+            "nasa-science-instruments",
+            "nasa-atmosphere"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-solar-storms"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-solar-storms"
+          ]
+        },
+        {
+          "query_id": "env-07",
+          "question": "How can solar activity create radiation hazards for orbiting satellites?",
+          "expected_document_ids": [
+            "nasa-solar-storms"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-solar-storms",
+            "nasa-solar-storms",
+            "esa-space-debris",
+            "nasa-scan",
+            "nasa-orbits",
+            "nasa-atmosphere",
+            "nasa-spacecraft-telecom",
+            "nasa-spacecraft-classification",
+            "noaa-solar-wind",
+            "nasa-asteroids-comets"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-solar-storms"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-solar-storms"
+          ]
+        },
+        {
+          "query_id": "env-08",
+          "question": "What is the difference between a meteoroid, a meteor, and a meteorite?",
+          "expected_document_ids": [
+            "nasa-asteroids-comets"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-asteroids-comets",
+            "nasa-gravity-mechanics",
+            "esa-debris-faq",
+            "nasa-magnetosphere",
+            "noaa-geomagnetic-storms",
+            "nasa-asteroids-comets",
+            "nasa-solar-storms",
+            "nasa-gravity-mechanics",
+            "nasa-planets",
+            "nasa-spacecraft-classification"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-asteroids-comets"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-asteroids-comets"
+          ]
+        },
+        {
+          "query_id": "env-09",
+          "question": "What is an exoplanet and where does it orbit?",
+          "expected_document_ids": [
+            "nasa-exoplanets"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-exoplanets",
+            "nasa-planetary-systems",
+            "nasa-orbits",
+            "nasa-exoplanets",
+            "nasa-exoplanets",
+            "nasa-orbits",
+            "nasa-planetary-orbits",
+            "nasa-planets",
+            "nasa-trajectories",
+            "nasa-spacecraft-classification"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-exoplanets"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-exoplanets"
+          ]
+        },
+        {
+          "query_id": "env-10",
+          "question": "How does the transit method detect an exoplanet and estimate its size?",
+          "expected_document_ids": [
+            "nasa-exoplanets"
+          ],
+          "retrieved_document_ids_top_10": [
+            "nasa-exoplanets",
+            "nasa-reference-systems",
+            "nasa-exoplanets",
+            "nasa-exoplanets",
+            "nasa-exoplanets",
+            "nasa-planetary-systems",
+            "nasa-spacecraft-classification",
+            "nasa-orbits",
+            "nasa-spacecraft-navigation",
+            "nasa-spacecraft-navigation"
+          ],
+          "hit_at_5": true,
+          "matched_expected_document_ids_at_5": [
+            "nasa-exoplanets"
+          ],
+          "hit_at_10": true,
+          "matched_expected_document_ids_at_10": [
+            "nasa-exoplanets"
+          ]
+        }
+      ],
+      "hit_at_5_count": 10,
+      "hit_at_10_count": 10
+    }
+  },
+  "summary": {
+    "hit_at_5_count": 47,
+    "hit_at_10_count": 50,
+    "query_count": 50
+  }
+}

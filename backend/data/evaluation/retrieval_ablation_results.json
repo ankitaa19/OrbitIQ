@@ -1,0 +1,334 @@
+{
+  "description": "Production-engine retrieval ablations evaluated on isolated dev, validation, and held-out test splits.",
+  "method_comparison_candidate_pool": 10,
+  "hybrid_candidate_pool_definition": "Top-k candidate chunks from each ranker are fused; Hit@5 is evaluated on the first five fused source documents. The method comparison uses pool 10 to match comprehensive evaluation.",
+  "ablations": {
+    "method_comparison": {
+      "development": {
+        "tfidf": {
+          "hit_at_k": 0.9667,
+          "candidate_pool": 10,
+          "metric_k": 5,
+          "latency_mean_ms": 0.731,
+          "latency_median_ms": 0.584,
+          "queries": 30
+        },
+        "dense": {
+          "hit_at_k": 1.0,
+          "candidate_pool": 10,
+          "metric_k": 5,
+          "latency_mean_ms": 66.701,
+          "latency_median_ms": 6.748,
+          "queries": 30
+        },
+        "hybrid": {
+          "hit_at_k": 1.0,
+          "candidate_pool": 10,
+          "metric_k": 5,
+          "latency_mean_ms": 8.05,
+          "latency_median_ms": 7.469,
+          "queries": 30
+        }
+      },
+      "validation": {
+        "tfidf": {
+          "hit_at_k": 0.95,
+          "candidate_pool": 10,
+          "metric_k": 5,
+          "latency_mean_ms": 0.894,
+          "latency_median_ms": 0.588,
+          "queries": 20
+        },
+        "dense": {
+          "hit_at_k": 0.9,
+          "candidate_pool": 10,
+          "metric_k": 5,
+          "latency_mean_ms": 7.354,
+          "latency_median_ms": 6.541,
+          "queries": 20
+        },
+        "hybrid": {
+          "hit_at_k": 0.9,
+          "candidate_pool": 10,
+          "metric_k": 5,
+          "latency_mean_ms": 10.954,
+          "latency_median_ms": 9.469,
+          "queries": 20
+        }
+      },
+      "test": {
+        "tfidf": {
+          "hit_at_k": 0.4,
+          "candidate_pool": 10,
+          "metric_k": 5,
+          "latency_mean_ms": 0.699,
+          "latency_median_ms": 0.592,
+          "queries": 10
+        },
+        "dense": {
+          "hit_at_k": 0.7,
+          "candidate_pool": 10,
+          "metric_k": 5,
+          "latency_mean_ms": 7.028,
+          "latency_median_ms": 6.831,
+          "queries": 10
+        },
+        "hybrid": {
+          "hit_at_k": 0.6,
+          "candidate_pool": 10,
+          "metric_k": 5,
+          "latency_mean_ms": 7.387,
+          "latency_median_ms": 7.355,
+          "queries": 10
+        }
+      }
+    },
+    "top_k_dense": {
+      "development": {
+        "1": {
+          "hit_at_k": 0.7,
+          "candidate_pool": 1,
+          "metric_k": 1,
+          "latency_mean_ms": 6.752,
+          "latency_median_ms": 6.718,
+          "queries": 30
+        },
+        "3": {
+          "hit_at_k": 0.9,
+          "candidate_pool": 3,
+          "metric_k": 3,
+          "latency_mean_ms": 6.78,
+          "latency_median_ms": 6.73,
+          "queries": 30
+        },
+        "5": {
+          "hit_at_k": 0.9667,
+          "candidate_pool": 5,
+          "metric_k": 5,
+          "latency_mean_ms": 6.729,
+          "latency_median_ms": 6.595,
+          "queries": 30
+        },
+        "10": {
+          "hit_at_k": 1.0,
+          "candidate_pool": 10,
+          "metric_k": 10,
+          "latency_mean_ms": 6.59,
+          "latency_median_ms": 6.55,
+          "queries": 30
+        },
+        "20": {
+          "hit_at_k": 1.0,
+          "candidate_pool": 20,
+          "metric_k": 20,
+          "latency_mean_ms": 6.651,
+          "latency_median_ms": 6.625,
+          "queries": 30
+        }
+      },
+      "validation": {
+        "1": {
+          "hit_at_k": 0.75,
+          "candidate_pool": 1,
+          "metric_k": 1,
+          "latency_mean_ms": 6.538,
+          "latency_median_ms": 6.521,
+          "queries": 20
+        },
+        "3": {
+          "hit_at_k": 0.85,
+          "candidate_pool": 3,
+          "metric_k": 3,
+          "latency_mean_ms": 6.711,
+          "latency_median_ms": 6.66,
+          "queries": 20
+        },
+        "5": {
+          "hit_at_k": 0.9,
+          "candidate_pool": 5,
+          "metric_k": 5,
+          "latency_mean_ms": 6.558,
+          "latency_median_ms": 6.501,
+          "queries": 20
+        },
+        "10": {
+          "hit_at_k": 1.0,
+          "candidate_pool": 10,
+          "metric_k": 10,
+          "latency_mean_ms": 6.637,
+          "latency_median_ms": 6.455,
+          "queries": 20
+        },
+        "20": {
+          "hit_at_k": 1.0,
+          "candidate_pool": 20,
+          "metric_k": 20,
+          "latency_mean_ms": 6.64,
+          "latency_median_ms": 6.595,
+          "queries": 20
+        }
+      },
+      "test": {
+        "1": {
+          "hit_at_k": 0.5,
+          "candidate_pool": 1,
+          "metric_k": 1,
+          "latency_mean_ms": 6.841,
+          "latency_median_ms": 6.675,
+          "queries": 10
+        },
+        "3": {
+          "hit_at_k": 0.5,
+          "candidate_pool": 3,
+          "metric_k": 3,
+          "latency_mean_ms": 6.802,
+          "latency_median_ms": 6.805,
+          "queries": 10
+        },
+        "5": {
+          "hit_at_k": 0.6,
+          "candidate_pool": 5,
+          "metric_k": 5,
+          "latency_mean_ms": 6.747,
+          "latency_median_ms": 6.76,
+          "queries": 10
+        },
+        "10": {
+          "hit_at_k": 0.7,
+          "candidate_pool": 10,
+          "metric_k": 10,
+          "latency_mean_ms": 6.794,
+          "latency_median_ms": 6.797,
+          "queries": 10
+        },
+        "20": {
+          "hit_at_k": 0.9,
+          "candidate_pool": 20,
+          "metric_k": 20,
+          "latency_mean_ms": 6.75,
+          "latency_median_ms": 6.716,
+          "queries": 10
+        }
+      }
+    },
+    "deduplication_dense": {
+      "development": {
+        "with_document_dedup_hit_at_10": 1.0,
+        "without_document_dedup_hit_at_10": 1.0
+      },
+      "validation": {
+        "with_document_dedup_hit_at_10": 1.0,
+        "without_document_dedup_hit_at_10": 1.0
+      },
+      "test": {
+        "with_document_dedup_hit_at_10": 0.7,
+        "without_document_dedup_hit_at_10": 0.7
+      }
+    },
+    "hybrid_candidate_pool": {
+      "development": {
+        "5": {
+          "hit_at_k": 1.0,
+          "candidate_pool": 5,
+          "metric_k": 5,
+          "latency_mean_ms": 7.334,
+          "latency_median_ms": 7.329,
+          "queries": 30
+        },
+        "10": {
+          "hit_at_k": 1.0,
+          "candidate_pool": 10,
+          "metric_k": 5,
+          "latency_mean_ms": 7.193,
+          "latency_median_ms": 7.307,
+          "queries": 30
+        },
+        "20": {
+          "hit_at_k": 1.0,
+          "candidate_pool": 20,
+          "metric_k": 5,
+          "latency_mean_ms": 11.031,
+          "latency_median_ms": 10.121,
+          "queries": 30
+        },
+        "50": {
+          "hit_at_k": 1.0,
+          "candidate_pool": 50,
+          "metric_k": 5,
+          "latency_mean_ms": 8.04,
+          "latency_median_ms": 7.928,
+          "queries": 30
+        }
+      },
+      "validation": {
+        "5": {
+          "hit_at_k": 0.85,
+          "candidate_pool": 5,
+          "metric_k": 5,
+          "latency_mean_ms": 8.01,
+          "latency_median_ms": 8.0,
+          "queries": 20
+        },
+        "10": {
+          "hit_at_k": 0.9,
+          "candidate_pool": 10,
+          "metric_k": 5,
+          "latency_mean_ms": 7.512,
+          "latency_median_ms": 7.474,
+          "queries": 20
+        },
+        "20": {
+          "hit_at_k": 0.95,
+          "candidate_pool": 20,
+          "metric_k": 5,
+          "latency_mean_ms": 7.454,
+          "latency_median_ms": 7.426,
+          "queries": 20
+        },
+        "50": {
+          "hit_at_k": 0.95,
+          "candidate_pool": 50,
+          "metric_k": 5,
+          "latency_mean_ms": 7.306,
+          "latency_median_ms": 7.254,
+          "queries": 20
+        }
+      },
+      "test": {
+        "5": {
+          "hit_at_k": 0.5,
+          "candidate_pool": 5,
+          "metric_k": 5,
+          "latency_mean_ms": 7.438,
+          "latency_median_ms": 7.433,
+          "queries": 10
+        },
+        "10": {
+          "hit_at_k": 0.6,
+          "candidate_pool": 10,
+          "metric_k": 5,
+          "latency_mean_ms": 7.55,
+          "latency_median_ms": 7.516,
+          "queries": 10
+        },
+        "20": {
+          "hit_at_k": 0.6,
+          "candidate_pool": 20,
+          "metric_k": 5,
+          "latency_mean_ms": 7.653,
+          "latency_median_ms": 7.703,
+          "queries": 10
+        },
+        "50": {
+          "hit_at_k": 0.6,
+          "candidate_pool": 50,
+          "metric_k": 5,
+          "latency_mean_ms": 7.831,
+          "latency_median_ms": 7.852,
+          "queries": 10
+        }
+      }
+    },
+    "test_policy": "Test was evaluated after method selection, not used to tune RRF or top-k."
+  }
+}

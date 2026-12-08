@@ -1,0 +1,162 @@
+[
+  {
+    "faq_id": "faq-001",
+    "question": "Why do satellites stay in orbit?",
+    "answer": "A satellite's forward velocity carries it sideways while gravity accelerates it toward Earth, so it continually falls around Earth. See the orbit evidence chunk for details.",
+    "category": "Orbital mechanics",
+    "source_id": "nasa-orbits",
+    "source_url": "https://science.nasa.gov/solar-system/orbits-and-keplers-laws/"
+  },
+  {
+    "faq_id": "faq-002",
+    "question": "How can a spacecraft orbit Earth without falling down?",
+    "answer": "It is falling, but its sideways speed makes the curved path keep missing the ground.",
+    "category": "Orbital mechanics",
+    "source_id": "nasa-orbits",
+    "source_url": "https://science.nasa.gov/solar-system/orbits-and-keplers-laws/"
+  },
+  {
+    "faq_id": "faq-003",
+    "question": "What is the difference between LEO and GEO?",
+    "answer": "LEO is a relatively low orbit, generally around 160–2,000 km altitude. GEO is an equatorial orbit about 35,786 km above Earth, where a satellite's period matches Earth's rotation and it appears fixed over one longitude.",
+    "category": "Orbital mechanics",
+    "source_id": "nasa-launchpad-satellite-orbits",
+    "source_url": "https://assets.science.nasa.gov/content/dam/science/cds/eclips/assets/documents/educator-guide-launchpad-satellite-orbits.pdf"
+  },
+  {
+    "faq_id": "faq-004",
+    "question": "How does orbital altitude affect orbital speed?",
+    "answer": "For a circular orbit around the same body, higher orbital radius means lower orbital speed: v = sqrt(mu/r).",
+    "category": "Orbital mechanics",
+    "source_id": "nasa-orbits",
+    "source_url": "https://science.nasa.gov/solar-system/orbits-and-keplers-laws/"
+  },
+  {
+    "faq_id": "faq-005",
+    "question": "Can OrbitIQ tell me a satellite's exact current position?",
+    "answer": "No. OrbitIQ has no live tracking or telemetry integration and cannot provide current satellite positions.",
+    "category": "Limitations",
+    "source_id": "orbitiq-live-tracking-limitation",
+    "source_url": "docs/responsible-ai.md#live-satellite-tracking"
+  },
+  {
+    "faq_id": "faq-006",
+    "question": "What does a satellite bus do?",
+    "answer": "The bus provides support subsystems such as power, thermal control, communications, attitude control, data handling, and propulsion.",
+    "category": "Satellites and spacecraft",
+    "source_id": "nasa-satellite",
+    "source_url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter11-1/"
+  },
+  {
+    "faq_id": "faq-007",
+    "question": "How do GPS satellites help determine position?",
+    "answer": "A receiver uses timed radio signals from several satellites to estimate distances and solve for position and its clock error.",
+    "category": "Earth observation",
+    "source_id": "gps-basics",
+    "source_url": "https://www.gps.gov/gps"
+  },
+  {
+    "faq_id": "faq-008",
+    "question": "What is space debris?",
+    "answer": "Space debris is nonfunctional human-made material in orbit, including retired spacecraft and fragments. High relative speeds mean small pieces can damage spacecraft.",
+    "category": "Space environment",
+    "source_id": "esa-space-debris",
+    "source_url": "https://www.esa.int/Space_Safety/Space_Debris"
+  },
+  {
+    "faq_id": "faq-009",
+    "question": "How did the solar system form?",
+    "answer": "It formed about 4.6 billion years ago as a cloud of gas and dust collapsed into a rotating disk; the Sun formed centrally and planets assembled from material around it.",
+    "category": "Astronomy",
+    "source_id": "nasa-solar-system-facts",
+    "source_url": "https://science.nasa.gov/solar-system/solar-system-facts/"
+  },
+  {
+    "faq_id": "faq-010",
+    "question": "How do planetary systems form?",
+    "answer": "A rotating disk of gas and dust around a young star can provide the material from which planets form; observed systems show a wide range of outcomes.",
+    "category": "Astronomy",
+    "source_id": "nasa-planetary-systems",
+    "source_url": "https://science.nasa.gov/universe/stars/planetary-system/"
+  },
+  {
+    "faq_id": "faq-011",
+    "question": "What powers the Sun?",
+    "answer": "Nuclear fusion in the Sun's core converts hydrogen into helium and releases energy. Outward pressure from that energy balances the inward pull of gravity.",
+    "category": "Astronomy",
+    "source_id": "nasa-sun-facts",
+    "source_url": "https://science.nasa.gov/sun/facts/"
+  },
+  {
+    "faq_id": "faq-012",
+    "question": "How does Voyager point its antenna toward Earth?",
+    "answer": "Its attitude-control subsystem manages spacecraft orientation and points the high-gain antenna toward Earth; onboard computers support sequencing and fault response.",
+    "category": "Missions and exploration",
+    "source_id": "nasa-voyager-spacecraft",
+    "source_url": "https://science.nasa.gov/mission/voyager/spacecraft/"
+  },
+  {
+    "faq_id": "faq-013",
+    "question": "How is space debris tracked?",
+    "answer": "Ground-based radar and optical systems track and catalogue larger objects. Smaller fragments may be detected but can be too small for reliable orbit prediction.",
+    "category": "Space environment",
+    "source_id": "esa-debris-faq",
+    "source_url": "https://www.esa.int/articles/space-debris-faq-frequently-asked-questions"
+  },
+  {
+    "faq_id": "faq-014",
+    "question": "What does the James Webb Space Telescope observe?",
+    "answer": "Webb is an infrared observatory that studies cosmic history, early galaxies, star and planetary formation, and other astronomical targets.",
+    "category": "Missions and exploration",
+    "source_id": "nasa-webb-facts",
+    "source_url": "https://science.nasa.gov/mission/webb/fact-sheet/"
+  },
+  {
+    "faq_id": "faq-015",
+    "question": "Where does Webb orbit?",
+    "answer": "Webb follows a halo orbit near the Sun-Earth L2 region, roughly 1.5 million kilometres from Earth, and performs periodic station-keeping maneuvers.",
+    "category": "Orbital mechanics",
+    "source_id": "nasa-webb-orbit",
+    "source_url": "https://science.nasa.gov/mission/webb/science-overview/science-explainers/telescope-overview/"
+  },
+  {
+    "faq_id": "faq-016",
+    "question": "What is the Perseverance rover looking for on Mars?",
+    "answer": "Perseverance studies ancient environments that may have been habitable and collects rock and regolith samples for possible future return. A potential biosignature is not proof of past life.",
+    "category": "Missions and exploration",
+    "source_id": "nasa-perseverance",
+    "source_url": "https://science.nasa.gov/mission/mars-2020-perseverance/"
+  },
+  {
+    "faq_id": "faq-017",
+    "question": "How can solar storms affect satellites?",
+    "answer": "Energetic particles and radiation from solar events can disturb communications and damage spacecraft electronics or solar panels; the effect depends on event properties and direction.",
+    "category": "Space environment",
+    "source_id": "nasa-solar-storms",
+    "source_url": "https://science.nasa.gov/sun/solar-storms-and-flares/"
+  },
+  {
+    "faq_id": "faq-018",
+    "question": "Why is Webb an infrared telescope?",
+    "answer": "Infrared observations can reveal distant early galaxies and peer through dust in star-forming regions. Webb's instruments must be kept cold to reduce background heat that would obscure faint signals.",
+    "category": "Astronomy",
+    "source_id": "nasa-webb-facts",
+    "source_url": "https://science.nasa.gov/mission/webb/fact-sheet/"
+  },
+  {
+    "faq_id": "faq-019",
+    "question": "How do astronomers detect black holes?",
+    "answer": "They study effects on nearby matter and light, including accretion emissions, nearby star motions, gravitational waves from mergers, and gravitational lensing.",
+    "category": "Astronomy",
+    "source_id": "nasa-black-holes",
+    "source_url": "https://science.nasa.gov/universe/black-holes/"
+  },
+  {
+    "faq_id": "faq-020",
+    "question": "How many planets are in our solar system?",
+    "answer": "NASA lists eight planets. Pluto is classified as a dwarf planet under the International Astronomical Union definition adopted in 2006.",
+    "category": "Astronomy",
+    "source_id": "nasa-planets",
+    "source_url": "https://science.nasa.gov/solar-system/planets/"
+  }
+]

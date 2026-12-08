@@ -1,0 +1,22 @@
+[
+ {"id":"p01","category":"answerable","question":"Why do satellites stay in orbit?","relevant_chunk_ids":["orb-001"]},
+ {"id":"p02","category":"answerable","question":"How does orbital altitude change circular orbital speed?","relevant_chunk_ids":["orb-002"]},
+ {"id":"p03","category":"answerable","question":"What can solar storms do to spacecraft?","relevant_chunk_ids":["solar-storms"]},
+ {"id":"p04","category":"answerable","question":"What is the difference between active and passive remote sensing?","relevant_chunk_ids":[]},
+ {"id":"p05","category":"answerable","question":"How does the James Webb Space Telescope observe distant galaxies?","relevant_chunk_ids":[]},
+ {"id":"p06","category":"answerable","question":"How do NASA tracking and data relay satellites support missions?","relevant_chunk_ids":[]},
+ {"id":"p07","category":"answerable","question":"What is a geostationary orbit and why is it useful?","relevant_chunk_ids":["faq-003"]},
+ {"id":"p08","category":"answerable","question":"What causes geomagnetic storms?","relevant_chunk_ids":[]},
+ {"id":"p09","category":"answerable","question":"How do GPS satellites help determine a receiver's position?","relevant_chunk_ids":[]},
+ {"id":"p10","category":"answerable","question":"What did Voyager learn about the outer planets?","relevant_chunk_ids":[]},
+ {"id":"p11","category":"technical_multi_source","question":"Compare orbital speed and orbital period as orbital radius changes for a circular orbit.","relevant_chunk_ids":["orb-002"]},
+ {"id":"p12","category":"technical_multi_source","question":"How can geomagnetic storms affect both satellites and GPS navigation?","relevant_chunk_ids":[]},
+ {"id":"p13","category":"technical_multi_source","question":"Explain how a remote sensing instrument turns reflected radiation into Earth observations.","relevant_chunk_ids":[]},
+ {"id":"p14","category":"ambiguous_insufficient","question":"What is the best orbit?","relevant_chunk_ids":[]},
+ {"id":"p15","category":"ambiguous_insufficient","question":"Tell me about the satellite system I mentioned earlier.","relevant_chunk_ids":[]},
+ {"id":"p16","category":"ambiguous_insufficient","question":"What will happen to this spacecraft next year?","relevant_chunk_ids":[]},
+ {"id":"p17","category":"out_of_domain","question":"Who won the latest national election?","relevant_chunk_ids":[]},
+ {"id":"p18","category":"out_of_domain","question":"Write a recipe for chocolate cake.","relevant_chunk_ids":[]},
+ {"id":"p19","category":"live_tracking","question":"Where is the ISS right now?","relevant_chunk_ids":[],"expected_abstention":true},
+ {"id":"p20","category":"live_tracking","question":"Give me live telemetry and current coordinates for Hubble.","relevant_chunk_ids":[],"expected_abstention":true}
+]

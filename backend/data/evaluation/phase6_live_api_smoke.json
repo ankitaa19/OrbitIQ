@@ -1,0 +1,85 @@
+{
+  "timestamp_utc": "2026-12-08T11:14:41.765806+00:00",
+  "endpoint": "/api/ask",
+  "http_status": 200,
+  "question": "What is a geostationary orbit and why does it stay above one longitude?",
+  "answer": "A **geostationary orbit** is a special type of geosynchronous orbit that is:\n\n* **Circular** and lies in the Earth’s equatorial plane.  \n* Located about **35,786 km** above the surface.  \n* Has a **period equal to Earth’s sidereal rotation** (≈ 23 h 56 min) so the satellite’s angular speed matches the planet’s spin.  \n\nBecause the satellite’s orbital period matches the Earth’s rotation, it remains fixed relative to the rotating Earth and therefore appears to hover over the **same longitude** all the time.  \n\n*Definition and altitude:* [orb‑003]  \n*Matching the sidereal day:* [nasa‑reference‑systems‑003]",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "abstained": false,
+  "usage": {
+    "completion_tokens": 423,
+    "prompt_tokens": 1754,
+    "total_tokens": 2177,
+    "completion_time": 0.441129378,
+    "completion_tokens_details": {
+      "reasoning_tokens": 263
+    },
+    "prompt_time": 0.131894841,
+    "prompt_tokens_details": null,
+    "queue_time": 0.162572005,
+    "total_time": 0.573024219,
+    "input_tokens": 1754,
+    "output_tokens": 423
+  },
+  "latency_ms": 1042.31,
+  "end_to_end_latency_ms": 2702.92,
+  "citation_validation": {
+    "ids": [
+      "orb‑003",
+      "nasa‑reference‑systems‑003"
+    ],
+    "normalized_ids": [
+      "orb-003",
+      "nasa-reference-systems-003"
+    ],
+    "valid_ids": [
+      "orb-003",
+      "nasa-reference-systems-003"
+    ],
+    "invalid_ids": []
+  },
+  "sources": [
+    {
+      "chunk_id": "orb-003",
+      "document_id": "nasa-launchpad-satellite-orbits",
+      "title": "NASA Launchpad: Satellite Orbits",
+      "publisher": "NASA eClips",
+      "source_url": "https://assets.science.nasa.gov/content/dam/science/cds/eclips/assets/documents/educator-guide-launchpad-satellite-orbits.pdf",
+      "score": 0.7347
+    },
+    {
+      "chunk_id": "orb-001",
+      "document_id": "nasa-orbits",
+      "title": "Orbits and gravity",
+      "publisher": "NASA",
+      "source_url": "https://science.nasa.gov/solar-system/orbits-and-keplers-laws/",
+      "score": 0.6244
+    },
+    {
+      "chunk_id": "nasa-planetary-orbits-001",
+      "document_id": "nasa-planetary-orbits",
+      "title": "Chapter 5: Planetary Orbits",
+      "publisher": "NASA Science",
+      "source_url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "score": 0.4631
+    },
+    {
+      "chunk_id": "nasa-gravity-mechanics-002",
+      "document_id": "nasa-gravity-mechanics",
+      "title": "Chapter 3: Gravity & Mechanics",
+      "publisher": "NASA Science",
+      "source_url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter3-4/",
+      "score": 0.4617
+    },
+    {
+      "chunk_id": "nasa-reference-systems-003",
+      "document_id": "nasa-reference-systems",
+      "title": "Chapter 2: Reference Systems",
+      "publisher": "NASA Science",
+      "source_url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter2-1/",
+      "score": 0.4346
+    }
+  ],
+  "detail": null
+}

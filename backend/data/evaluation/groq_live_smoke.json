@@ -1,0 +1,526 @@
+{
+  "status": "one_api_smoke_succeeded_billing_status_unverified",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "sdk_version": "1.7.0",
+  "model_list_check": {
+    "authenticated": true,
+    "configured_model_available": true,
+    "http_status": 200,
+    "generation": false
+  },
+  "account_quota_probe": {
+    "endpoint": "POST /chat/completions direct SDK raw response",
+    "http_status": 200,
+    "generation": true,
+    "usage": {
+      "prompt_tokens": 77,
+      "completion_tokens": 32,
+      "total_tokens": 109
+    },
+    "quota_headers": {
+      "x-ratelimit-limit-requests": "1000",
+      "x-ratelimit-limit-tokens": "8000",
+      "x-ratelimit-remaining-requests": "997",
+      "x-ratelimit-remaining-tokens": "7891",
+      "x-ratelimit-reset-requests": "4m19.2s",
+      "x-ratelimit-reset-tokens": "817ms"
+    },
+    "account_tier": "unverified",
+    "paid_usage_status": "unverified"
+  },
+  "api_smoke": {
+    "endpoint": "POST /api/ask",
+    "question": "What is a geostationary orbit?",
+    "http_status": 200,
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "answer": "A geostationary orbit is a special type of geosynchronous orbit that is **circular, lies in Earth’s equatorial plane, and has a period equal to the planet’s sidereal rotation** (about 23 h 56 m). At this altitude—roughly **35,786 km above the Earth’s surface**—a satellite appears to stay fixed over a single longitude, giving the impression of “hovering” above that point on the ground.  \n\n[orb-003]",
+    "sources": [
+      {
+        "chunk_id": "orb-003",
+        "document_id": "nasa-launchpad-satellite-orbits",
+        "title": "NASA Launchpad: Satellite Orbits",
+        "publisher": "NASA eClips",
+        "source_url": "https://assets.science.nasa.gov/content/dam/science/cds/eclips/assets/documents/educator-guide-launchpad-satellite-orbits.pdf",
+        "page_number": null,
+        "retrieved_at": null,
+        "chunk_text": "Low Earth orbit (LEO) generally extends from about 160 km to 2,000 km altitude. Geostationary orbit (GEO) is a circular equatorial orbit with a period equal to Earth's sidereal rotation, about 23 hours 56 minutes, at roughly 35,786 km altitude. A geostationary satellite appears fixed over one longitude. LEO satellites move quickly across the sky and often require constellations for continuous coverage."
+      },
+      {
+        "chunk_id": "orb-001",
+        "document_id": "nasa-orbits",
+        "title": "Orbits and gravity",
+        "publisher": "NASA",
+        "source_url": "https://science.nasa.gov/solar-system/orbits-and-keplers-laws/",
+        "page_number": null,
+        "retrieved_at": null,
+        "chunk_text": "An orbit is the curved path of an object around a planet, moon, or star under the influence of gravity. A satellite remains in orbit because its forward velocity carries it sideways while gravity continuously accelerates it toward Earth. It is continually falling around Earth rather than hovering without gravity. The balance between forward motion and gravitational acceleration determines the orbit."
+      },
+      {
+        "chunk_id": "nasa-planetary-orbits-001",
+        "document_id": "nasa-planetary-orbits",
+        "title": "Chapter 5: Planetary Orbits",
+        "publisher": "NASA Science",
+        "source_url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+        "page_number": null,
+        "retrieved_at": null,
+        "chunk_text": "Upon completion of this chapter you will be able to describe in general terms the characteristics of various types of planetary orbits. You will be able to describe the general concepts and advantages of geosynchronous orbits, polar orbits, walking orbits, Sun-synchronous orbits, and some requirements for achieving them.\n\nOrbital Parameters and Elements\n\nThe terms orbital period, periapsis, and apoapsis were introduced in Chapter 3.\n\nThe direction a spacecraft or other body travels in orbit can be direct, or\n\n, in which the spacecraft moves in the same direction as the planet rotates, or\n\n, going in a direction opposite the planet's rotation.\n\nis a term used to describe the locations of various points in an orbit. It is the angular distance of a point in an orbit past the point of periapsis, measured in degrees. For example, a spacecraft might cross a planet's equator at 10° true anomaly.\n\nare points where an orbit crosses a reference plane, such as the ecliptic or the celestial equator. As an orbiting body crosses the reference plane going north, the node is referred to as the\n\nThe reference plane to use in defining the ascending node will depend on what you're doing. If you wish to reference your spacecraft's motion to the body it's orbiting, you would use a plane local to that body: orbiting the Earth you'd use the celestial equator, an extension of the Earth's equatorial plane. Orbiting the Sun you would choose the ecliptic plane, orbiting and studying Venus it would make sense to use an extension of Venus's equatorial plane, etc.\n\nTo completely describe an orbit mathematically, six quantities must be calculated. These quantities are called orbital elements, or Keplerian elements, after\n\n, which together are the basic measurements of the size and shape of the"
+      },
+      {
+        "chunk_id": "nasa-reference-systems-001",
+        "document_id": "nasa-reference-systems",
+        "title": "Chapter 2: Reference Systems",
+        "publisher": "NASA Science",
+        "source_url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter2-1/",
+        "page_number": null,
+        "retrieved_at": null,
+        "chunk_text": "Precession of Earth's Axis Over 26,000 Years\n\nUpon completion of this chapter you will be able to describe the system of terrestrial coordinates, the rotation of Earth, precession, nutation, and the revolution of Earth about the Sun. You will be able to describe how the locations of celestial objects are stated in the coordinate systems of the celestial sphere. You will be able to describe the use of epochs and various conventions of timekeeping.\n\nSpatial coordinates and timing conventions are adopted in order to consistently identify locations and motions of an observer, of natural objects in the solar system, and of spacecraft traversing interplanetary space or orbiting planets or other bodies. Without these conventions it would be impossible to navigate the solar system.\n\nA great circle is an imaginary circle on the surface of a sphere whose center is the center of the sphere. Great circles that pass through both the north and south poles are called meridians, or lines of\n\n. For any point on the surface of Earth a meridian can be defined.\n\nThe prime meridian, the starting point measuring the east-west locations of other meridians, marks the site of the old Royal Observatory in Greenwich, England. Longitude is expressed in degrees, minutes, and seconds of arc from 0 to 180 degrees eastward or westward from the prime meridian. For example, downtown Pasadena, California, is located at 118 degrees, 8 minutes, 41 seconds of arc west of the prime meridian: 118° 8' 41\" W.\n\nThe starting point for measuring north-south locations on Earth is the equator, a great circle which is everywhere equidistant from the poles. Circles in planes parallel to the equator define north-south measurements called parallels, or lines of\n\n. Latitude is expressed as an arc subtended between the"
+      },
+      {
+        "chunk_id": "nasa-gravity-mechanics-002",
+        "document_id": "nasa-gravity-mechanics",
+        "title": "Chapter 3: Gravity & Mechanics",
+        "publisher": "NASA Science",
+        "source_url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter3-4/",
+        "page_number": null,
+        "retrieved_at": null,
+        "chunk_text": "ast the south pole, and climb right back up to the same altitude from which it was fired, just like the cartoon shows. Its orbit is an ellipse.\n\nThis is basically how a spacecraft achieves orbit. It gets an initial boost from a rocket, and then simply falls for the rest of its orbital life. Modern spacecraft are more capable than cannonballs, and they have rocket thrusters that permit the occasional adjustment in orbit, as described below. Apart from any such rocket engine burns, they're just falling. Launched in 1958 and long silent, the\n\nSatellite is still falling around Earth.\n\nIn the third animation, you'll see that part of the orbit comes closer to Earth's surface than the rest of it does. This is called the\n\nof the orbit. The mountain represents the highest point in the orbit. That's called the\n\n. The altitude affects the time an orbit takes, called the orbit period. The period of the space shuttle's orbit, at say 200 kilometers, used to be about 90 minutes.\n\n, by the way, has an orbital period of 134.2 minutes, with its periapsis altitude of 654 km, and apoapsis altitude of 3,969 km.\n\nBasically all of space flight involves the following concept, whether orbiting a planet or travelling among the planets while orbiting the Sun.\n\nAs you watch the third cartoon's animation, imagine that the cannon has been packed with still more gunpowder, sending the cannonball out a little faster. With this extra energy, the cannonball would miss Earth's surface at periapsis by a greater margin, right?\n\nRight. By applying more energy at apoapsis, you have raised the periapsis altitude.\n\nA spacecraft's periapsis altitude can be raised by increasing the spacecraft's energy at apoapsis.\n\nThis can be accomplished by firing on-board rocket thrusters when at apoapsis.\n\nAnd of course, as"
+      }
+    ],
+    "citation_validation": {
+      "ids": [
+        "orb-003"
+      ],
+      "valid_ids": [
+        "orb-003"
+      ],
+      "invalid_ids": []
+    },
+    "usage": {
+      "prompt_tokens": 1715,
+      "completion_tokens": 329,
+      "total_tokens": 2044,
+      "completion_tokens_details": {
+        "reasoning_tokens": 216
+      },
+      "completion_time": 0.348638886,
+      "prompt_time": 0.111310796,
+      "queue_time": 0.304581006,
+      "total_time": 0.459949682
+    },
+    "retrieval_latency_ms": 1832.02,
+    "evidence_level": "strong",
+    "request_wall_latency_ms": 2898.61,
+    "generation_latency_ms": null,
+    "latency_note": "The recorded 2898.61 ms is end-to-end client wall time. The API response generation-only latency was not captured in the original smoke output.",
+    "provider_reported_total_time_seconds": 0.459949682
+  },
+  "generation_requests": 2,
+  "smoke_questions_completed": 6,
+  "remaining_smoke_questions": [],
+  "blocked_reason": "Account-tier and non-billable status cannot be confirmed from API headers. Headers match Groq documented Developer-plan limits, so no further generation calls were made.",
+  "tracking_abstention": {
+    "endpoint": "POST /api/ask",
+    "question": "Where is the ISS right now?",
+    "http_status": 200,
+    "abstained": true,
+    "answer": "OrbitIQ does not have live satellite tracking, telemetry, or current orbital-position data, so I cannot provide an exact current position.",
+    "sources": [],
+    "provider_generation": false
+  },
+  "answerable_smoke_questions": [
+    {
+      "question": "How does atmospheric drag affect satellites?",
+      "http_status": 200,
+      "request_wall_latency_ms": 3659.5,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "answer": "I’m sorry, but I can’t find any of the supplied evidence that explains how atmospheric drag affects satellites.",
+      "abstained": false,
+      "sources": [
+        {
+          "chunk_id": "nasa-spacecraft-classification-003",
+          "document_id": "nasa-spacecraft-classification",
+          "title": "Chapter 9: Spacecraft Classification",
+          "publisher": "NASA Science",
+          "source_url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter9-1/",
+          "page_number": null,
+          "retrieved_at": null,
+          "chunk_text": "llite. One typically has a limited complement of spacecraft subsystems.\n\nFor example, an atmospheric spacecraft may have no need for propulsion subsystems or attitude and articulation control system subsystems at all. It does require an electric power supply, which may simply be batteries, and telecommunications equipment for tracking and data relay. Its scientific instruments may take direct measurements of an atmosphere's composition, temperature, pressure, density, cloud content and lightning.\n\nTypically, atmospheric spacecraft are carried to their destination by another spacecraft. Galileo carried its atmospheric probe on an impact trajectory with Jupiter in 1995 and increased its spin rate to stabilize the probe's attitude for atmospheric entry. After probe release Galileo maneuvered to change from an impact trajectory to a Jupiter Orbit Insertion trajectory. An aeroshell protected the probe from the thousands of degrees of heat created by atmospheric compression during atmospheric entry, then parachutes deployed after the aeroshell was jettisoned. The probe completed its mission on battery power, and the orbiter relayed the data to Earth. The Pioneer 13 Venus Multiprobe Mission deployed four atmospheric probes that returned data directly to Earth during descent into the Venusian atmosphere in 1978.\n\nBalloon packages are atmospheric probes designed for suspension from a buoyant gas bag to float and travel with the wind. The Soviet Vega 1 and Vega 2 missions to Comet Halley in 1986 deployed atmospheric balloons in Venus' atmosphere en route to the comet. DSN tracked the instrumented balloons to investigate winds in the Venusian atmosphere. (The Vega missions also deployed Venus landers.) While not currently funded, informal plans for other kinds of atmospheric"
+        },
+        {
+          "chunk_id": "nasa-atmosphere-001",
+          "document_id": "nasa-atmosphere",
+          "title": "Atmosphere",
+          "publisher": "NASA Science",
+          "source_url": "https://science.nasa.gov/earth-science/research/atmosphere/",
+          "page_number": null,
+          "retrieved_at": null,
+          "chunk_text": "Measuring and understanding the Earth’s atmosphere using NASA assets\n\nVolunteer to review A.14 Atmosphere proposals here\n\nNASA-funded researchers can share project updates\n\nLearn more about the banner visualization here\n\nAtmosphere fosters research and innovation targeting the dynamics and thermodynamics of the atmosphere, its physical and chemical composition, and the interdependent impacts that these have on the Earth’s radiative balance, air quality, and weather.\n\nNASA Atmosphere collectively supports innovative research of the Earth's atmospheric processes. Atmosphere examines ozone-controlling mechanisms in the upper troposphere and stratosphere through comprehensive observations from satellites, aircraft, ground networks, and laboratories, directly supporting international ozone depletion assessments mandated by the Montreal Protocol. Atmosphere also focuses on global tropospheric trace gases and aerosols, developing integrated observing systems that utilize coupled chemical and meteorological models with multi-platform observations to enhance understanding of air quality and long-term trends. In addition, Atmosphere investigates how atmospheric gases, particles, and clouds interact with solar and terrestrial radiation, particularly regarding radiative variability and long-term trends, while simultaneously advancing radiative transfer theory and measurement capabilities.\n\nAtmosphere likewise supports research to obtain and understand measurements of thermodynamic and dynamic state to understand and predict processes and weather events that impact the atmosphere over short-term, subseasonal, and seasonal periods at local, regional, and global scales. Finally, Atmosphere supports research that serves as an integrative force, using observations and models that"
+        },
+        {
+          "chunk_id": "nasa-atmosphere-006",
+          "document_id": "nasa-atmosphere",
+          "title": "Atmosphere",
+          "publisher": "NASA Science",
+          "source_url": "https://science.nasa.gov/earth-science/research/atmosphere/",
+          "page_number": null,
+          "retrieved_at": null,
+          "chunk_text": "concentration, composition, microphysics, and optical properties. These measurements include both airborne and surface-based remote and in situ measurements. RS also supports the analysis of satellite remote sensing and field data as well as the development of process models, which contribute to Earth system modeling.\n\nTropospheric Composition (TC) studies global tropospheric ozone and aerosols, including their chemical precursors and the reactions involved in their formation and transformation into other chemical compounds. TC strives to develop an integrated observing system for tropospheric composition, which includes atmospheric chemistry models, as well as satellite, airborne-, and ground-based observations of tropospheric composition. This integrated observing system is fundamental to create a better understanding of air quality and the Earth system.\n\nUpper Atmosphere (UA) studies the processes and reactions that control the amount of ozone in the upper troposphere and stratosphere. UA uses observations from satellites, airborne campaigns, ground networks, and laboratory studies to quantify changes in ozone concentration and to better understand the driving forces behind reactions that can either directly or indirectly destroy or create atmospheric ozone and precursors to ozone-destroying compounds. NASA and NASA-supported observations have documented the decline of ozone around the globe, with extreme depletions occurring over Antarctica in each spring and occasional large depletions in the Arctic. For the last decade, these observations have provided the first indications of recovery in stratospheric ozone, particularly in the upper stratosphere. This research contributes significantly to the World Meteorological Organization and the U.N. Environment Programme"
+        },
+        {
+          "chunk_id": "noaa-solar-wind-002",
+          "document_id": "noaa-solar-wind",
+          "title": "Solar Wind | NOAA / NWS Space Weather Prediction Center",
+          "publisher": "NOAA / NWS Space Weather Prediction Center",
+          "source_url": "https://www.spaceweather.gov/phenomena/solar-wind",
+          "page_number": null,
+          "retrieved_at": null,
+          "chunk_text": "ite direction. As the Earth moves through this evolving ballerina skirt, it is sometimes within the heliospheric current sheet, sometimes above it and sometime below it. When the magnetic field of the solar wind switches polarity, it is a strong indication that Earth has crossed the current sheet. The location of the Earth with respect to the current sheet is important because space weather impacts are highly dependent on the solar wind speed, the solar wind density, and the direction of the magnetic field embedded in the solar wind.\n\nEach of the elements mentioned above play a role in space weather. High speed winds bring geomagnetic storms while slow speed winds bring calm space weather. Corotating interaction regions and to a lesser extent, current sheet crossings, can also cause geomagnetic disturbances. Thus specifying and forecasting the solar wind is critical to developing forecasts of space weather and its impacts at Earth."
+        },
+        {
+          "chunk_id": "nasa-earth-remote-sensing-015",
+          "document_id": "nasa-earth-remote-sensing",
+          "title": "Remote Sensing",
+          "publisher": "NASA Science",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/",
+          "page_number": null,
+          "retrieved_at": null,
+          "chunk_text": "use the Landsat satellites to gather remotely-sensed images of the land surface and surrounding coastal regions for global change research, regional environmental change studies, and other civil and commercial purposes.\n\nThe QuikSCAT satellite was launched from Vandenberg Air Force Base atop a U.S. Air Force Titan II launch vehicle. QuikSCAT houses a scatterometer called SeaWinds that is being used to acquire all-weather, high-resolution measurements of near-surface winds over the Earth's oceans. These data will be combined with measurements from scientific instruments in other disciplines to help us better understand the mechanisms of global climate change and weather patterns.\n\nBeginning in late 1999, NASA will launch the Terra satellite (formerly EOS AM-1), the flagship of the Earth Observing System (EOS)—a series of spacecraft that represent the next landmark steps in NASA's leadership role to observe the Earth from the unique vantage point of space. Focused on key measurements identified by a consensus of U.S. and international scientists, Terra will enable new research into the ways that Earth's lands, oceans, air, ice, and life function as a total environmental system. Terra is scheduled to launch from Vandenberg Air Force Base, California.\n\nNASA's Earth Science Enterprise CD-ROM (NP-1999-01-005-GSFC)\n\nEarth Observatory story by Steve Graham\n\nYou might also be interested in\n\nLaser Focus at the Top of the World\n\nA next-generation geodetic instrument developed by NASA, part of a network that helps measure satellites’ orbits and the planet’s shape,…\n\nUnlocking Forest Diversity from Above: Fieldwork at Smithsonian’s BiodiversiTREE\n\nLaying groundwork for using airborne remote sensing to better understand the characteristics of forest species diversity.\n\nNASA Heads"
+        }
+      ],
+      "citation_validation": {
+        "ids": [],
+        "valid_ids": [],
+        "invalid_ids": []
+      },
+      "usage": {
+        "completion_tokens": 172,
+        "prompt_tokens": 1855,
+        "total_tokens": 2027,
+        "completion_time": 0.179820705,
+        "completion_tokens_details": {
+          "reasoning_tokens": 141
+        },
+        "prompt_time": 0.107007924,
+        "prompt_tokens_details": null,
+        "queue_time": 0.287115383,
+        "total_time": 0.286828629,
+        "input_tokens": 1855,
+        "output_tokens": 172
+      },
+      "latency_ms": 1166.81,
+      "quota": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "999",
+        "x-ratelimit-remaining-tokens": "5995",
+        "x-ratelimit-reset-requests": "1m26.4s",
+        "x-ratelimit-reset-tokens": "15.037s"
+      },
+      "retry_attempts": 0,
+      "error": null
+    },
+    {
+      "question": "How do Earth observation satellites monitor climate change?",
+      "http_status": 200,
+      "request_wall_latency_ms": 2270.99,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "answer": "Earth‑observation satellites monitor climate change by repeatedly measuring the physical properties of the planet’s land, ocean, atmosphere, and ice with a suite of remote‑sensing instruments.  Cameras, radar, and spectrometers capture images and spectra that are calibrated and interpreted to quantify temperature, vegetation, water‑vapour, wind, precipitation, sea‑surface height, ice‑extent, and other key variables.  The resulting time series reveal long‑term trends and seasonal cycles that are the signatures of climate change.\n\n* **Surface and vegetation change** – The Landsat series (e.g., Landsat 1‑8) provides globally‑consistent images of the land surface and coastal regions, enabling studies of land‑cover change, deforestation, and urban expansion that affect the climate system [earth-observation][nasa-earth-remote-sensing-015].\n\n* **Atmospheric and oceanic dynamics** – The QuikSCAT satellite’s SeaWinds scatterometer measures near‑surface wind fields over the oceans, while the Terra satellite (EOS AM‑1) collects data on land, ocean, air, ice, and life to assess how these components interact [nasa-earth-remote-sensing-015].\n\n* **Precipitation and water‑mass changes** – The Global Precipitation Measurement (GPM) mission provides high‑resolution rainfall observations, and the GRACE‑FO mission tracks changes in Earth’s gravity field that reveal shifts in water mass and ice‑sheet mass balance [nasa-earth-science-missions-002].\n\n* **Sea‑level and ice‑sheet monitoring** – ICESat‑2 measures the height of ice sheets and coastlines with laser altimetry, while Jason‑3 measures sea‑surface height, both of which are essential for tracking sea‑level rise [nasa-earth-science-missions-002].\n\n* **Atmospheric composition and aerosols** – MAIA (Multi‑Angle Imager for Aerosols) studies airborne particles that influence radiative forcing, and earlier missions such as Nimbus 7’s TOMS instrument provided long‑term ozone data that informed climate‑related policy [nasa-earth-remote-sensing-012].\n\n* **Near‑real‑time monitoring** – NASA",
+      "abstained": false,
+      "sources": [
+        {
+          "chunk_id": "earth-observation",
+          "document_id": "nasa-earthdata",
+          "title": "Earth observation applications",
+          "publisher": "NASA Earthdata",
+          "source_url": "https://appliedsciences.nasa.gov/sites/default/files/2022-11/Fundamentals_of_RS_Edited_SC.pdf",
+          "page_number": null,
+          "retrieved_at": null,
+          "chunk_text": "Earth-observing satellites measure properties of land, ocean, atmosphere, and ice using instruments such as cameras, radar, and spectrometers. Repeated observations help monitor weather, climate, agriculture, forests, fires, floods, and other hazards. Measurements require calibration and interpretation; an image is not automatically a direct measurement of every property shown."
+        },
+        {
+          "chunk_id": "nasa-earth-remote-sensing-015",
+          "document_id": "nasa-earth-remote-sensing",
+          "title": "Remote Sensing",
+          "publisher": "NASA Science",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/",
+          "page_number": null,
+          "retrieved_at": null,
+          "chunk_text": "use the Landsat satellites to gather remotely-sensed images of the land surface and surrounding coastal regions for global change research, regional environmental change studies, and other civil and commercial purposes.\n\nThe QuikSCAT satellite was launched from Vandenberg Air Force Base atop a U.S. Air Force Titan II launch vehicle. QuikSCAT houses a scatterometer called SeaWinds that is being used to acquire all-weather, high-resolution measurements of near-surface winds over the Earth's oceans. These data will be combined with measurements from scientific instruments in other disciplines to help us better understand the mechanisms of global climate change and weather patterns.\n\nBeginning in late 1999, NASA will launch the Terra satellite (formerly EOS AM-1), the flagship of the Earth Observing System (EOS)—a series of spacecraft that represent the next landmark steps in NASA's leadership role to observe the Earth from the unique vantage point of space. Focused on key measurements identified by a consensus of U.S. and international scientists, Terra will enable new research into the ways that Earth's lands, oceans, air, ice, and life function as a total environmental system. Terra is scheduled to launch from Vandenberg Air Force Base, California.\n\nNASA's Earth Science Enterprise CD-ROM (NP-1999-01-005-GSFC)\n\nEarth Observatory story by Steve Graham\n\nYou might also be interested in\n\nLaser Focus at the Top of the World\n\nA next-generation geodetic instrument developed by NASA, part of a network that helps measure satellites’ orbits and the planet’s shape,…\n\nUnlocking Forest Diversity from Above: Fieldwork at Smithsonian’s BiodiversiTREE\n\nLaying groundwork for using airborne remote sensing to better understand the characteristics of forest species diversity.\n\nNASA Heads"
+        },
+        {
+          "chunk_id": "nasa-earth-now-dashboard-001",
+          "document_id": "nasa-earth-now-dashboard",
+          "title": "Earth Now Dashboard",
+          "publisher": "NASA Science",
+          "source_url": "https://science.nasa.gov/svs/galleries/earth-now-dashboard/",
+          "page_number": null,
+          "retrieved_at": null,
+          "chunk_text": "NASA satellites provide data on Earth's land, ecosystems, water, air temperature, and climate - and have done so for more than 50 years. Earth information from space supports decision makers, partners, and people in developing the tools they need to mitigate, adapth, and respond to our changing planet.\n\nThe visualizations featured on this dashboard show the latest imagery available.\n\nWorldview Satellite Observations - First Cycle\n\nThe first cycle of the Earth Now dashboard shows a set of near real-time satellite observations, provided by NASA's Worldview team. These satellite data products are generally captured within the previous three hours and are created in an expedited manner to support forecasting and monitoring of natural hazards and disasters, to assess air quality and support agricultural needs, to facilitate improved weather prediction, and to help ensure homeland security. While the displayed NASA satellite missions were originally designed for scientific research, they have been adapted to also support time sensitive applications through NASA’s Land, Atmosphere Near real-time Capability (LANCE).\n\nTrue color imagery from Terra satellite\n\nBlack Marble night time imagery from Suomi NPP satellite\n\nGeostationary imagery from NOAA and JAXA satellites\n\nActive fires detected by Suomi NPP satellite\n\nWorldview Satellite Observations - Second Cycle\n\nThe second cycle of the Earth Now dashboard shows a set of recent observations covering the globe, provided by NASA's Worldview.\n\nPolar Sea Ice concentration - Arctic animation\n\nPolar Sea Ice - Antarctic animation\n\nWeather models begin their forecasts by integrating observations from ground stations, aircraft, balloons, and a growing constellation of Earth observing satellites to estimate the most realistic atmospheric"
+        },
+        {
+          "chunk_id": "nasa-earth-science-missions-002",
+          "document_id": "nasa-earth-science-missions",
+          "title": "Earth Science Missions",
+          "publisher": "NASA Science",
+          "source_url": "https://science.nasa.gov/earth-science/missions/",
+          "page_number": null,
+          "retrieved_at": null,
+          "chunk_text": "ow much carbon forests…\n\nGlobal Precipitation Measurement (GPM)\n\nThe Global Precipitation Measurement (GPM) mission is an international network of satellites that provide next-generation global observations of rain and…\n\nGRACE-FO (Gravity Recovery and Climate Experiment Follow-on) is a successor to the original GRACE mission, which orbited Earth from 2002-2017.…\n\nICESat-2 (Ice, Cloud, and Land Elevation Satellite 2) measures the height of a changing Earth, one laser pulse at a…\n\nJason-3 is the fourth mission in a U.S.-European series of satellite missions that measure the height of the ocean surface.\n\nGLIMR (Geostationary Littoral Imaging and Monitoring Radiometer) will be a space-based instrument that will help scientists observe and monitor ocean…\n\nINCUS (INvestigation of Convective UpdraftS) will include three SmallSats flying in tight coordination to study why convective storms, heavy precipitation,…\n\nMAIA (Multi-Angle Imager for Aerosols) will study the size, makeup, and quantity of airborne particles, to show how this pollution…\n\nSpace Weather Follow On (SWFO) program develops and deploys operational satellite systems that study space weather and safeguard society.\n\nAn animated view of NASA's Earth observing fleet, as it looks today. This 30 second visualization is updated once per day. Time shown in UTC.\n\nView interactive of NASA's Earth science satellite fleet\n\nNASA Earth Science helps Americans respond to challenges and societal needs — such as wildland fires, hurricanes, and water supplies…\n\nIn order to study the Earth as a whole system and understand how it is changing, NASA develops and supports…\n\nOpen access to NASA’s archive of Earth science data"
+        },
+        {
+          "chunk_id": "nasa-earth-remote-sensing-012",
+          "document_id": "nasa-earth-remote-sensing",
+          "title": "Remote Sensing",
+          "publisher": "NASA Science",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/",
+          "page_number": null,
+          "retrieved_at": null,
+          "chunk_text": "ure the height of the instrument platform above the surface. By independently knowing the height of the platform with respect to the mean Earth's surface, the topography of the underlying surface can be determined.\n\nNASA Remote Sensing Accomplishments\n\nBeginning with the April 1, 1960 launch of the Television and Infrared Observation Satellite (TIROS 1), which proved that satellites can observe Earth's weather patterns, NASA has been studying the global perspective of our environment. Other NASA accomplishments in observing the Earth include:\n\nEnvironmental Science Services Administration (ESSA) I and II gave the United States its first global weather satellite system.\n\nNASA began the Landsat series with the launch of the Earth Resources Technology Satellite 1, which was later renamed Landsat 1.\n\nThe Synchronous Meteorological Satellites (SMS)-A, the first spacecraft to observe the Earth from geosynchronous orbit, and SMS-B started producing cloud cover pictures every 30 minutes for weather forecasters.\n\nLaser Geodynamic Satellite I (LAGEOS 1) provided scientists with the ability to track very precisely the movements of the Earth's surface, increasing our understanding of earthquakes and other geological activity.\n\nThe Heat Capacity Mapping Mission (HCMM) satellite demonstrated the ability to measure variations in the Earth's temperature from space, paving the way for future climate studies.\n\nSeasat demonstrated techniques for global monitoring of the Earth's oceans.\n\nNimbus 7, the final satellite in that series, was launched carrying a Total Ozone Mapping Spectrometer (TOMS) instrument that provided 14 years of data on the Earth's ozone layer. Data from the TOMS were part of the scientific basis for the Montreal Protocol and other treaties banning the manufacture and"
+        }
+      ],
+      "citation_validation": {
+        "ids": [
+          "earth-observation",
+          "nasa-earth-remote-sensing-015",
+          "nasa-earth-remote-sensing-015",
+          "nasa-earth-science-missions-002",
+          "nasa-earth-science-missions-002",
+          "nasa-earth-remote-sensing-012"
+        ],
+        "valid_ids": [
+          "earth-observation",
+          "nasa-earth-remote-sensing-015",
+          "nasa-earth-remote-sensing-015",
+          "nasa-earth-science-missions-002",
+          "nasa-earth-science-missions-002",
+          "nasa-earth-remote-sensing-012"
+        ],
+        "invalid_ids": []
+      },
+      "usage": {
+        "completion_tokens": 1024,
+        "prompt_tokens": 1827,
+        "total_tokens": 2851,
+        "completion_time": 1.094164986,
+        "completion_tokens_details": {
+          "reasoning_tokens": 560
+        },
+        "prompt_time": 0.099081243,
+        "prompt_tokens_details": null,
+        "queue_time": 0.304712485,
+        "total_time": 1.193246229,
+        "input_tokens": 1827,
+        "output_tokens": 1024
+      },
+      "latency_ms": 1695.44,
+      "quota": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "998",
+        "x-ratelimit-remaining-tokens": "6028",
+        "x-ratelimit-reset-requests": "2m52.8s",
+        "x-ratelimit-reset-tokens": "14.79s"
+      },
+      "retry_attempts": 0,
+      "error": null
+    },
+    {
+      "question": "What is the difference between periapsis and apoapsis?",
+      "http_status": 200,
+      "request_wall_latency_ms": 1889.48,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "answer": "**Periapsis** is the point in an orbit where the orbiting body is closest to the central body it is orbiting.  \n**Apoapsis** (sometimes called apogee for Earth‑centric orbits, aphelion for Sun‑centric orbits, etc.) is the point where the orbiting body is farthest from that central body.  \n\nThese two points are the extremes of the elliptical orbit described by Kepler’s first law, and the second law explains that the spacecraft moves fastest near periapsis and slowest near apoapsis.  \n\n- [nasa-planetary-orbits-001] introduces the terms periapsis and apoapsis.  \n- [kepler] notes that the orbiting object moves faster near periapsis and slower near apoapsis.  \n- [nasa-gravity-mechanics-003] discusses how changing energy at periapsis or apoapsis changes the corresponding opposite altitude, reinforcing the definition of each point.",
+      "abstained": false,
+      "sources": [
+        {
+          "chunk_id": "nasa-planetary-orbits-001",
+          "document_id": "nasa-planetary-orbits",
+          "title": "Chapter 5: Planetary Orbits",
+          "publisher": "NASA Science",
+          "source_url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+          "page_number": null,
+          "retrieved_at": null,
+          "chunk_text": "Upon completion of this chapter you will be able to describe in general terms the characteristics of various types of planetary orbits. You will be able to describe the general concepts and advantages of geosynchronous orbits, polar orbits, walking orbits, Sun-synchronous orbits, and some requirements for achieving them.\n\nOrbital Parameters and Elements\n\nThe terms orbital period, periapsis, and apoapsis were introduced in Chapter 3.\n\nThe direction a spacecraft or other body travels in orbit can be direct, or\n\n, in which the spacecraft moves in the same direction as the planet rotates, or\n\n, going in a direction opposite the planet's rotation.\n\nis a term used to describe the locations of various points in an orbit. It is the angular distance of a point in an orbit past the point of periapsis, measured in degrees. For example, a spacecraft might cross a planet's equator at 10° true anomaly.\n\nare points where an orbit crosses a reference plane, such as the ecliptic or the celestial equator. As an orbiting body crosses the reference plane going north, the node is referred to as the\n\nThe reference plane to use in defining the ascending node will depend on what you're doing. If you wish to reference your spacecraft's motion to the body it's orbiting, you would use a plane local to that body: orbiting the Earth you'd use the celestial equator, an extension of the Earth's equatorial plane. Orbiting the Sun you would choose the ecliptic plane, orbiting and studying Venus it would make sense to use an extension of Venus's equatorial plane, etc.\n\nTo completely describe an orbit mathematically, six quantities must be calculated. These quantities are called orbital elements, or Keplerian elements, after\n\n, which together are the basic measurements of the size and shape of the"
+        },
+        {
+          "chunk_id": "nasa-trajectories-003",
+          "document_id": "nasa-trajectories",
+          "title": "Chapter 4: Trajectories",
+          "publisher": "NASA Science",
+          "source_url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter4-1/",
+          "page_number": null,
+          "retrieved_at": null,
+          "chunk_text": "the interplanetary trajectory, and/or a parachute, and/or further retrograde burns.\n\nTo launch a spacecraft from Earth to an inner planet such as Venus using least propellant, its existing solar orbit (as it sits on the launch pad) must be adjusted so that it will take it to Venus. In other words, the spacecraft's aphelion is already the distance of Earth's orbit, and the perihelion will be on the orbit of Venus.\n\n(perihelion) of the spacecraft's present solar orbit. Recall from Chapter 3...\n\nA spacecraft's periapsis altitude can be lowered by decreasing the spacecraft's energy at apoapsis\n\nTo achieve this, the spacecraft lifts off of the launch pad, rises above Earth's atmosphere, and uses its rocket to accelerate\n\nthe direction of Earth's revolution around the Sun, thereby\n\nwhile here at apoapsis (aphelion) to the extent that its new orbit will have a perihelion equal to the distance of Venus's orbit. Once again, the acceleration is tangential to the existing orbit.\n\nOf course the spacecraft will continue going in the same direction as Earth orbits the Sun, but a little slower now. To get to Venus, rather than just to its orbit, again requires that the spacecraft be inserted into its interplanetary trajectory at the correct time so it will arrive at the Venusian orbit when Venus is there. Venus launch opportunities occur about every 19 months.\n\nIf the interplanetary trajectory carries the spacecraft less than 180 degrees around the sun, it's called a Type-I Trajectory. If the trajectory carries it 180 degrees or more around the Sun, it's called a Type-II.\n\nChapter 1 pointed out that the planets retain most of the solar system's angular momentum. This momentum can be tapped to accelerate spacecraft on so-called \"gravity-assist\" trajectories. It is commonly stated in"
+        },
+        {
+          "chunk_id": "nasa-gravity-mechanics-003",
+          "document_id": "nasa-gravity-mechanics",
+          "title": "Chapter 3: Gravity & Mechanics",
+          "publisher": "NASA Science",
+          "source_url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter3-4/",
+          "page_number": null,
+          "retrieved_at": null,
+          "chunk_text": "e periapsis altitude.\n\nA spacecraft's periapsis altitude can be raised by increasing the spacecraft's energy at apoapsis.\n\nThis can be accomplished by firing on-board rocket thrusters when at apoapsis.\n\nAnd of course, as seen in these cartoons, the opposite is true: if you\n\ndecrease energy when you're at apoapsis, you'll lower the periapsis altitude\n\n. In the cartoon, that's less gunpowder, where the middle graphic shows periapsis low enough to impact the surface. In the next chapter you'll see how this key enables flight from one planet to another.\n\nNow suppose you increase speed when you're at periapsis, by firing an onboard rocket. What would happen to the cannonball in the third cartoon?\n\nJust as you suspect, it will cause the apoapsis altitude to increase. The cannonball would climb to a higher altitude and clear that annoying mountain at apoapsis.\n\nA spacecraft's apoapsis altitude can be raised by increasing the spacecraft's energy at periapsis\n\nThis can be accomplished by firing on-board rocket thrusters when at periapsis.\n\ndecreasing energy at periapsis will lower the apoapsis altitude\n\n. Imagine the cannonball skimming through the tops of some trees as it flys through periapsis. This slowing effect would rob energy from the cannonball, and it could not continue to climb to quite as high an apoapsis altitude as before.\n\nIn practice, you can remove energy from a spacecraft's orbit at periapsis by firing the onboard rocket thrusters there and using up more propellant, or by intentionally and carefully dipping into the planet's atmosphere to use frictional drag. The latter is called\n\n, a technique used at Venus and at Mars that conserves rocket propellant.\n\nIsaac Newton's cannonball is really a pretty good analogy. It makes it clear that to get a spacecraft into"
+        },
+        {
+          "chunk_id": "nasa-planetary-orbits-002",
+          "document_id": "nasa-planetary-orbits",
+          "title": "Chapter 5: Planetary Orbits",
+          "publisher": "NASA Science",
+          "source_url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+          "page_number": null,
+          "retrieved_at": null,
+          "chunk_text": "ly describe an orbit mathematically, six quantities must be calculated. These quantities are called orbital elements, or Keplerian elements, after\n\n, which together are the basic measurements of the size and shape of the orbit's ellipse (described in Chapter 3. Recall an eccentricity of zero indicates a circular orbit).\n\nis the angular distance of the orbital plane from the plane of the planet's equator (or from the ecliptic plane, if you're talking about heliocentric orbits), stated in degrees. An inclination of 0 degrees means the spacecraft orbits the planet at its equator, and in the same direction as the planet rotates. An inclination of 90 degrees indicates a polar orbit, in which the spacecraft passes over the north and south poles of the planet. An inclination of 180 degrees indicates a retrograde equatorial orbit.\n\nis the argument (angular distance) of the periapsis from the ascending node.\n\nCelestial longitude of the ascending node\n\nThe orbital period is of interest to operations, although it is not one of the six Keplerian elements needed to define the orbit.\n\nGenerally, three astronomical or radiometric observations of an object in an orbit are enough to pin down all of the above six Keplerian elements. The following table gives a sense of the level of precision an interplanetary mission commonly deals with. These elements are established by analysis of data returned during routine tracking by the Deep Space Network.\n\nElements of Magellan's Initial Venus Orbit Aug. 10, 1990"
+        },
+        {
+          "chunk_id": "kepler",
+          "document_id": "nasa-orbits",
+          "title": "Kepler's laws",
+          "publisher": "NASA",
+          "source_url": "https://science.nasa.gov/solar-system/orbits-and-keplers-laws/",
+          "page_number": null,
+          "retrieved_at": null,
+          "chunk_text": "Kepler's first law states that planets move in ellipses with the central body at one focus. The second law says a line from the body to the orbiting object sweeps equal areas in equal times, so the object moves faster near periapsis and slower near apoapsis. The third law relates orbital period squared to the semi-major axis cubed for objects orbiting the same central body."
+        }
+      ],
+      "citation_validation": {
+        "ids": [
+          "nasa-planetary-orbits-001",
+          "kepler",
+          "nasa-gravity-mechanics-003"
+        ],
+        "valid_ids": [
+          "nasa-planetary-orbits-001",
+          "kepler",
+          "nasa-gravity-mechanics-003"
+        ],
+        "invalid_ids": []
+      },
+      "usage": {
+        "completion_tokens": 486,
+        "prompt_tokens": 1952,
+        "total_tokens": 2438,
+        "completion_time": 0.507277146,
+        "completion_tokens_details": {
+          "reasoning_tokens": 274
+        },
+        "prompt_time": 0.120163712,
+        "prompt_tokens_details": null,
+        "queue_time": 0.376569614,
+        "total_time": 0.627440858,
+        "input_tokens": 1952,
+        "output_tokens": 486
+      },
+      "latency_ms": 1237.45,
+      "quota": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "997",
+        "x-ratelimit-remaining-tokens": "5024",
+        "x-ratelimit-reset-requests": "4m19.2s",
+        "x-ratelimit-reset-tokens": "22.32s"
+      },
+      "retry_attempts": 0,
+      "error": null
+    },
+    {
+      "question": "Why do satellites use different orbital inclinations?",
+      "http_status": 200,
+      "request_wall_latency_ms": 1546.77,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "answer": "Satellites choose different orbital inclinations to meet specific mission goals:\n\n* **Inclination defines the orbit’s tilt relative to the planet’s equator** – 0° is an equatorial orbit, 90° is polar, and 180° is a retrograde equatorial orbit【nasa-planetary-orbits-002】.  \n* **Different inclinations give different ground‑track patterns**.  \n  * A **polar orbit** (≈90°) allows the satellite to pass over every part of the Earth as the planet rotates, giving global coverage that is useful for Earth‑observation missions that need repeated scans of the entire surface【nasa-planetary-orbits-001】.  \n  * A **geosynchronous or equatorial orbit** (≈0°) keeps the satellite over the same longitude, which is ideal for communications or weather monitoring that requires a fixed view of a particular region【nasa-planetary-orbits-001】.  \n  * **Sun‑synchronous orbits** (inclinations near 98°) maintain a constant angle to the Sun, providing consistent lighting conditions for imaging and remote sensing【nasa-planetary-orbits-001】.  \n\nThus, satellites use different inclinations to control where and how often they observe the Earth (or another body), to match mission requirements such as global coverage, fixed‑location monitoring, or consistent illumination【earth-observation】.",
+      "abstained": false,
+      "sources": [
+        {
+          "chunk_id": "nasa-planetary-orbits-002",
+          "document_id": "nasa-planetary-orbits",
+          "title": "Chapter 5: Planetary Orbits",
+          "publisher": "NASA Science",
+          "source_url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+          "page_number": null,
+          "retrieved_at": null,
+          "chunk_text": "ly describe an orbit mathematically, six quantities must be calculated. These quantities are called orbital elements, or Keplerian elements, after\n\n, which together are the basic measurements of the size and shape of the orbit's ellipse (described in Chapter 3. Recall an eccentricity of zero indicates a circular orbit).\n\nis the angular distance of the orbital plane from the plane of the planet's equator (or from the ecliptic plane, if you're talking about heliocentric orbits), stated in degrees. An inclination of 0 degrees means the spacecraft orbits the planet at its equator, and in the same direction as the planet rotates. An inclination of 90 degrees indicates a polar orbit, in which the spacecraft passes over the north and south poles of the planet. An inclination of 180 degrees indicates a retrograde equatorial orbit.\n\nis the argument (angular distance) of the periapsis from the ascending node.\n\nCelestial longitude of the ascending node\n\nThe orbital period is of interest to operations, although it is not one of the six Keplerian elements needed to define the orbit.\n\nGenerally, three astronomical or radiometric observations of an object in an orbit are enough to pin down all of the above six Keplerian elements. The following table gives a sense of the level of precision an interplanetary mission commonly deals with. These elements are established by analysis of data returned during routine tracking by the Deep Space Network.\n\nElements of Magellan's Initial Venus Orbit Aug. 10, 1990"
+        },
+        {
+          "chunk_id": "orb-001",
+          "document_id": "nasa-orbits",
+          "title": "Orbits and gravity",
+          "publisher": "NASA",
+          "source_url": "https://science.nasa.gov/solar-system/orbits-and-keplers-laws/",
+          "page_number": null,
+          "retrieved_at": null,
+          "chunk_text": "An orbit is the curved path of an object around a planet, moon, or star under the influence of gravity. A satellite remains in orbit because its forward velocity carries it sideways while gravity continuously accelerates it toward Earth. It is continually falling around Earth rather than hovering without gravity. The balance between forward motion and gravitational acceleration determines the orbit."
+        },
+        {
+          "chunk_id": "nasa-planetary-orbits-001",
+          "document_id": "nasa-planetary-orbits",
+          "title": "Chapter 5: Planetary Orbits",
+          "publisher": "NASA Science",
+          "source_url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+          "page_number": null,
+          "retrieved_at": null,
+          "chunk_text": "Upon completion of this chapter you will be able to describe in general terms the characteristics of various types of planetary orbits. You will be able to describe the general concepts and advantages of geosynchronous orbits, polar orbits, walking orbits, Sun-synchronous orbits, and some requirements for achieving them.\n\nOrbital Parameters and Elements\n\nThe terms orbital period, periapsis, and apoapsis were introduced in Chapter 3.\n\nThe direction a spacecraft or other body travels in orbit can be direct, or\n\n, in which the spacecraft moves in the same direction as the planet rotates, or\n\n, going in a direction opposite the planet's rotation.\n\nis a term used to describe the locations of various points in an orbit. It is the angular distance of a point in an orbit past the point of periapsis, measured in degrees. For example, a spacecraft might cross a planet's equator at 10° true anomaly.\n\nare points where an orbit crosses a reference plane, such as the ecliptic or the celestial equator. As an orbiting body crosses the reference plane going north, the node is referred to as the\n\nThe reference plane to use in defining the ascending node will depend on what you're doing. If you wish to reference your spacecraft's motion to the body it's orbiting, you would use a plane local to that body: orbiting the Earth you'd use the celestial equator, an extension of the Earth's equatorial plane. Orbiting the Sun you would choose the ecliptic plane, orbiting and studying Venus it would make sense to use an extension of Venus's equatorial plane, etc.\n\nTo completely describe an orbit mathematically, six quantities must be calculated. These quantities are called orbital elements, or Keplerian elements, after\n\n, which together are the basic measurements of the size and shape of the"
+        },
+        {
+          "chunk_id": "kepler",
+          "document_id": "nasa-orbits",
+          "title": "Kepler's laws",
+          "publisher": "NASA",
+          "source_url": "https://science.nasa.gov/solar-system/orbits-and-keplers-laws/",
+          "page_number": null,
+          "retrieved_at": null,
+          "chunk_text": "Kepler's first law states that planets move in ellipses with the central body at one focus. The second law says a line from the body to the orbiting object sweeps equal areas in equal times, so the object moves faster near periapsis and slower near apoapsis. The third law relates orbital period squared to the semi-major axis cubed for objects orbiting the same central body."
+        },
+        {
+          "chunk_id": "earth-observation",
+          "document_id": "nasa-earthdata",
+          "title": "Earth observation applications",
+          "publisher": "NASA Earthdata",
+          "source_url": "https://appliedsciences.nasa.gov/sites/default/files/2022-11/Fundamentals_of_RS_Edited_SC.pdf",
+          "page_number": null,
+          "retrieved_at": null,
+          "chunk_text": "Earth-observing satellites measure properties of land, ocean, atmosphere, and ice using instruments such as cameras, radar, and spectrometers. Repeated observations help monitor weather, climate, agriculture, forests, fires, floods, and other hazards. Measurements require calibration and interpretation; an image is not automatically a direct measurement of every property shown."
+        }
+      ],
+      "citation_validation": {
+        "ids": [],
+        "valid_ids": [],
+        "invalid_ids": []
+      },
+      "usage": {
+        "completion_tokens": 620,
+        "prompt_tokens": 1301,
+        "total_tokens": 1921,
+        "completion_time": 0.68600779,
+        "completion_tokens_details": {
+          "reasoning_tokens": 317
+        },
+        "prompt_time": 0.09740275,
+        "prompt_tokens_details": null,
+        "queue_time": 0.251268876,
+        "total_time": 0.78341054,
+        "input_tokens": 1301,
+        "output_tokens": 620
+      },
+      "latency_ms": 1113.09,
+      "quota": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "996",
+        "x-ratelimit-remaining-tokens": "6530",
+        "x-ratelimit-reset-requests": "5m45.6s",
+        "x-ratelimit-reset-tokens": "11.025s"
+      },
+      "retry_attempts": 0,
+      "error": null
+    }
+  ],
+  "smoke_stop_reason": "A smoke request did not return a Groq HTTP 200 response.",
+  "smoke_provider_generation_requests": 6
+}

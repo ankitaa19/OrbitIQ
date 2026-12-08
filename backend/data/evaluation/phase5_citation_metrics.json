@@ -1,0 +1,74 @@
+{
+  "per_strategy": {
+    "grounded": {
+      "stored_candidate_count": 5,
+      "corrected_candidate_denominator": 4,
+      "corrected_valid_identifiers": 4,
+      "corrected_genuine_invalid_identifiers": 0,
+      "historical_exact_valid": 0,
+      "historical_normalized_valid": 4,
+      "corrected_validity_rate": 1.0
+    },
+    "citation": {
+      "stored_candidate_count": 47,
+      "corrected_candidate_denominator": 46,
+      "corrected_valid_identifiers": 46,
+      "corrected_genuine_invalid_identifiers": 0,
+      "historical_exact_valid": 42,
+      "historical_normalized_valid": 46,
+      "corrected_validity_rate": 1.0
+    },
+    "basic": {
+      "stored_candidate_count": 4,
+      "corrected_candidate_denominator": 3,
+      "corrected_valid_identifiers": 3,
+      "corrected_genuine_invalid_identifiers": 0,
+      "historical_exact_valid": 3,
+      "historical_normalized_valid": 3,
+      "corrected_validity_rate": 1.0
+    },
+    "role": {
+      "stored_candidate_count": 4,
+      "corrected_candidate_denominator": 3,
+      "corrected_valid_identifiers": 3,
+      "corrected_genuine_invalid_identifiers": 0,
+      "historical_exact_valid": 0,
+      "historical_normalized_valid": 3,
+      "corrected_validity_rate": 1.0
+    },
+    "uncertainty": {
+      "stored_candidate_count": 32,
+      "corrected_candidate_denominator": 31,
+      "corrected_valid_identifiers": 31,
+      "corrected_genuine_invalid_identifiers": 0,
+      "historical_exact_valid": 26,
+      "historical_normalized_valid": 31,
+      "corrected_validity_rate": 1.0
+    }
+  },
+  "source_artifact": "phase4_baseline/prompt_experiments-groq.json",
+  "source_sha256": "1e7b8123a7a7b9ddbc5ea4cbfec5256fc2a51d6c3f470c75361b24788b09582b",
+  "original_artifact_preserved": true,
+  "generated_answers": 80,
+  "stored_historical_candidate_count": 92,
+  "historical_exact_match_valid": 71,
+  "historical_exact_match_invalid": 21,
+  "historical_exact_match_rate": 0.7717,
+  "normalized_valid": 87,
+  "normalized_invalid": 5,
+  "normalized_validity_rate": 0.9457,
+  "latex_false_candidates_excluded": 5,
+  "corrected_candidate_denominator": 87,
+  "corrected_valid_identifiers": 87,
+  "corrected_genuine_invalid_identifiers": 0,
+  "corrected_validity_rate": 1.0,
+  "answers_with_stored_candidates": 32,
+  "citation_coverage": 0.4,
+  "answers_with_no_stored_candidates": 48,
+  "saved_sanitized_answers_visible_candidate_count": 158,
+  "saved_sanitized_answers_visible_valid_count": 158,
+  "saved_sanitized_answers_with_visible_candidate": 47,
+  "saved_answer_representation_note": "Saved answer text is a sanitized representation, not raw provider output. The visible count is normalized ID occurrences matched against frozen evidence, including repeats; it is reported separately and must not replace the stored candidate denominator.",
+  "candidate_level_csv": "phase5_citation_candidate_reconciliation.csv",
+  "method": "Candidate strings read from stored citation_validation.ids (fallback citations); exact and normalized matches compared with each row’s frozen source_chunk_ids; LaTeX expressions excluded as non-citations."
+}

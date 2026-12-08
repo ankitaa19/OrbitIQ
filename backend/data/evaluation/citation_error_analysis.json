@@ -1,0 +1,257 @@
+{
+  "summary": {
+    "total_invalid": 21,
+    "fixable": 16,
+    "unfixable": 5
+  },
+  "error_categories": {
+    "unicode_dash": 15,
+    "fixable_by_normalization": 16,
+    "nonexistent_chunk_id": 4,
+    "mathematical_formula": 5,
+    "leading_trailing_whitespace": 6,
+    "multiple_ids": 5
+  },
+  "detailed_errors": [
+    {
+      "experiment_id": "p01:grounded",
+      "question": "Why do satellites stay in orbit?",
+      "strategy": "grounded",
+      "invalid_id": "orb‑001",
+      "errors": [
+        "unicode_dash",
+        "fixable_by_normalization",
+        "nonexistent_chunk_id"
+      ],
+      "fixable": true
+    },
+    {
+      "experiment_id": "p02:basic",
+      "question": "How does orbital altitude change circular orbital speed?",
+      "strategy": "basic",
+      "invalid_id": "\nv = \\sqrt{\\frac{\\mu}{r}}\n\\",
+      "errors": [
+        "mathematical_formula",
+        "leading_trailing_whitespace",
+        "multiple_ids"
+      ],
+      "fixable": false
+    },
+    {
+      "experiment_id": "p02:role",
+      "question": "How does orbital altitude change circular orbital speed?",
+      "strategy": "role",
+      "invalid_id": "\nv \\;=\\; \\sqrt{\\frac{\\mu}{r}}\n\\",
+      "errors": [
+        "mathematical_formula",
+        "leading_trailing_whitespace",
+        "multiple_ids"
+      ],
+      "fixable": false
+    },
+    {
+      "experiment_id": "p02:grounded",
+      "question": "How does orbital altitude change circular orbital speed?",
+      "strategy": "grounded",
+      "invalid_id": "\nv = \\sqrt{\\frac{\\mu}{r}},\n\\",
+      "errors": [
+        "mathematical_formula",
+        "leading_trailing_whitespace",
+        "multiple_ids"
+      ],
+      "fixable": false
+    },
+    {
+      "experiment_id": "p02:citation",
+      "question": "How does orbital altitude change circular orbital speed?",
+      "strategy": "citation",
+      "invalid_id": "\nv = \\sqrt{\\frac{\\mu}{r}}\n\\",
+      "errors": [
+        "mathematical_formula",
+        "leading_trailing_whitespace",
+        "multiple_ids"
+      ],
+      "fixable": false
+    },
+    {
+      "experiment_id": "p02:uncertainty",
+      "question": "How does orbital altitude change circular orbital speed?",
+      "strategy": "uncertainty",
+      "invalid_id": "\nv=\\sqrt{\\frac{\\mu}{r}}\n\\",
+      "errors": [
+        "mathematical_formula",
+        "leading_trailing_whitespace",
+        "multiple_ids"
+      ],
+      "fixable": false
+    },
+    {
+      "experiment_id": "p03:uncertainty",
+      "question": "What can solar storms do to spacecraft?",
+      "strategy": "uncertainty",
+      "invalid_id": "solar‑storms",
+      "errors": [
+        "unicode_dash",
+        "fixable_by_normalization"
+      ],
+      "fixable": true
+    },
+    {
+      "experiment_id": "p03:uncertainty",
+      "question": "What can solar storms do to spacecraft?",
+      "strategy": "uncertainty",
+      "invalid_id": "sun‑weather",
+      "errors": [
+        "unicode_dash",
+        "fixable_by_normalization"
+      ],
+      "fixable": true
+    },
+    {
+      "experiment_id": "p03:uncertainty",
+      "question": "What can solar storms do to spacecraft?",
+      "strategy": "uncertainty",
+      "invalid_id": "noaa‑geomagnetic‑storms‑001",
+      "errors": [
+        "unicode_dash",
+        "fixable_by_normalization"
+      ],
+      "fixable": true
+    },
+    {
+      "experiment_id": "p03:uncertainty",
+      "question": "What can solar storms do to spacecraft?",
+      "strategy": "uncertainty",
+      "invalid_id": "noaa‑geomagnetic‑storms‑002",
+      "errors": [
+        "unicode_dash",
+        "fixable_by_normalization"
+      ],
+      "fixable": true
+    },
+    {
+      "experiment_id": "p03:uncertainty",
+      "question": "What can solar storms do to spacecraft?",
+      "strategy": "uncertainty",
+      "invalid_id": "noaa‑geomagnetic‑storms‑002",
+      "errors": [
+        "unicode_dash",
+        "fixable_by_normalization"
+      ],
+      "fixable": true
+    },
+    {
+      "experiment_id": "p04:citation",
+      "question": "What is the difference between active and passive remote sensing?",
+      "strategy": "citation",
+      "invalid_id": "nasa‑scan‑006",
+      "errors": [
+        "unicode_dash",
+        "fixable_by_normalization"
+      ],
+      "fixable": true
+    },
+    {
+      "experiment_id": "p04:citation",
+      "question": "What is the difference between active and passive remote sensing?",
+      "strategy": "citation",
+      "invalid_id": "nasa‑scan‑007",
+      "errors": [
+        "unicode_dash",
+        "fixable_by_normalization"
+      ],
+      "fixable": true
+    },
+    {
+      "experiment_id": "p04:citation",
+      "question": "What is the difference between active and passive remote sensing?",
+      "strategy": "citation",
+      "invalid_id": "nasa‑earth‑remote‑sensing‑010",
+      "errors": [
+        "unicode_dash",
+        "fixable_by_normalization"
+      ],
+      "fixable": true
+    },
+    {
+      "experiment_id": "p05:grounded",
+      "question": "How does the James Webb Space Telescope observe distant galaxies?",
+      "strategy": "grounded",
+      "invalid_id": "webb‑facts",
+      "errors": [
+        "unicode_dash",
+        "fixable_by_normalization"
+      ],
+      "fixable": true
+    },
+    {
+      "experiment_id": "p05:grounded",
+      "question": "How does the James Webb Space Telescope observe distant galaxies?",
+      "strategy": "grounded",
+      "invalid_id": "webb‑infrared",
+      "errors": [
+        "unicode_dash",
+        "fixable_by_normalization"
+      ],
+      "fixable": true
+    },
+    {
+      "experiment_id": "p05:grounded",
+      "question": "How does the James Webb Space Telescope observe distant galaxies?",
+      "strategy": "grounded",
+      "invalid_id": "webb‑orbit",
+      "errors": [
+        "unicode_dash",
+        "fixable_by_normalization"
+      ],
+      "fixable": true
+    },
+    {
+      "experiment_id": "p09:citation",
+      "question": "How do GPS satellites help determine a receiver's position?",
+      "strategy": "citation",
+      "invalid_id": " gps ",
+      "errors": [
+        "leading_trailing_whitespace",
+        "fixable_by_normalization"
+      ],
+      "fixable": true
+    },
+    {
+      "experiment_id": "p14:role",
+      "question": "What is the best orbit?",
+      "strategy": "role",
+      "invalid_id": "orb‑003",
+      "errors": [
+        "unicode_dash",
+        "fixable_by_normalization",
+        "nonexistent_chunk_id"
+      ],
+      "fixable": true
+    },
+    {
+      "experiment_id": "p14:role",
+      "question": "What is the best orbit?",
+      "strategy": "role",
+      "invalid_id": "orb‑003",
+      "errors": [
+        "unicode_dash",
+        "fixable_by_normalization",
+        "nonexistent_chunk_id"
+      ],
+      "fixable": true
+    },
+    {
+      "experiment_id": "p14:role",
+      "question": "What is the best orbit?",
+      "strategy": "role",
+      "invalid_id": "orb‑002",
+      "errors": [
+        "unicode_dash",
+        "fixable_by_normalization",
+        "nonexistent_chunk_id"
+      ],
+      "fixable": true
+    }
+  ]
+}

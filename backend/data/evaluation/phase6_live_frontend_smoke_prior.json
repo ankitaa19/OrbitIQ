@@ -1,0 +1,30 @@
+{
+  "http_status": 200,
+  "question": "What is a geostationary orbit and why does it stay above one longitude?",
+  "answer": "A **geostationary orbit** is a circular orbit that lies in Earth’s equatorial plane and has a period equal to the planet’s sidereal rotation (about 23 h 56 min). It is located roughly 35 786 km above the surface. Because the satellite’s orbital period matches the Earth’s rotation and its orbit is aligned with the equator, the satellite appears to hover over a single point on Earth’s surface, i.e., it stays above one longitude.  \n\n*Source: [orb‑003]*",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "abstained": false,
+  "usage": {
+    "completion_tokens": 496,
+    "prompt_tokens": 1754,
+    "total_tokens": 2250,
+    "input_tokens": 1754,
+    "output_tokens": 496
+  },
+  "latency_ms": 1171.58,
+  "citation_validation": {
+    "ids": ["orb‑003"],
+    "normalized_ids": ["orb-003"],
+    "valid_ids": ["orb-003"],
+    "invalid_ids": []
+  },
+  "sources": [
+    {"chunk_id":"orb-003","document_id":"nasa-launchpad-satellite-orbits","title":"NASA Launchpad: Satellite Orbits","publisher":"NASA eClips","source_url":"https://assets.science.nasa.gov/content/dam/science/cds/eclips/assets/documents/educator-guide-launchpad-satellite-orbits.pdf"},
+    {"chunk_id":"orb-001","document_id":"nasa-orbits","title":"Orbits and gravity","publisher":"NASA","source_url":"https://science.nasa.gov/solar-system/orbits-and-keplers-laws/"},
+    {"chunk_id":"nasa-planetary-orbits-001","document_id":"nasa-planetary-orbits","title":"Chapter 5: Planetary Orbits","publisher":"NASA Science","source_url":"https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/"},
+    {"chunk_id":"nasa-gravity-mechanics-002","document_id":"nasa-gravity-mechanics","title":"Chapter 3: Gravity & Mechanics","publisher":"NASA Science","source_url":"https://science.nasa.gov/learn/basics-of-space-flight/chapter3-4/"},
+    {"chunk_id":"nasa-reference-systems-003","document_id":"nasa-reference-systems","title":"Chapter 2: Reference Systems","publisher":"NASA Science","source_url":"https://science.nasa.gov/learn/basics-of-space-flight/chapter2-1/"}
+  ],
+  "record_note": "Preserved from the prior successful Playwright capture output before a later capture replaced the single-current-run artifact."
+}

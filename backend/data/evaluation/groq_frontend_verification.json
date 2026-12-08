@@ -1,0 +1,46 @@
+{
+  "result": "passed",
+  "pages_opened": [
+    "Overview",
+    "Ask OrbitIQ",
+    "Explore Knowledge",
+    "Retrieval Explorer",
+    "Evaluation Dashboard",
+    "Prompt Lab",
+    "About & Responsible AI"
+  ],
+  "page_load_ask_requests": 0,
+  "live_mode_checks": {
+    "beginner": {
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "usage_and_latency_rendered": true,
+      "source_links": 5
+    },
+    "standard": {
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "usage_and_latency_rendered": true,
+      "source_links": 5
+    },
+    "technical": {
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "usage_and_latency_rendered": true,
+      "source_links": 5
+    }
+  },
+  "followup_groq_response": true,
+  "saved_experiment_summary_loaded": {
+    "status": "completed",
+    "recorded_cases": 100,
+    "planned_cases": 100,
+    "provider_generations": 80
+  },
+  "retrieval_only_insufficient_evidence_fallback": true,
+  "live_tracking_abstention": "verified separately through POST /api/ask",
+  "browser_errors": 0,
+  "provider_generation_requests_during_frontend_verification": 7,
+  "frontend_request_token_details_saved": false,
+  "token_note": "These seven calls are excluded from the exact usage totals documented in phase4-groq-status.md; token usage was displayed and checked in browser but was not persisted by the verification script."
+}

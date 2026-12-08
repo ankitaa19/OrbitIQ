@@ -1,0 +1,61 @@
+{
+  "dataset_chunks": 23,
+  "test_queries": 4,
+  "judgment_provenance": "Author-curated relevance labels for a demonstration set; not independently or human-panel verified.",
+  "results": {
+    "minilm": {
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "model_load_seconds": 1.593,
+      "corpus_embedding_seconds": 2.186,
+      "faiss_build_seconds": 0.073,
+      "model_cache_size_bytes": 91578415,
+      "process_resident_memory_bytes": 265568256,
+      "test_metrics": {
+        "p1": 1.0,
+        "p3": 0.3333333333333333,
+        "r3": 1.0,
+        "mrr": 1.0,
+        "ndcg3": 1.0,
+        "mean_latency_ms": 5.490805643300216,
+        "median_latency_ms": 5.237416946329176,
+        "judged_queries": 3
+      }
+    },
+    "bge_small": {
+      "model": "BAAI/bge-small-en-v1.5",
+      "model_load_seconds": 1.85,
+      "corpus_embedding_seconds": 2.421,
+      "faiss_build_seconds": 0.118,
+      "model_cache_size_bytes": 134505940,
+      "process_resident_memory_bytes": 272449536,
+      "test_metrics": {
+        "p1": 1.0,
+        "p3": 0.3333333333333333,
+        "r3": 1.0,
+        "mrr": 1.0,
+        "ndcg3": 1.0,
+        "mean_latency_ms": 12.177250037590662,
+        "median_latency_ms": 12.34137499704957,
+        "judged_queries": 3
+      }
+    },
+    "mpnet": {
+      "model": "sentence-transformers/all-mpnet-base-v2",
+      "model_load_seconds": 2.225,
+      "corpus_embedding_seconds": 1.151,
+      "faiss_build_seconds": 0.104,
+      "model_cache_size_bytes": 438682922,
+      "process_resident_memory_bytes": 363069440,
+      "test_metrics": {
+        "p1": 1.0,
+        "p3": 0.3333333333333333,
+        "r3": 1.0,
+        "mrr": 1.0,
+        "ndcg3": 1.0,
+        "mean_latency_ms": 18.019680709888537,
+        "median_latency_ms": 15.237667015753686,
+        "judged_queries": 3
+      }
+    }
+  }
+}

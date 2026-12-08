@@ -1,0 +1,85 @@
+{
+  "split": "test",
+  "queries": [
+    {
+      "query_id": "heldout-orb-01",
+      "domain": "Orbital Mechanics",
+      "question": "How does orbital speed change when a satellite moves to a higher circular orbit?",
+      "expected_document_ids": [
+        "nasa-orbits"
+      ]
+    },
+    {
+      "query_id": "heldout-orb-02",
+      "domain": "Orbital Mechanics",
+      "question": "What altitude and orbit shape define a geostationary satellite orbit?",
+      "expected_document_ids": [
+        "nasa-launchpad-satellite-orbits"
+      ]
+    },
+    {
+      "query_id": "heldout-sat-01",
+      "domain": "Satellites and Spacecraft",
+      "question": "How does the Tracking and Data Relay Satellite System support spacecraft communications?",
+      "expected_document_ids": [
+        "nasa-satellite"
+      ]
+    },
+    {
+      "query_id": "heldout-sat-02",
+      "domain": "Satellites and Spacecraft",
+      "question": "What capabilities distinguish the Hubble Space Telescope observatory?",
+      "expected_document_ids": [
+        "nasa-webb-facts"
+      ]
+    },
+    {
+      "query_id": "heldout-mis-01",
+      "domain": "Space Missions and Exploration",
+      "question": "What is the purpose of mission operations after a spacecraft launches?",
+      "expected_document_ids": [
+        "nasa-perseverance"
+      ]
+    },
+    {
+      "query_id": "heldout-mis-02",
+      "domain": "Space Missions and Exploration",
+      "question": "What does a spacecraft do during its launch and ascent phase?",
+      "expected_document_ids": [
+        "nasa-perseverance"
+      ]
+    },
+    {
+      "query_id": "heldout-earth-01",
+      "domain": "Earth Observation and Space Applications",
+      "question": "How can satellite observations help track changes in forest cover?",
+      "expected_document_ids": [
+        "nasa-earthdata"
+      ]
+    },
+    {
+      "query_id": "heldout-earth-02",
+      "domain": "Earth Observation and Space Applications",
+      "question": "What is the role of the Landsat program in long-term land monitoring?",
+      "expected_document_ids": [
+        "nasa-earthdata"
+      ]
+    },
+    {
+      "query_id": "heldout-env-01",
+      "domain": "Space Environment and Astronomy",
+      "question": "How can solar activity affect satellites and radio communications?",
+      "expected_document_ids": [
+        "nasa-solar-storms"
+      ]
+    },
+    {
+      "query_id": "heldout-env-02",
+      "domain": "Space Environment and Astronomy",
+      "question": "What causes auroras in Earth’s upper atmosphere?",
+      "expected_document_ids": [
+        "nasa-solar-storms"
+      ]
+    }
+  ]
+}

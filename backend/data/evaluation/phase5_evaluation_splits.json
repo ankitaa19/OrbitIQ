@@ -1,0 +1,10 @@
+{
+  "original_judgments_used": 50,
+  "development": 30,
+  "validation": 20,
+  "test": 10,
+  "development_validation_source": "all 50 existing manually authored judgments partitioned by domain and sorted query id: 6/domain development, 4/domain validation",
+  "test_source": "10 newly authored questions; source-level document IDs verified present in seed corpus",
+  "isolation": "development for diagnosis, validation for selection, held-out test reserved for final once-only report",
+  "heldout_queries_sha256": "f39e37e133d17a20b4b48b2779f45f241f29e3539aa048bfbe59a7f18c237953"
+}

@@ -1,0 +1,76 @@
+{
+  "http_status": 200,
+  "question": "What is a geostationary orbit and why does it stay above one longitude?",
+  "answer": "A geostationary orbit (GEO) is a **circular, equatorial orbit** that lies about **35,786 km above Earth** and has a period equal to the planet’s **sidereal rotation** (≈ 23 h 56 min) [orb-003]. Because the satellite’s orbital speed matches Earth’s rotation, it remains fixed over the same point on the equator, appearing “stationary” above a single longitude to an observer on the ground [orb-003].",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "abstained": false,
+  "usage": {
+    "completion_tokens": 460,
+    "prompt_tokens": 1754,
+    "total_tokens": 2214,
+    "completion_time": 0.504922187,
+    "completion_tokens_details": {
+      "reasoning_tokens": 346
+    },
+    "prompt_time": 0.094271661,
+    "prompt_tokens_details": null,
+    "queue_time": 0.154974154,
+    "total_time": 0.599193848,
+    "input_tokens": 1754,
+    "output_tokens": 460
+  },
+  "latency_ms": 1853.73,
+  "citation_validation": {
+    "ids": [
+      "orb-003",
+      "orb-003"
+    ],
+    "normalized_ids": [
+      "orb-003",
+      "orb-003"
+    ],
+    "valid_ids": [
+      "orb-003",
+      "orb-003"
+    ],
+    "invalid_ids": []
+  },
+  "sources": [
+    {
+      "chunk_id": "orb-003",
+      "document_id": "nasa-launchpad-satellite-orbits",
+      "title": "NASA Launchpad: Satellite Orbits",
+      "publisher": "NASA eClips",
+      "source_url": "https://assets.science.nasa.gov/content/dam/science/cds/eclips/assets/documents/educator-guide-launchpad-satellite-orbits.pdf"
+    },
+    {
+      "chunk_id": "orb-001",
+      "document_id": "nasa-orbits",
+      "title": "Orbits and gravity",
+      "publisher": "NASA",
+      "source_url": "https://science.nasa.gov/solar-system/orbits-and-keplers-laws/"
+    },
+    {
+      "chunk_id": "nasa-planetary-orbits-001",
+      "document_id": "nasa-planetary-orbits",
+      "title": "Chapter 5: Planetary Orbits",
+      "publisher": "NASA Science",
+      "source_url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/"
+    },
+    {
+      "chunk_id": "nasa-gravity-mechanics-002",
+      "document_id": "nasa-gravity-mechanics",
+      "title": "Chapter 3: Gravity & Mechanics",
+      "publisher": "NASA Science",
+      "source_url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter3-4/"
+    },
+    {
+      "chunk_id": "nasa-reference-systems-003",
+      "document_id": "nasa-reference-systems",
+      "title": "Chapter 2: Reference Systems",
+      "publisher": "NASA Science",
+      "source_url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter2-1/"
+    }
+  ]
+}
