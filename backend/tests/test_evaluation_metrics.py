@@ -21,6 +21,12 @@ def test_empty_relevance_has_zero_metrics():
     assert metric_values(["a"],set(),3)=={"precision":0.0,"recall":0.0,"hit":0.0,"ndcg":0.0,"mrr":0.0}
 
 
+def test_mrr_obeys_the_requested_cutoff():
+    ranked=["irrelevant","relevant"]
+    assert metric_values(ranked,{"relevant"},1)["mrr"]==0.0
+    assert metric_values(ranked,{"relevant"},2)["mrr"]==pytest.approx(0.5)
+
+
 def test_invalid_cutoff_is_rejected():
     with pytest.raises(ValueError): metric_values(["a"],{"a"},0)
 

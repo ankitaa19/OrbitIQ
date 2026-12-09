@@ -16,3 +16,14 @@ backend/data/processed/*
 .DS_Store
 frontend/test-results/
 frontend/playwright-report/
+backend/data/evaluation/human_reviews_local.json
+backend/data/training/phase8-v2/training_reviews_local.json
+backend/data/evaluation/phase8-independent-v1/evaluation_reviews_local.json
+backend/data/models/
+backend/data/training/**/__pycache__/
+frontend/docs/screenshots/
+
+backend/data/training/phase8-v3/training_reviews_local.json
+backend/data/evaluation/phase8-independent-v2/evaluation_reviews_local.json
+
+*.tsbuildinfo

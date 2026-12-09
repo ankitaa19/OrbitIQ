@@ -79,7 +79,11 @@ Playwright uses Chromium and starts both services. Install the browser once with
 
 ## Pages
 
-The sidebar contains Overview, Ask OrbitIQ, Explore Knowledge, Retrieval Explorer, Evaluation Dashboard, Prompt Lab, and About & Responsible AI. Retrieval Explorer can call TF-IDF, FAISS dense, or production RRF hybrid retrieval, and can compare TF-IDF with dense retrieval. Prompt Lab can run one strategy or all five against shared retrieved evidence. API and provider failures appear as explicit states.
+The sidebar contains Overview, Ask OrbitIQ, Explore Knowledge, Retrieval Explorer, Evaluation Dashboard, Prompt Lab, and About & Responsible AI. Retrieval Explorer can call TF-IDF, FAISS dense, or production RRF hybrid retrieval, and can compare TF-IDF with dense retrieval. Prompt Lab retains the original five-strategy comparison and adds source-backed few-shot and validated structured single-run strategies. The Evaluation Dashboard reports actual runtime model architecture and the training quality gate, and provides a local reviewer interface for the prepared 20-answer subset and two responsible-AI cases. API and provider failures appear as explicit states.
+
+Phase 8 preserves the original candidate datasets and adds a corrected v3 set (116 pairs: 101 train, 15 validation) plus an AI-screened exploratory subset (87 pairs: 73 train, 14 validation). One local human review already exists; remaining reviews and the 50-case held-out benchmark remain pending. A real local MiniLM triplet-loss experiment ran for three epochs, but the fine-tuned checkpoint is exploratory only: held-out retrieval results were weaker on MRR@5 and nDCG@5, so pretrained MiniLM remains the production default. See the [Phase 8 measured results and limitations](docs/phase8-technical-enhancements.md) and [review guide](docs/phase8-review-guide.md). Historical datasets and evaluation artifacts are preserved.
+
+See the [Phase 8 final completion report](docs/phase8-final-completion-report.md) for exact test results, artifact locations, local startup commands, and remaining review gates.
 
 ## Limitations
 
@@ -98,3 +102,5 @@ See `docs/` for architecture, technical methods, evaluation, prompt review, setu
 ![OrbitIQ Overview](docs/screenshots/overview.png)
 
 Browse all seven section captures in [`docs/screenshots/`](docs/screenshots/README.md). Updated Phase 7 screenshots were captured at desktop and checked at a 390px mobile viewport with no horizontal overflow.
+
+The latest Phase 8 captures, including the live architecture and unrated human-review panels, are in [`docs/screenshots/phase8/`](docs/screenshots/phase8/README.md). Candidate review CSV/JSON files can be downloaded from the corresponding Export buttons; local review submissions are git-ignored and never uploaded.

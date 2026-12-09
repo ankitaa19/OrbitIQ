@@ -160,3 +160,63 @@ test('generated Markdown and math render safely with evidence-linked citations',
   await expect(rendered.locator('img,script')).toHaveCount(0);
   await expect(rendered.getByText(/No inline citation IDs match/)).toHaveCount(0);
 });
+
+test('evaluation dashboard displays runtime architecture and training gate status',async({page})=>{
+  await page.goto('/');await page.getByRole('button',{name:/Evaluation Dashboard/}).click();
+  await expect(page.getByRole('heading',{name:'Embedding architecture'})).toBeVisible();
+  await expect(page.getByText(/pretrained_inference/)).toBeVisible({timeout:60000});
+  await expect(page.getByText(/fine-tuning status/i)).toBeVisible();
+  await expect(page.getByText(/pending review/i)).toBeVisible();
+});
+
+test('human evaluation shows pending answers and posts only reviewer-entered ratings',async({page})=>{
+  const record={record_id:'P7-MOCK',pool:'balanced_20',domain:'Orbital mechanics',question_id:'mock-q',question:'How does orbit work?',prompt_strategy:'grounded',answer:'A saved generated answer [orb-001].',evidence:[{chunk_id:'orb-001',title:'Orbit source',chunk_text:'Evidence passage.',source_url:'https://nasa.gov/orbit'}],source_links:[],citation_audit:[],claims_for_verification:[],expected_abstention:false,reviews:[],review_status:'pending'};
+  let submission:any=null;
+  await page.route('**/api/evaluation/human-review',async route=>{
+    if(route.request().method()==='GET')return route.fulfill({status:200,contentType:'application/json',body:JSON.stringify({records:[record],summary:{records:1,completed_records:0,pending_records:1,review_submissions:0},human_entered_only:true})});
+    submission=route.request().postDataJSON();return route.fulfill({status:200,contentType:'application/json',body:JSON.stringify({saved:true,review_status:'in_progress',summary:{records:1,completed_records:0,pending_records:1,review_submissions:1}})});
+  });
+  await page.goto('/');await page.getByRole('button',{name:/Evaluation Dashboard/}).click();
+  await expect(page.getByText('0/1 records completed')).toBeVisible();
+  await expect(page.getByText('A saved generated answer')).toBeVisible();
+  await page.getByPlaceholder('Your initials or reviewer code').fill('reviewer-1');
+  await page.getByLabel('Factual correctness').selectOption('4');
+  await page.getByRole('button',{name:'Save review locally'}).click();
+  await expect(page.getByText('Review progress saved locally on this machine.')).toBeVisible();
+  await expect.poll(()=>submission?.scores?.factual_correctness).toBe(4);
+  expect(submission?.scores?.relevance).toBeUndefined();
+});
+
+test('Evaluation Dashboard exposes separate source-grounded training and held-out review workflows',async({page})=>{
+  await page.goto('/');await page.getByRole('button',{name:/Evaluation Dashboard/}).click();
+  const sections=page.locator('.dataset-review-section');
+  const training=sections.nth(0),heldout=sections.nth(1);
+  await expect(training.getByRole('heading',{name:'Training Dataset Review'})).toBeVisible();
+  await expect(training.getByText(/116 v3 candidate pairs/)).toBeVisible();
+  await expect(training.getByText(/101 train · 15 validation · 43 excluded · 115 pending · 1 approved/)).toBeVisible();
+  await expect(training.getByText(/232 hard negatives · 230 pending/)).toBeVisible();
+  await expect(training.getByText('Training Dataset Review',{exact:true})).toBeVisible();
+  await expect(training.getByText('Hard-negative candidates',{exact:true})).toBeVisible();
+  await expect(training.getByRole('link',{name:'Open source ↗'}).first()).toHaveAttribute('href',/^https:\/\//);
+  await training.getByRole('button',{name:'Next →'}).click();
+  await expect(training.locator('.dataset-nav b')).toContainText('2/115');
+  await expect(heldout.getByRole('heading',{name:'Held-out Evaluation Review'})).toBeVisible();
+  await expect(heldout.getByText(/50 candidates · 35 retrieval ranking · 15 abstention · 0 reviewed · 50 pending/)).toBeVisible();
+  await expect(heldout.getByText(/final evaluation, never training or model selection/)).toBeVisible();
+});
+
+test('dataset review filters and export endpoints return validated local review data',async({page,request})=>{
+  const training=await request.get('http://127.0.0.1:8020/api/training/review/export?format=csv');
+  const heldout=await request.get('http://127.0.0.1:8020/api/evaluation/heldout-review/export?format=json');
+  expect(training.ok()).toBeTruthy();expect(training.headers()['content-disposition']).toContain('orbitiq-training-review.csv');
+  expect((await training.text()).split('\r\n')[0]).toContain('positive_source_url');
+  expect(heldout.ok()).toBeTruthy();expect(heldout.headers()['content-disposition']).toContain('orbitiq-heldout-review.json');
+  const exported=await heldout.json();expect(exported.records).toHaveLength(50);expect(exported.counts.pending).toBe(50);
+  await page.goto('/');await page.getByRole('button',{name:/Evaluation Dashboard/}).click();
+  const trainingPanel=page.locator('.dataset-review-section').first();
+  await trainingPanel.getByLabel('Status').selectOption('approved');
+  await expect(trainingPanel.getByText(/development_query:ear-01:nasa-earth-remote-sensing/)).toBeVisible();
+  await trainingPanel.getByLabel('Status').selectOption('pending');
+  await trainingPanel.getByLabel('Domain').selectOption({label:'Earth observation'});
+  await expect(trainingPanel.locator('.dataset-nav b')).toContainText(/\/\d+ · /);
+});

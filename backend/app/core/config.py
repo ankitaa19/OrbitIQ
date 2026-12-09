@@ -12,7 +12,7 @@ class Settings(BaseSettings):
     embedding_model: str = "sentence-transformers/all-MiniLM-L6-v2"
     embedding_revision: str = "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
     data_dir: Path = Path("backend/data")
-    cors_origins: str = "http://localhost:3000"
+    cors_origins: str = "http://localhost:3020,http://127.0.0.1:3020"
     retrieval_threshold: float = 0.22
     retrieval_strong_threshold: float = 0.45
     openai_api_key: str | None = Field(default=None, validation_alias=AliasChoices("OPENAI_API_KEY", "ORBITIQ_OPENAI_API_KEY"))

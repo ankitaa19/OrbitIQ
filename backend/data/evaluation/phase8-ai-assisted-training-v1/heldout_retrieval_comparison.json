@@ -1,0 +1,2866 @@
+{
+  "protocol": "Held-out cases accessed only after model-selection decision was written. AI-assisted source-document judgments; not human relevance labels.",
+  "heldout_answerable_cases": 35,
+  "heldout_abstention_cases": 15,
+  "total_heldout_cases": 50,
+  "pretrained": {
+    "model": "pretrained MiniLM",
+    "parameter_count": 22713216,
+    "parameter_bytes_fp32_estimate": 90852864,
+    "corpus_embedding_ms": 4217.221,
+    "mean_query_embedding_ms": 9.226,
+    "median_query_embedding_ms": 8.426,
+    "mean_similarity_search_ms": 0.09,
+    "median_similarity_search_ms": 0.046,
+    "aggregate": {
+      "precision@1": 0.7142857142857143,
+      "recall@1": 0.7142857142857143,
+      "hit@1": 0.7142857142857143,
+      "ndcg@1": 0.7142857142857143,
+      "mrr@1": 0.7142857142857143,
+      "precision@3": 0.3142857142857143,
+      "recall@3": 0.9428571428571428,
+      "hit@3": 0.9428571428571428,
+      "ndcg@3": 0.8397939788775535,
+      "mrr@3": 0.8047619047619047,
+      "precision@5": 0.18857142857142858,
+      "recall@5": 0.9428571428571428,
+      "hit@5": 0.9428571428571428,
+      "ndcg@5": 0.8397939788775535,
+      "mrr@5": 0.8047619047619047
+    },
+    "per_query": [
+      {
+        "record_id": "difficult:nasa-earth-now-dashboard",
+        "question": "What should analysts consider when applying near-real-time satellite observations to disaster response or agriculture?",
+        "relevant_source_documents": [
+          "nasa-earth-now-dashboard"
+        ],
+        "top5_document_ids": [
+          "nasa-earth-now-dashboard",
+          "nasa-earthdata",
+          "nasa-tdrs",
+          "nasa-earth-system-observatory",
+          "nasa-earth-remote-sensing"
+        ],
+        "top5_chunk_ids": [
+          "nasa-earth-now-dashboard-001",
+          "earth-observation",
+          "nasa-tdrs-001",
+          "nasa-earth-system-observatory-002",
+          "nasa-earth-remote-sensing-012"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 11.43,
+        "similarity_search_ms": 1.131
+      },
+      {
+        "record_id": "faq:phase3-faq-075",
+        "question": "What kinds of information are shown in NASA's Earth Now dashboard?",
+        "relevant_source_documents": [
+          "nasa-earth-now-dashboard"
+        ],
+        "top5_document_ids": [
+          "nasa-earth-now-dashboard",
+          "nasa-atmosphere",
+          "nasa-earth-system-observatory",
+          "nasa-earthdata",
+          "nasa-earth-remote-sensing"
+        ],
+        "top5_chunk_ids": [
+          "nasa-earth-now-dashboard-001",
+          "nasa-atmosphere-010",
+          "nasa-earth-system-observatory-002",
+          "earth-observation",
+          "nasa-earth-remote-sensing-015"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 10.639,
+        "similarity_search_ms": 0.089
+      },
+      {
+        "record_id": "faq:phase3-faq-076",
+        "question": "How can near-real-time satellite observations help disaster response?",
+        "relevant_source_documents": [
+          "nasa-earth-now-dashboard"
+        ],
+        "top5_document_ids": [
+          "nasa-earth-now-dashboard",
+          "nasa-tdrs",
+          "nasa-earthdata",
+          "nasa-scan",
+          "nasa-earth-system-observatory"
+        ],
+        "top5_chunk_ids": [
+          "nasa-earth-now-dashboard-001",
+          "nasa-tdrs-001",
+          "earth-observation",
+          "nasa-scan-004",
+          "nasa-earth-system-observatory-002"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 13.719,
+        "similarity_search_ms": 0.049
+      },
+      {
+        "record_id": "faq:phase3-faq-077",
+        "question": "Why should analysts check how a near-real-time satellite product was processed?",
+        "relevant_source_documents": [
+          "nasa-earth-now-dashboard"
+        ],
+        "top5_document_ids": [
+          "nasa-earth-now-dashboard",
+          "nasa-scan",
+          "nasa-earthdata",
+          "nasa-tdrs",
+          "nasa-science-instruments"
+        ],
+        "top5_chunk_ids": [
+          "nasa-earth-now-dashboard-001",
+          "nasa-scan-003",
+          "earth-observation",
+          "nasa-tdrs-001",
+          "nasa-science-instruments-001"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 8.846,
+        "similarity_search_ms": 0.06
+      },
+      {
+        "record_id": "faq:phase3-faq-078",
+        "question": "How can Earth observations support agriculture?",
+        "relevant_source_documents": [
+          "nasa-earth-now-dashboard"
+        ],
+        "top5_document_ids": [
+          "nasa-earthdata",
+          "nasa-earth-remote-sensing",
+          "nasa-earth-now-dashboard",
+          "nasa-earth-system-observatory",
+          "nasa-earth-science-missions"
+        ],
+        "top5_chunk_ids": [
+          "earth-observation",
+          "nasa-earth-remote-sensing-006",
+          "nasa-earth-remote-sensing-007",
+          "nasa-earth-remote-sensing-015",
+          "nasa-earth-now-dashboard-001"
+        ],
+        "metrics": {
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit@1": 0.0,
+          "ndcg@1": 0.0,
+          "mrr@1": 0.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 0.5,
+          "mrr@3": 0.3333333333333333,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 0.5,
+          "mrr@5": 0.3333333333333333
+        },
+        "query_embedding_ms": 7.43,
+        "similarity_search_ms": 0.042
+      },
+      {
+        "record_id": "paraphrase:phase3-faq-075",
+        "question": "What information about Earth does NASA's Earth Now dashboard display?",
+        "relevant_source_documents": [
+          "nasa-earth-now-dashboard"
+        ],
+        "top5_document_ids": [
+          "nasa-earth-now-dashboard",
+          "nasa-atmosphere",
+          "nasa-earth-remote-sensing",
+          "nasa-earth-system-observatory",
+          "nasa-earthdata"
+        ],
+        "top5_chunk_ids": [
+          "nasa-earth-now-dashboard-001",
+          "nasa-atmosphere-010",
+          "nasa-earth-remote-sensing-015",
+          "nasa-earth-remote-sensing-012",
+          "nasa-earth-system-observatory-002"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 7.372,
+        "similarity_search_ms": 0.042
+      },
+      {
+        "record_id": "difficult:nasa-launch",
+        "question": "How do launch-site location and launch-window timing affect mission planning?",
+        "relevant_source_documents": [
+          "nasa-launch"
+        ],
+        "top5_document_ids": [
+          "nasa-launch",
+          "nasa-spacecraft-navigation",
+          "nasa-cruise",
+          "nasa-mission-inception",
+          "gps-basics"
+        ],
+        "top5_chunk_ids": [
+          "nasa-launch-013",
+          "nasa-launch-001",
+          "nasa-launch-012",
+          "nasa-launch-016",
+          "nasa-launch-017"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 8.041,
+        "similarity_search_ms": 0.044
+      },
+      {
+        "record_id": "faq:phase3-faq-051",
+        "question": "What happens during a spacecraft launch?",
+        "relevant_source_documents": [
+          "nasa-launch"
+        ],
+        "top5_document_ids": [
+          "nasa-launch",
+          "nasa-spacecraft-navigation",
+          "nasa-trajectories",
+          "nasa-gravity-mechanics",
+          "nasa-cruise"
+        ],
+        "top5_chunk_ids": [
+          "nasa-launch-016",
+          "nasa-launch-001",
+          "nasa-launch-017",
+          "nasa-launch-014",
+          "nasa-launch-002"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 7.164,
+        "similarity_search_ms": 0.043
+      },
+      {
+        "record_id": "faq:phase3-faq-052",
+        "question": "Why can a launch site's location affect a mission?",
+        "relevant_source_documents": [
+          "nasa-launch"
+        ],
+        "top5_document_ids": [
+          "nasa-launch",
+          "nasa-gravity-mechanics",
+          "nasa-orbits",
+          "nasa-spacecraft-navigation",
+          "nasa-mission-inception"
+        ],
+        "top5_chunk_ids": [
+          "nasa-launch-012",
+          "nasa-launch-013",
+          "nasa-launch-001",
+          "nasa-launch-011",
+          "nasa-launch-016"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 7.664,
+        "similarity_search_ms": 0.058
+      },
+      {
+        "record_id": "faq:phase3-faq-053",
+        "question": "Why are launch windows important?",
+        "relevant_source_documents": [
+          "nasa-launch"
+        ],
+        "top5_document_ids": [
+          "nasa-launch",
+          "nasa-spacecraft-navigation",
+          "nasa-mission-inception",
+          "nasa-cruise",
+          "nasa-spacecraft-telecom"
+        ],
+        "top5_chunk_ids": [
+          "nasa-launch-012",
+          "nasa-launch-016",
+          "nasa-launch-001",
+          "nasa-launch-002",
+          "nasa-launch-013"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 8.292,
+        "similarity_search_ms": 0.046
+      },
+      {
+        "record_id": "faq:phase3-faq-054",
+        "question": "Why do rockets carry oxidizer?",
+        "relevant_source_documents": [
+          "nasa-launch"
+        ],
+        "top5_document_ids": [
+          "nasa-launch",
+          "nasa-trajectories",
+          "nasa-gravity-mechanics",
+          "nasa-spacecraft-classification",
+          "nasa-atmosphere"
+        ],
+        "top5_chunk_ids": [
+          "nasa-launch-002",
+          "nasa-trajectories-008",
+          "nasa-gravity-mechanics-003",
+          "nasa-launch-008",
+          "nasa-spacecraft-classification-003"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 5.912,
+        "similarity_search_ms": 0.081
+      },
+      {
+        "record_id": "paraphrase:phase3-faq-051",
+        "question": "What are the main events in a spacecraft launch?",
+        "relevant_source_documents": [
+          "nasa-launch"
+        ],
+        "top5_document_ids": [
+          "nasa-launch",
+          "nasa-cruise",
+          "nasa-spacecraft-navigation",
+          "nasa-mission-inception",
+          "nasa-spacecraft-classification"
+        ],
+        "top5_chunk_ids": [
+          "nasa-launch-001",
+          "nasa-launch-016",
+          "nasa-launch-017",
+          "nasa-cruise-005",
+          "nasa-launch-013"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 7.395,
+        "similarity_search_ms": 0.041
+      },
+      {
+        "record_id": "difficult:nasa-spacecraft-classification",
+        "question": "How do orbiters, landers, rovers, sample-return missions, and space observatories differ in their roles?",
+        "relevant_source_documents": [
+          "nasa-spacecraft-classification"
+        ],
+        "top5_document_ids": [
+          "nasa-perseverance",
+          "nasa-spacecraft-classification",
+          "nasa-mission-inception",
+          "nasa-spacecraft-navigation",
+          "nasa-science-instruments"
+        ],
+        "top5_chunk_ids": [
+          "mars",
+          "nasa-spacecraft-classification-001",
+          "nasa-mission-inception-002",
+          "nasa-spacecraft-classification-004",
+          "nasa-spacecraft-classification-002"
+        ],
+        "metrics": {
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit@1": 0.0,
+          "ndcg@1": 0.0,
+          "mrr@1": 0.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 0.6309297535714575,
+          "mrr@3": 0.5,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 0.6309297535714575,
+          "mrr@5": 0.5
+        },
+        "query_embedding_ms": 8.967,
+        "similarity_search_ms": 0.044
+      },
+      {
+        "record_id": "difficult:nasa-spacecraft-navigation",
+        "question": "How do reference trajectories, orbit determination, and path corrections work together in spacecraft navigation?",
+        "relevant_source_documents": [
+          "nasa-spacecraft-navigation"
+        ],
+        "top5_document_ids": [
+          "nasa-spacecraft-navigation",
+          "nasa-reference-systems",
+          "nasa-planetary-orbits",
+          "nasa-cruise",
+          "nasa-orbits"
+        ],
+        "top5_chunk_ids": [
+          "nasa-spacecraft-navigation-001",
+          "nasa-spacecraft-navigation-002",
+          "nasa-spacecraft-navigation-003",
+          "nasa-spacecraft-navigation-015",
+          "nasa-spacecraft-navigation-007"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 9.017,
+        "similarity_search_ms": 0.073
+      },
+      {
+        "record_id": "difficult:nasa-tdrs",
+        "question": "How do NASA relay satellites help low-orbit missions send information between spacecraft and Earth?",
+        "relevant_source_documents": [
+          "nasa-tdrs"
+        ],
+        "top5_document_ids": [
+          "nasa-tdrs",
+          "nasa-scan",
+          "nasa-spacecraft-classification",
+          "nasa-spacecraft-telecom",
+          "gps-basics"
+        ],
+        "top5_chunk_ids": [
+          "nasa-tdrs-001",
+          "nasa-scan-004",
+          "nasa-scan-001",
+          "nasa-spacecraft-classification-007",
+          "nasa-scan-009"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 10.543,
+        "similarity_search_ms": 0.042
+      },
+      {
+        "record_id": "faq:phase3-faq-005",
+        "question": "What is the purpose of NASA's Tracking and Data Relay Satellites?",
+        "relevant_source_documents": [
+          "nasa-tdrs"
+        ],
+        "top5_document_ids": [
+          "nasa-tdrs",
+          "nasa-scan",
+          "nasa-spacecraft-classification",
+          "nasa-science-instruments",
+          "gps-basics"
+        ],
+        "top5_chunk_ids": [
+          "nasa-tdrs-001",
+          "nasa-scan-004",
+          "nasa-scan-001",
+          "nasa-scan-007",
+          "nasa-spacecraft-classification-007"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 8.354,
+        "similarity_search_ms": 0.104
+      },
+      {
+        "record_id": "faq:phase3-faq-006",
+        "question": "Why do low Earth orbit spacecraft use data relay satellites?",
+        "relevant_source_documents": [
+          "nasa-tdrs"
+        ],
+        "top5_document_ids": [
+          "nasa-tdrs",
+          "nasa-scan",
+          "nasa-spacecraft-classification",
+          "nasa-spacecraft-telecom",
+          "nasa-satellite"
+        ],
+        "top5_chunk_ids": [
+          "nasa-tdrs-001",
+          "nasa-scan-004",
+          "nasa-tdrs-002",
+          "nasa-spacecraft-classification-007",
+          "nasa-spacecraft-telecom-011"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 7.238,
+        "similarity_search_ms": 0.125
+      },
+      {
+        "record_id": "faq:phase3-faq-007",
+        "question": "Which NASA missions have used TDRS communications?",
+        "relevant_source_documents": [
+          "nasa-tdrs"
+        ],
+        "top5_document_ids": [
+          "nasa-tdrs",
+          "nasa-scan",
+          "nasa-spacecraft-classification",
+          "nasa-spacecraft-telecom",
+          "nasa-earth-remote-sensing"
+        ],
+        "top5_chunk_ids": [
+          "nasa-tdrs-002",
+          "nasa-tdrs-001",
+          "nasa-scan-004",
+          "nasa-spacecraft-classification-007",
+          "nasa-scan-009"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 6.96,
+        "similarity_search_ms": 0.04
+      },
+      {
+        "record_id": "faq:phase3-faq-008",
+        "question": "How does a TDRS relay network connect a spacecraft to Earth?",
+        "relevant_source_documents": [
+          "nasa-tdrs"
+        ],
+        "top5_document_ids": [
+          "nasa-tdrs",
+          "nasa-scan",
+          "nasa-spacecraft-classification",
+          "nasa-spacecraft-telecom",
+          "nasa-satellite"
+        ],
+        "top5_chunk_ids": [
+          "nasa-tdrs-001",
+          "nasa-tdrs-002",
+          "nasa-scan-004",
+          "nasa-spacecraft-classification-007",
+          "nasa-scan-009"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 9.546,
+        "similarity_search_ms": 0.041
+      },
+      {
+        "record_id": "faq:phase3-faq-009",
+        "question": "What is the difference between a flyby spacecraft and an orbiter?",
+        "relevant_source_documents": [
+          "nasa-spacecraft-classification"
+        ],
+        "top5_document_ids": [
+          "nasa-spacecraft-classification",
+          "nasa-orbits",
+          "nasa-cruise",
+          "nasa-spacecraft-navigation",
+          "nasa-planetary-orbits"
+        ],
+        "top5_chunk_ids": [
+          "nasa-spacecraft-classification-002",
+          "orb-001",
+          "nasa-spacecraft-classification-001",
+          "nasa-cruise-001",
+          "nasa-spacecraft-classification-003"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 10.235,
+        "similarity_search_ms": 0.063
+      },
+      {
+        "record_id": "faq:phase3-faq-010",
+        "question": "How does a lander differ from a rover?",
+        "relevant_source_documents": [
+          "nasa-spacecraft-classification"
+        ],
+        "top5_document_ids": [
+          "nasa-perseverance",
+          "nasa-spacecraft-classification",
+          "nasa-earth-remote-sensing",
+          "nasa-earthdata",
+          "nasa-science-instruments"
+        ],
+        "top5_chunk_ids": [
+          "mars",
+          "nasa-spacecraft-classification-004",
+          "nasa-spacecraft-classification-006",
+          "perseverance",
+          "nasa-earth-remote-sensing-006"
+        ],
+        "metrics": {
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit@1": 0.0,
+          "ndcg@1": 0.0,
+          "mrr@1": 0.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 0.6309297535714575,
+          "mrr@3": 0.5,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 0.6309297535714575,
+          "mrr@5": 0.5
+        },
+        "query_embedding_ms": 11.579,
+        "similarity_search_ms": 0.044
+      },
+      {
+        "record_id": "faq:phase3-faq-011",
+        "question": "What does a sample-return mission do?",
+        "relevant_source_documents": [
+          "nasa-spacecraft-classification"
+        ],
+        "top5_document_ids": [
+          "nasa-mission-inception",
+          "nasa-spacecraft-navigation",
+          "nasa-cruise",
+          "nasa-launch",
+          "nasa-science-instruments"
+        ],
+        "top5_chunk_ids": [
+          "nasa-mission-inception-004",
+          "nasa-mission-inception-002",
+          "nasa-spacecraft-navigation-003",
+          "nasa-cruise-009",
+          "nasa-spacecraft-navigation-015"
+        ],
+        "metrics": {
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit@1": 0.0,
+          "ndcg@1": 0.0,
+          "mrr@1": 0.0,
+          "precision@3": 0.0,
+          "recall@3": 0.0,
+          "hit@3": 0.0,
+          "ndcg@3": 0.0,
+          "mrr@3": 0.0,
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "hit@5": 0.0,
+          "ndcg@5": 0.0,
+          "mrr@5": 0.0
+        },
+        "query_embedding_ms": 10.0,
+        "similarity_search_ms": 0.1
+      },
+      {
+        "record_id": "faq:phase3-faq-012",
+        "question": "What is a space observatory?",
+        "relevant_source_documents": [
+          "nasa-spacecraft-classification"
+        ],
+        "top5_document_ids": [
+          "nasa-webb-facts",
+          "nasa-atmosphere",
+          "nasa-spacecraft-classification",
+          "nasa-exoplanets",
+          "nasa-earth-remote-sensing"
+        ],
+        "top5_chunk_ids": [
+          "webb-facts",
+          "nasa-atmosphere-010",
+          "nasa-spacecraft-classification-007",
+          "nasa-spacecraft-classification-006",
+          "nasa-exoplanets-006"
+        ],
+        "metrics": {
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit@1": 0.0,
+          "ndcg@1": 0.0,
+          "mrr@1": 0.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 0.5,
+          "mrr@3": 0.3333333333333333,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 0.5,
+          "mrr@5": 0.3333333333333333
+        },
+        "query_embedding_ms": 5.086,
+        "similarity_search_ms": 0.039
+      },
+      {
+        "record_id": "faq:phase3-faq-021",
+        "question": "What is a mission reference trajectory?",
+        "relevant_source_documents": [
+          "nasa-spacecraft-navigation"
+        ],
+        "top5_document_ids": [
+          "nasa-spacecraft-navigation",
+          "nasa-planetary-orbits",
+          "nasa-orbits",
+          "nasa-spacecraft-classification",
+          "nasa-cruise"
+        ],
+        "top5_chunk_ids": [
+          "nasa-spacecraft-navigation-001",
+          "nasa-spacecraft-navigation-002",
+          "nasa-spacecraft-navigation-015",
+          "nasa-spacecraft-navigation-013",
+          "nasa-spacecraft-navigation-003"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 4.858,
+        "similarity_search_ms": 0.037
+      },
+      {
+        "record_id": "faq:phase3-faq-022",
+        "question": "What does orbit determination mean?",
+        "relevant_source_documents": [
+          "nasa-spacecraft-navigation"
+        ],
+        "top5_document_ids": [
+          "nasa-orbits",
+          "nasa-planetary-orbits",
+          "nasa-spacecraft-navigation",
+          "nasa-earthdata",
+          "nasa-reference-systems"
+        ],
+        "top5_chunk_ids": [
+          "orb-001",
+          "nasa-planetary-orbits-002",
+          "nasa-planetary-orbits-001",
+          "nasa-spacecraft-navigation-015",
+          "kepler"
+        ],
+        "metrics": {
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit@1": 0.0,
+          "ndcg@1": 0.0,
+          "mrr@1": 0.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 0.5,
+          "mrr@3": 0.3333333333333333,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 0.5,
+          "mrr@5": 0.3333333333333333
+        },
+        "query_embedding_ms": 7.5,
+        "similarity_search_ms": 0.076
+      },
+      {
+        "record_id": "faq:phase3-faq-023",
+        "question": "How can a spacecraft correct its flight path?",
+        "relevant_source_documents": [
+          "nasa-spacecraft-navigation"
+        ],
+        "top5_document_ids": [
+          "nasa-spacecraft-navigation",
+          "nasa-cruise",
+          "nasa-orbits",
+          "nasa-reference-systems",
+          "nasa-trajectories"
+        ],
+        "top5_chunk_ids": [
+          "nasa-spacecraft-navigation-001",
+          "nasa-spacecraft-navigation-003",
+          "nasa-spacecraft-navigation-002",
+          "nasa-spacecraft-navigation-004",
+          "nasa-spacecraft-navigation-013"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 25.327,
+        "similarity_search_ms": 0.076
+      },
+      {
+        "record_id": "faq:phase3-faq-024",
+        "question": "Why are tracking measurements interpreted in a reference frame?",
+        "relevant_source_documents": [
+          "nasa-spacecraft-navigation"
+        ],
+        "top5_document_ids": [
+          "nasa-spacecraft-navigation",
+          "nasa-reference-systems",
+          "nasa-spacecraft-telecom",
+          "nasa-earth-remote-sensing",
+          "nasa-science-instruments"
+        ],
+        "top5_chunk_ids": [
+          "nasa-spacecraft-navigation-015",
+          "nasa-spacecraft-navigation-007",
+          "nasa-spacecraft-navigation-010",
+          "nasa-reference-systems-006",
+          "nasa-spacecraft-navigation-012"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 8.775,
+        "similarity_search_ms": 0.044
+      },
+      {
+        "record_id": "paraphrase:phase3-faq-005",
+        "question": "What role do NASA Tracking and Data Relay Satellites serve?",
+        "relevant_source_documents": [
+          "nasa-tdrs"
+        ],
+        "top5_document_ids": [
+          "nasa-tdrs",
+          "nasa-scan",
+          "nasa-spacecraft-classification",
+          "nasa-satellite",
+          "nasa-science-instruments"
+        ],
+        "top5_chunk_ids": [
+          "nasa-tdrs-001",
+          "nasa-scan-004",
+          "nasa-spacecraft-classification-007",
+          "nasa-scan-003",
+          "nasa-scan-001"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 5.852,
+        "similarity_search_ms": 0.039
+      },
+      {
+        "record_id": "paraphrase:phase3-faq-009",
+        "question": "How do a flyby spacecraft and an orbiter differ in their mission paths?",
+        "relevant_source_documents": [
+          "nasa-spacecraft-classification"
+        ],
+        "top5_document_ids": [
+          "nasa-spacecraft-classification",
+          "nasa-spacecraft-navigation",
+          "nasa-orbits",
+          "nasa-cruise",
+          "nasa-planetary-orbits"
+        ],
+        "top5_chunk_ids": [
+          "nasa-spacecraft-classification-002",
+          "nasa-spacecraft-navigation-001",
+          "orb-001",
+          "nasa-cruise-001",
+          "nasa-spacecraft-classification-001"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 8.426,
+        "similarity_search_ms": 0.07
+      },
+      {
+        "record_id": "difficult:nasa-magnetosphere",
+        "question": "How does the magnetosphere respond to solar wind, and why is it not an impermeable shield?",
+        "relevant_source_documents": [
+          "nasa-magnetosphere"
+        ],
+        "top5_document_ids": [
+          "noaa-geomagnetic-storms",
+          "nasa-magnetosphere",
+          "noaa-solar-wind",
+          "nasa-solar-storms",
+          "nasa-science-instruments"
+        ],
+        "top5_chunk_ids": [
+          "noaa-geomagnetic-storms-001",
+          "nasa-magnetosphere-001",
+          "noaa-solar-wind-002",
+          "noaa-solar-wind-001",
+          "sun-weather"
+        ],
+        "metrics": {
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit@1": 0.0,
+          "ndcg@1": 0.0,
+          "mrr@1": 0.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 0.6309297535714575,
+          "mrr@3": 0.5,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 0.6309297535714575,
+          "mrr@5": 0.5
+        },
+        "query_embedding_ms": 8.926,
+        "similarity_search_ms": 0.153
+      },
+      {
+        "record_id": "faq:phase3-faq-099",
+        "question": "What is Earth's magnetosphere?",
+        "relevant_source_documents": [
+          "nasa-magnetosphere"
+        ],
+        "top5_document_ids": [
+          "nasa-magnetosphere",
+          "noaa-geomagnetic-storms",
+          "noaa-solar-wind",
+          "nasa-solar-storms",
+          "nasa-earth-science-missions"
+        ],
+        "top5_chunk_ids": [
+          "nasa-magnetosphere-001",
+          "noaa-geomagnetic-storms-002",
+          "noaa-geomagnetic-storms-001",
+          "noaa-solar-wind-002",
+          "nasa-magnetosphere-002"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 13.067,
+        "similarity_search_ms": 0.048
+      },
+      {
+        "record_id": "faq:phase3-faq-100",
+        "question": "Is Earth's magnetosphere an impermeable shield?",
+        "relevant_source_documents": [
+          "nasa-magnetosphere"
+        ],
+        "top5_document_ids": [
+          "nasa-magnetosphere",
+          "noaa-geomagnetic-storms",
+          "noaa-solar-wind",
+          "nasa-solar-storms",
+          "nasa-science-instruments"
+        ],
+        "top5_chunk_ids": [
+          "nasa-magnetosphere-001",
+          "noaa-geomagnetic-storms-001",
+          "noaa-geomagnetic-storms-002",
+          "noaa-solar-wind-002",
+          "nasa-magnetosphere-002"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 6.448,
+        "similarity_search_ms": 0.04
+      },
+      {
+        "record_id": "faq:phase3-faq-101",
+        "question": "How does the solar wind shape Earth's magnetosphere?",
+        "relevant_source_documents": [
+          "nasa-magnetosphere"
+        ],
+        "top5_document_ids": [
+          "noaa-geomagnetic-storms",
+          "noaa-solar-wind",
+          "nasa-magnetosphere",
+          "nasa-solar-storms",
+          "nasa-science-instruments"
+        ],
+        "top5_chunk_ids": [
+          "noaa-geomagnetic-storms-001",
+          "noaa-solar-wind-001",
+          "noaa-solar-wind-002",
+          "nasa-magnetosphere-001",
+          "noaa-geomagnetic-storms-002"
+        ],
+        "metrics": {
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit@1": 0.0,
+          "ndcg@1": 0.0,
+          "mrr@1": 0.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 0.5,
+          "mrr@3": 0.3333333333333333,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 0.5,
+          "mrr@5": 0.3333333333333333
+        },
+        "query_embedding_ms": 13.791,
+        "similarity_search_ms": 0.05
+      },
+      {
+        "record_id": "faq:phase3-faq-102",
+        "question": "Why do scientists monitor the magnetosphere?",
+        "relevant_source_documents": [
+          "nasa-magnetosphere"
+        ],
+        "top5_document_ids": [
+          "noaa-geomagnetic-storms",
+          "nasa-science-instruments",
+          "nasa-magnetosphere",
+          "noaa-solar-wind",
+          "nasa-earth-remote-sensing"
+        ],
+        "top5_chunk_ids": [
+          "noaa-geomagnetic-storms-002",
+          "nasa-science-instruments-006",
+          "nasa-science-instruments-005",
+          "nasa-magnetosphere-001",
+          "nasa-magnetosphere-002"
+        ],
+        "metrics": {
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit@1": 0.0,
+          "ndcg@1": 0.0,
+          "mrr@1": 0.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 0.5,
+          "mrr@3": 0.3333333333333333,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 0.5,
+          "mrr@5": 0.3333333333333333
+        },
+        "query_embedding_ms": 11.712,
+        "similarity_search_ms": 0.045
+      },
+      {
+        "record_id": "paraphrase:phase3-faq-099",
+        "question": "What is the name for the region surrounding Earth that interacts with solar wind?",
+        "relevant_source_documents": [
+          "nasa-magnetosphere"
+        ],
+        "top5_document_ids": [
+          "noaa-solar-wind",
+          "noaa-geomagnetic-storms",
+          "nasa-earth-science-missions",
+          "nasa-atmosphere",
+          "nasa-solar-storms"
+        ],
+        "top5_chunk_ids": [
+          "noaa-solar-wind-002",
+          "noaa-solar-wind-001",
+          "noaa-geomagnetic-storms-001",
+          "nasa-earth-science-missions-001",
+          "nasa-atmosphere-005"
+        ],
+        "metrics": {
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit@1": 0.0,
+          "ndcg@1": 0.0,
+          "mrr@1": 0.0,
+          "precision@3": 0.0,
+          "recall@3": 0.0,
+          "hit@3": 0.0,
+          "ndcg@3": 0.0,
+          "mrr@3": 0.0,
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "hit@5": 0.0,
+          "ndcg@5": 0.0,
+          "mrr@5": 0.0
+        },
+        "query_embedding_ms": 6.816,
+        "similarity_search_ms": 0.043
+      }
+    ]
+  },
+  "fine_tuned": {
+    "model": "AI-assisted exploratory fine-tuned MiniLM",
+    "parameter_count": 22713216,
+    "parameter_bytes_fp32_estimate": 90852864,
+    "corpus_embedding_ms": 2329.508,
+    "mean_query_embedding_ms": 5.559,
+    "median_query_embedding_ms": 5.391,
+    "mean_similarity_search_ms": 0.047,
+    "median_similarity_search_ms": 0.041,
+    "aggregate": {
+      "precision@1": 0.6,
+      "recall@1": 0.6,
+      "hit@1": 0.6,
+      "ndcg@1": 0.6,
+      "mrr@1": 0.6,
+      "precision@3": 0.3047619047619048,
+      "recall@3": 0.9142857142857143,
+      "hit@3": 0.9142857142857143,
+      "ndcg@3": 0.779587957755107,
+      "mrr@3": 0.7333333333333332,
+      "precision@5": 0.1942857142857143,
+      "recall@5": 0.9714285714285714,
+      "hit@5": 0.9714285714285714,
+      "ndcg@5": 0.802945939621048,
+      "mrr@5": 0.7461904761904761
+    },
+    "per_query": [
+      {
+        "record_id": "difficult:nasa-earth-now-dashboard",
+        "question": "What should analysts consider when applying near-real-time satellite observations to disaster response or agriculture?",
+        "relevant_source_documents": [
+          "nasa-earth-now-dashboard"
+        ],
+        "top5_document_ids": [
+          "nasa-earthdata",
+          "nasa-earth-now-dashboard",
+          "nasa-earth-remote-sensing",
+          "nasa-earth-system-observatory",
+          "nasa-atmosphere"
+        ],
+        "top5_chunk_ids": [
+          "earth-observation",
+          "nasa-earth-now-dashboard-001",
+          "nasa-earth-now-dashboard-002",
+          "nasa-earth-remote-sensing-007",
+          "nasa-earth-system-observatory-002"
+        ],
+        "metrics": {
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit@1": 0.0,
+          "ndcg@1": 0.0,
+          "mrr@1": 0.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 0.6309297535714575,
+          "mrr@3": 0.5,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 0.6309297535714575,
+          "mrr@5": 0.5
+        },
+        "query_embedding_ms": 6.67,
+        "similarity_search_ms": 0.171
+      },
+      {
+        "record_id": "faq:phase3-faq-075",
+        "question": "What kinds of information are shown in NASA's Earth Now dashboard?",
+        "relevant_source_documents": [
+          "nasa-earth-now-dashboard"
+        ],
+        "top5_document_ids": [
+          "nasa-earth-now-dashboard",
+          "nasa-atmosphere",
+          "nasa-earthdata",
+          "nasa-earth-remote-sensing",
+          "nasa-spacecraft-navigation"
+        ],
+        "top5_chunk_ids": [
+          "nasa-earth-now-dashboard-001",
+          "nasa-atmosphere-010",
+          "earth-observation",
+          "nasa-earth-remote-sensing-007",
+          "nasa-spacecraft-navigation-007"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 5.943,
+        "similarity_search_ms": 0.074
+      },
+      {
+        "record_id": "faq:phase3-faq-076",
+        "question": "How can near-real-time satellite observations help disaster response?",
+        "relevant_source_documents": [
+          "nasa-earth-now-dashboard"
+        ],
+        "top5_document_ids": [
+          "nasa-earthdata",
+          "nasa-tdrs",
+          "nasa-earth-now-dashboard",
+          "nasa-spacecraft-navigation",
+          "nasa-earth-system-observatory"
+        ],
+        "top5_chunk_ids": [
+          "earth-observation",
+          "nasa-tdrs-001",
+          "nasa-earth-now-dashboard-001",
+          "nasa-spacecraft-navigation-010",
+          "nasa-earth-system-observatory-002"
+        ],
+        "metrics": {
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit@1": 0.0,
+          "ndcg@1": 0.0,
+          "mrr@1": 0.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 0.5,
+          "mrr@3": 0.3333333333333333,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 0.5,
+          "mrr@5": 0.3333333333333333
+        },
+        "query_embedding_ms": 5.684,
+        "similarity_search_ms": 0.042
+      },
+      {
+        "record_id": "faq:phase3-faq-077",
+        "question": "Why should analysts check how a near-real-time satellite product was processed?",
+        "relevant_source_documents": [
+          "nasa-earth-now-dashboard"
+        ],
+        "top5_document_ids": [
+          "nasa-earth-now-dashboard",
+          "nasa-scan",
+          "nasa-spacecraft-navigation",
+          "nasa-earthdata",
+          "gps-basics"
+        ],
+        "top5_chunk_ids": [
+          "nasa-earth-now-dashboard-001",
+          "nasa-scan-003",
+          "nasa-spacecraft-navigation-003",
+          "earth-observation",
+          "gps"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 5.686,
+        "similarity_search_ms": 0.041
+      },
+      {
+        "record_id": "faq:phase3-faq-078",
+        "question": "How can Earth observations support agriculture?",
+        "relevant_source_documents": [
+          "nasa-earth-now-dashboard"
+        ],
+        "top5_document_ids": [
+          "nasa-earthdata",
+          "nasa-earth-remote-sensing",
+          "nasa-earth-science-missions",
+          "nasa-earth-now-dashboard",
+          "nasa-atmosphere"
+        ],
+        "top5_chunk_ids": [
+          "earth-observation",
+          "nasa-earth-remote-sensing-007",
+          "nasa-earth-remote-sensing-006",
+          "nasa-earth-science-missions-001",
+          "nasa-earth-now-dashboard-001"
+        ],
+        "metrics": {
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit@1": 0.0,
+          "ndcg@1": 0.0,
+          "mrr@1": 0.0,
+          "precision@3": 0.0,
+          "recall@3": 0.0,
+          "hit@3": 0.0,
+          "ndcg@3": 0.0,
+          "mrr@3": 0.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 0.43067655807339306,
+          "mrr@5": 0.25
+        },
+        "query_embedding_ms": 5.235,
+        "similarity_search_ms": 0.043
+      },
+      {
+        "record_id": "paraphrase:phase3-faq-075",
+        "question": "What information about Earth does NASA's Earth Now dashboard display?",
+        "relevant_source_documents": [
+          "nasa-earth-now-dashboard"
+        ],
+        "top5_document_ids": [
+          "nasa-earth-now-dashboard",
+          "nasa-atmosphere",
+          "nasa-earthdata",
+          "nasa-earth-remote-sensing",
+          "nasa-earth-system-observatory"
+        ],
+        "top5_chunk_ids": [
+          "nasa-earth-now-dashboard-001",
+          "nasa-atmosphere-010",
+          "earth-observation",
+          "nasa-earth-remote-sensing-012",
+          "nasa-earth-remote-sensing-007"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 5.439,
+        "similarity_search_ms": 0.041
+      },
+      {
+        "record_id": "difficult:nasa-launch",
+        "question": "How do launch-site location and launch-window timing affect mission planning?",
+        "relevant_source_documents": [
+          "nasa-launch"
+        ],
+        "top5_document_ids": [
+          "nasa-launch",
+          "nasa-cruise",
+          "nasa-mission-inception",
+          "nasa-spacecraft-navigation",
+          "nasa-trajectories"
+        ],
+        "top5_chunk_ids": [
+          "nasa-launch-001",
+          "nasa-launch-013",
+          "nasa-launch-016",
+          "nasa-launch-017",
+          "nasa-launch-015"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 5.496,
+        "similarity_search_ms": 0.038
+      },
+      {
+        "record_id": "faq:phase3-faq-051",
+        "question": "What happens during a spacecraft launch?",
+        "relevant_source_documents": [
+          "nasa-launch"
+        ],
+        "top5_document_ids": [
+          "nasa-launch",
+          "nasa-trajectories",
+          "nasa-gravity-mechanics",
+          "nasa-mission-inception",
+          "esa-space-debris"
+        ],
+        "top5_chunk_ids": [
+          "nasa-launch-016",
+          "nasa-launch-017",
+          "nasa-launch-001",
+          "nasa-launch-014",
+          "nasa-trajectories-002"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 5.715,
+        "similarity_search_ms": 0.053
+      },
+      {
+        "record_id": "faq:phase3-faq-052",
+        "question": "Why can a launch site's location affect a mission?",
+        "relevant_source_documents": [
+          "nasa-launch"
+        ],
+        "top5_document_ids": [
+          "nasa-launch",
+          "nasa-spacecraft-navigation",
+          "nasa-trajectories",
+          "nasa-orbits",
+          "nasa-mission-inception"
+        ],
+        "top5_chunk_ids": [
+          "nasa-launch-012",
+          "nasa-launch-001",
+          "nasa-launch-013",
+          "nasa-launch-011",
+          "nasa-launch-016"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 6.464,
+        "similarity_search_ms": 0.042
+      },
+      {
+        "record_id": "faq:phase3-faq-053",
+        "question": "Why are launch windows important?",
+        "relevant_source_documents": [
+          "nasa-launch"
+        ],
+        "top5_document_ids": [
+          "nasa-launch",
+          "nasa-spacecraft-navigation",
+          "nasa-gravity-mechanics",
+          "nasa-mission-inception",
+          "nasa-spacecraft-telecom"
+        ],
+        "top5_chunk_ids": [
+          "nasa-launch-001",
+          "nasa-launch-017",
+          "nasa-launch-016",
+          "nasa-launch-002",
+          "nasa-launch-013"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 5.42,
+        "similarity_search_ms": 0.041
+      },
+      {
+        "record_id": "faq:phase3-faq-054",
+        "question": "Why do rockets carry oxidizer?",
+        "relevant_source_documents": [
+          "nasa-launch"
+        ],
+        "top5_document_ids": [
+          "nasa-launch",
+          "nasa-trajectories",
+          "nasa-gravity-mechanics",
+          "nasa-spacecraft-classification",
+          "nasa-atmosphere"
+        ],
+        "top5_chunk_ids": [
+          "nasa-launch-002",
+          "nasa-trajectories-008",
+          "nasa-gravity-mechanics-004",
+          "nasa-spacecraft-classification-003",
+          "nasa-launch-006"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 5.567,
+        "similarity_search_ms": 0.04
+      },
+      {
+        "record_id": "paraphrase:phase3-faq-051",
+        "question": "What are the main events in a spacecraft launch?",
+        "relevant_source_documents": [
+          "nasa-launch"
+        ],
+        "top5_document_ids": [
+          "nasa-launch",
+          "nasa-mission-inception",
+          "nasa-cruise",
+          "nasa-solar-storms",
+          "nasa-spacecraft-classification"
+        ],
+        "top5_chunk_ids": [
+          "nasa-launch-001",
+          "nasa-launch-016",
+          "nasa-launch-017",
+          "nasa-mission-inception-001",
+          "nasa-mission-inception-003"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 5.269,
+        "similarity_search_ms": 0.052
+      },
+      {
+        "record_id": "difficult:nasa-spacecraft-classification",
+        "question": "How do orbiters, landers, rovers, sample-return missions, and space observatories differ in their roles?",
+        "relevant_source_documents": [
+          "nasa-spacecraft-classification"
+        ],
+        "top5_document_ids": [
+          "nasa-perseverance",
+          "nasa-science-instruments",
+          "nasa-spacecraft-classification",
+          "nasa-mission-inception",
+          "nasa-spacecraft-navigation"
+        ],
+        "top5_chunk_ids": [
+          "mars",
+          "nasa-science-instruments-001",
+          "nasa-spacecraft-classification-001",
+          "nasa-mission-inception-004",
+          "nasa-spacecraft-navigation-003"
+        ],
+        "metrics": {
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit@1": 0.0,
+          "ndcg@1": 0.0,
+          "mrr@1": 0.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 0.5,
+          "mrr@3": 0.3333333333333333,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 0.5,
+          "mrr@5": 0.3333333333333333
+        },
+        "query_embedding_ms": 5.391,
+        "similarity_search_ms": 0.037
+      },
+      {
+        "record_id": "difficult:nasa-spacecraft-navigation",
+        "question": "How do reference trajectories, orbit determination, and path corrections work together in spacecraft navigation?",
+        "relevant_source_documents": [
+          "nasa-spacecraft-navigation"
+        ],
+        "top5_document_ids": [
+          "nasa-spacecraft-navigation",
+          "nasa-reference-systems",
+          "nasa-spacecraft-telecom",
+          "nasa-orbits",
+          "gps-basics"
+        ],
+        "top5_chunk_ids": [
+          "nasa-spacecraft-navigation-001",
+          "nasa-spacecraft-navigation-003",
+          "nasa-spacecraft-navigation-015",
+          "nasa-spacecraft-navigation-004",
+          "nasa-spacecraft-navigation-012"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 5.383,
+        "similarity_search_ms": 0.04
+      },
+      {
+        "record_id": "difficult:nasa-tdrs",
+        "question": "How do NASA relay satellites help low-orbit missions send information between spacecraft and Earth?",
+        "relevant_source_documents": [
+          "nasa-tdrs"
+        ],
+        "top5_document_ids": [
+          "nasa-tdrs",
+          "nasa-scan",
+          "nasa-spacecraft-telecom",
+          "gps-basics",
+          "nasa-satellite"
+        ],
+        "top5_chunk_ids": [
+          "nasa-tdrs-001",
+          "nasa-scan-001",
+          "nasa-scan-009",
+          "nasa-spacecraft-telecom-001",
+          "gps"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 5.884,
+        "similarity_search_ms": 0.043
+      },
+      {
+        "record_id": "faq:phase3-faq-005",
+        "question": "What is the purpose of NASA's Tracking and Data Relay Satellites?",
+        "relevant_source_documents": [
+          "nasa-tdrs"
+        ],
+        "top5_document_ids": [
+          "nasa-tdrs",
+          "nasa-spacecraft-navigation",
+          "nasa-science-instruments",
+          "nasa-satellite",
+          "nasa-scan"
+        ],
+        "top5_chunk_ids": [
+          "nasa-tdrs-001",
+          "nasa-spacecraft-navigation-015",
+          "nasa-science-instruments-001",
+          "sat-components",
+          "nasa-scan-001"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 6.545,
+        "similarity_search_ms": 0.079
+      },
+      {
+        "record_id": "faq:phase3-faq-006",
+        "question": "Why do low Earth orbit spacecraft use data relay satellites?",
+        "relevant_source_documents": [
+          "nasa-tdrs"
+        ],
+        "top5_document_ids": [
+          "nasa-tdrs",
+          "nasa-satellite",
+          "nasa-spacecraft-telecom",
+          "nasa-scan",
+          "nasa-spacecraft-classification"
+        ],
+        "top5_chunk_ids": [
+          "nasa-tdrs-001",
+          "nasa-tdrs-002",
+          "sat-components",
+          "nasa-spacecraft-telecom-001",
+          "nasa-scan-001"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 5.407,
+        "similarity_search_ms": 0.051
+      },
+      {
+        "record_id": "faq:phase3-faq-007",
+        "question": "Which NASA missions have used TDRS communications?",
+        "relevant_source_documents": [
+          "nasa-tdrs"
+        ],
+        "top5_document_ids": [
+          "nasa-tdrs",
+          "nasa-scan",
+          "nasa-spacecraft-classification",
+          "nasa-spacecraft-telecom",
+          "nasa-science-instruments"
+        ],
+        "top5_chunk_ids": [
+          "nasa-tdrs-001",
+          "nasa-tdrs-002",
+          "nasa-scan-001",
+          "nasa-scan-009",
+          "nasa-scan-008"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 5.122,
+        "similarity_search_ms": 0.042
+      },
+      {
+        "record_id": "faq:phase3-faq-008",
+        "question": "How does a TDRS relay network connect a spacecraft to Earth?",
+        "relevant_source_documents": [
+          "nasa-tdrs"
+        ],
+        "top5_document_ids": [
+          "nasa-tdrs",
+          "nasa-spacecraft-telecom",
+          "nasa-scan",
+          "nasa-spacecraft-classification",
+          "nasa-cruise"
+        ],
+        "top5_chunk_ids": [
+          "nasa-tdrs-001",
+          "nasa-tdrs-002",
+          "nasa-spacecraft-telecom-001",
+          "nasa-scan-009",
+          "nasa-scan-001"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 5.209,
+        "similarity_search_ms": 0.038
+      },
+      {
+        "record_id": "faq:phase3-faq-009",
+        "question": "What is the difference between a flyby spacecraft and an orbiter?",
+        "relevant_source_documents": [
+          "nasa-spacecraft-classification"
+        ],
+        "top5_document_ids": [
+          "nasa-spacecraft-classification",
+          "nasa-orbits",
+          "nasa-planetary-orbits",
+          "nasa-trajectories",
+          "nasa-gravity-mechanics"
+        ],
+        "top5_chunk_ids": [
+          "nasa-spacecraft-classification-002",
+          "orb-001",
+          "nasa-spacecraft-classification-003",
+          "nasa-planetary-orbits-001",
+          "nasa-trajectories-003"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 5.118,
+        "similarity_search_ms": 0.041
+      },
+      {
+        "record_id": "faq:phase3-faq-010",
+        "question": "How does a lander differ from a rover?",
+        "relevant_source_documents": [
+          "nasa-spacecraft-classification"
+        ],
+        "top5_document_ids": [
+          "nasa-perseverance",
+          "nasa-spacecraft-classification",
+          "nasa-launch",
+          "nasa-earthdata",
+          "nasa-science-instruments"
+        ],
+        "top5_chunk_ids": [
+          "mars",
+          "nasa-spacecraft-classification-006",
+          "perseverance",
+          "nasa-spacecraft-classification-004",
+          "nasa-launch-010"
+        ],
+        "metrics": {
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit@1": 0.0,
+          "ndcg@1": 0.0,
+          "mrr@1": 0.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 0.6309297535714575,
+          "mrr@3": 0.5,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 0.6309297535714575,
+          "mrr@5": 0.5
+        },
+        "query_embedding_ms": 4.744,
+        "similarity_search_ms": 0.04
+      },
+      {
+        "record_id": "faq:phase3-faq-011",
+        "question": "What does a sample-return mission do?",
+        "relevant_source_documents": [
+          "nasa-spacecraft-classification"
+        ],
+        "top5_document_ids": [
+          "nasa-spacecraft-navigation",
+          "nasa-mission-inception",
+          "nasa-launch",
+          "nasa-earth-remote-sensing",
+          "nasa-science-instruments"
+        ],
+        "top5_chunk_ids": [
+          "nasa-spacecraft-navigation-003",
+          "nasa-mission-inception-004",
+          "nasa-mission-inception-002",
+          "nasa-spacecraft-navigation-015",
+          "nasa-launch-014"
+        ],
+        "metrics": {
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit@1": 0.0,
+          "ndcg@1": 0.0,
+          "mrr@1": 0.0,
+          "precision@3": 0.0,
+          "recall@3": 0.0,
+          "hit@3": 0.0,
+          "ndcg@3": 0.0,
+          "mrr@3": 0.0,
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "hit@5": 0.0,
+          "ndcg@5": 0.0,
+          "mrr@5": 0.0
+        },
+        "query_embedding_ms": 4.909,
+        "similarity_search_ms": 0.041
+      },
+      {
+        "record_id": "faq:phase3-faq-012",
+        "question": "What is a space observatory?",
+        "relevant_source_documents": [
+          "nasa-spacecraft-classification"
+        ],
+        "top5_document_ids": [
+          "nasa-webb-facts",
+          "nasa-atmosphere",
+          "nasa-earth-system-observatory",
+          "nasa-exoplanets",
+          "nasa-spacecraft-classification"
+        ],
+        "top5_chunk_ids": [
+          "webb-facts",
+          "nasa-atmosphere-010",
+          "nasa-earth-system-observatory-001",
+          "nasa-exoplanets-004",
+          "nasa-spacecraft-classification-007"
+        ],
+        "metrics": {
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit@1": 0.0,
+          "ndcg@1": 0.0,
+          "mrr@1": 0.0,
+          "precision@3": 0.0,
+          "recall@3": 0.0,
+          "hit@3": 0.0,
+          "ndcg@3": 0.0,
+          "mrr@3": 0.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 0.38685280723454163,
+          "mrr@5": 0.2
+        },
+        "query_embedding_ms": 4.639,
+        "similarity_search_ms": 0.038
+      },
+      {
+        "record_id": "faq:phase3-faq-021",
+        "question": "What is a mission reference trajectory?",
+        "relevant_source_documents": [
+          "nasa-spacecraft-navigation"
+        ],
+        "top5_document_ids": [
+          "nasa-spacecraft-navigation",
+          "nasa-mission-inception",
+          "nasa-orbits",
+          "nasa-spacecraft-classification",
+          "nasa-launch"
+        ],
+        "top5_chunk_ids": [
+          "nasa-spacecraft-navigation-001",
+          "nasa-spacecraft-navigation-015",
+          "nasa-spacecraft-navigation-003",
+          "nasa-spacecraft-navigation-004",
+          "nasa-mission-inception-003"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 7.986,
+        "similarity_search_ms": 0.064
+      },
+      {
+        "record_id": "faq:phase3-faq-022",
+        "question": "What does orbit determination mean?",
+        "relevant_source_documents": [
+          "nasa-spacecraft-navigation"
+        ],
+        "top5_document_ids": [
+          "nasa-orbits",
+          "nasa-spacecraft-navigation",
+          "nasa-planetary-orbits",
+          "nasa-earthdata",
+          "esa-debris-faq"
+        ],
+        "top5_chunk_ids": [
+          "orb-001",
+          "nasa-spacecraft-navigation-003",
+          "nasa-planetary-orbits-002",
+          "nasa-spacecraft-navigation-015",
+          "orb-002"
+        ],
+        "metrics": {
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit@1": 0.0,
+          "ndcg@1": 0.0,
+          "mrr@1": 0.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 0.6309297535714575,
+          "mrr@3": 0.5,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 0.6309297535714575,
+          "mrr@5": 0.5
+        },
+        "query_embedding_ms": 7.823,
+        "similarity_search_ms": 0.048
+      },
+      {
+        "record_id": "faq:phase3-faq-023",
+        "question": "How can a spacecraft correct its flight path?",
+        "relevant_source_documents": [
+          "nasa-spacecraft-navigation"
+        ],
+        "top5_document_ids": [
+          "nasa-spacecraft-navigation",
+          "nasa-reference-systems",
+          "nasa-trajectories",
+          "nasa-orbits",
+          "nasa-spacecraft-classification"
+        ],
+        "top5_chunk_ids": [
+          "nasa-spacecraft-navigation-003",
+          "nasa-spacecraft-navigation-004",
+          "nasa-spacecraft-navigation-001",
+          "nasa-spacecraft-navigation-005",
+          "nasa-reference-systems-006"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 5.256,
+        "similarity_search_ms": 0.038
+      },
+      {
+        "record_id": "faq:phase3-faq-024",
+        "question": "Why are tracking measurements interpreted in a reference frame?",
+        "relevant_source_documents": [
+          "nasa-spacecraft-navigation"
+        ],
+        "top5_document_ids": [
+          "nasa-spacecraft-navigation",
+          "nasa-reference-systems",
+          "nasa-spacecraft-telecom",
+          "nasa-earth-remote-sensing",
+          "nasa-scan"
+        ],
+        "top5_chunk_ids": [
+          "nasa-spacecraft-navigation-007",
+          "nasa-spacecraft-navigation-015",
+          "nasa-spacecraft-navigation-003",
+          "nasa-reference-systems-006",
+          "nasa-spacecraft-navigation-012"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 4.971,
+        "similarity_search_ms": 0.039
+      },
+      {
+        "record_id": "paraphrase:phase3-faq-005",
+        "question": "What role do NASA Tracking and Data Relay Satellites serve?",
+        "relevant_source_documents": [
+          "nasa-tdrs"
+        ],
+        "top5_document_ids": [
+          "nasa-tdrs",
+          "nasa-satellite",
+          "nasa-science-instruments",
+          "nasa-scan",
+          "nasa-spacecraft-navigation"
+        ],
+        "top5_chunk_ids": [
+          "nasa-tdrs-001",
+          "sat-components",
+          "nasa-science-instruments-001",
+          "nasa-tdrs-002",
+          "nasa-scan-001"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 5.764,
+        "similarity_search_ms": 0.038
+      },
+      {
+        "record_id": "paraphrase:phase3-faq-009",
+        "question": "How do a flyby spacecraft and an orbiter differ in their mission paths?",
+        "relevant_source_documents": [
+          "nasa-spacecraft-classification"
+        ],
+        "top5_document_ids": [
+          "nasa-orbits",
+          "nasa-spacecraft-classification",
+          "nasa-trajectories",
+          "nasa-planetary-orbits",
+          "nasa-spacecraft-navigation"
+        ],
+        "top5_chunk_ids": [
+          "orb-001",
+          "nasa-spacecraft-classification-002",
+          "nasa-trajectories-003",
+          "nasa-planetary-orbits-001",
+          "nasa-spacecraft-navigation-001"
+        ],
+        "metrics": {
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit@1": 0.0,
+          "ndcg@1": 0.0,
+          "mrr@1": 0.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 0.6309297535714575,
+          "mrr@3": 0.5,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 0.6309297535714575,
+          "mrr@5": 0.5
+        },
+        "query_embedding_ms": 5.163,
+        "similarity_search_ms": 0.034
+      },
+      {
+        "record_id": "difficult:nasa-magnetosphere",
+        "question": "How does the magnetosphere respond to solar wind, and why is it not an impermeable shield?",
+        "relevant_source_documents": [
+          "nasa-magnetosphere"
+        ],
+        "top5_document_ids": [
+          "noaa-geomagnetic-storms",
+          "nasa-magnetosphere",
+          "noaa-solar-wind",
+          "nasa-solar-storms",
+          "nasa-sun-facts"
+        ],
+        "top5_chunk_ids": [
+          "noaa-geomagnetic-storms-001",
+          "nasa-magnetosphere-001",
+          "noaa-solar-wind-001",
+          "nasa-magnetosphere-002",
+          "noaa-solar-wind-002"
+        ],
+        "metrics": {
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit@1": 0.0,
+          "ndcg@1": 0.0,
+          "mrr@1": 0.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 0.6309297535714575,
+          "mrr@3": 0.5,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 0.6309297535714575,
+          "mrr@5": 0.5
+        },
+        "query_embedding_ms": 5.728,
+        "similarity_search_ms": 0.04
+      },
+      {
+        "record_id": "faq:phase3-faq-099",
+        "question": "What is Earth's magnetosphere?",
+        "relevant_source_documents": [
+          "nasa-magnetosphere"
+        ],
+        "top5_document_ids": [
+          "noaa-geomagnetic-storms",
+          "nasa-magnetosphere",
+          "noaa-solar-wind",
+          "nasa-solar-storms",
+          "nasa-science-instruments"
+        ],
+        "top5_chunk_ids": [
+          "noaa-geomagnetic-storms-001",
+          "nasa-magnetosphere-001",
+          "noaa-solar-wind-002",
+          "nasa-magnetosphere-002",
+          "noaa-geomagnetic-storms-002"
+        ],
+        "metrics": {
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit@1": 0.0,
+          "ndcg@1": 0.0,
+          "mrr@1": 0.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 0.6309297535714575,
+          "mrr@3": 0.5,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 0.6309297535714575,
+          "mrr@5": 0.5
+        },
+        "query_embedding_ms": 5.167,
+        "similarity_search_ms": 0.039
+      },
+      {
+        "record_id": "faq:phase3-faq-100",
+        "question": "Is Earth's magnetosphere an impermeable shield?",
+        "relevant_source_documents": [
+          "nasa-magnetosphere"
+        ],
+        "top5_document_ids": [
+          "nasa-magnetosphere",
+          "noaa-geomagnetic-storms",
+          "noaa-solar-wind",
+          "nasa-solar-storms",
+          "nasa-science-instruments"
+        ],
+        "top5_chunk_ids": [
+          "nasa-magnetosphere-001",
+          "noaa-geomagnetic-storms-001",
+          "nasa-magnetosphere-002",
+          "noaa-solar-wind-002",
+          "noaa-geomagnetic-storms-002"
+        ],
+        "metrics": {
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "mrr@1": 1.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "mrr@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr@5": 1.0
+        },
+        "query_embedding_ms": 5.009,
+        "similarity_search_ms": 0.036
+      },
+      {
+        "record_id": "faq:phase3-faq-101",
+        "question": "How does the solar wind shape Earth's magnetosphere?",
+        "relevant_source_documents": [
+          "nasa-magnetosphere"
+        ],
+        "top5_document_ids": [
+          "noaa-geomagnetic-storms",
+          "noaa-solar-wind",
+          "nasa-magnetosphere",
+          "nasa-solar-storms",
+          "nasa-sun-facts"
+        ],
+        "top5_chunk_ids": [
+          "noaa-geomagnetic-storms-001",
+          "noaa-solar-wind-001",
+          "nasa-magnetosphere-001",
+          "noaa-solar-wind-002",
+          "nasa-magnetosphere-002"
+        ],
+        "metrics": {
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit@1": 0.0,
+          "ndcg@1": 0.0,
+          "mrr@1": 0.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 0.5,
+          "mrr@3": 0.3333333333333333,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 0.5,
+          "mrr@5": 0.3333333333333333
+        },
+        "query_embedding_ms": 4.995,
+        "similarity_search_ms": 0.034
+      },
+      {
+        "record_id": "faq:phase3-faq-102",
+        "question": "Why do scientists monitor the magnetosphere?",
+        "relevant_source_documents": [
+          "nasa-magnetosphere"
+        ],
+        "top5_document_ids": [
+          "nasa-science-instruments",
+          "noaa-geomagnetic-storms",
+          "nasa-magnetosphere",
+          "nasa-solar-storms",
+          "noaa-solar-wind"
+        ],
+        "top5_chunk_ids": [
+          "nasa-science-instruments-005",
+          "nasa-science-instruments-006",
+          "noaa-geomagnetic-storms-001",
+          "noaa-geomagnetic-storms-002",
+          "nasa-magnetosphere-002"
+        ],
+        "metrics": {
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit@1": 0.0,
+          "ndcg@1": 0.0,
+          "mrr@1": 0.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 0.5,
+          "mrr@3": 0.3333333333333333,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 0.5,
+          "mrr@5": 0.3333333333333333
+        },
+        "query_embedding_ms": 4.865,
+        "similarity_search_ms": 0.045
+      },
+      {
+        "record_id": "paraphrase:phase3-faq-099",
+        "question": "What is the name for the region surrounding Earth that interacts with solar wind?",
+        "relevant_source_documents": [
+          "nasa-magnetosphere"
+        ],
+        "top5_document_ids": [
+          "noaa-solar-wind",
+          "noaa-geomagnetic-storms",
+          "nasa-magnetosphere",
+          "nasa-solar-storms",
+          "nasa-sun-facts"
+        ],
+        "top5_chunk_ids": [
+          "noaa-solar-wind-001",
+          "noaa-solar-wind-002",
+          "noaa-geomagnetic-storms-001",
+          "nasa-magnetosphere-001",
+          "solar-storms"
+        ],
+        "metrics": {
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit@1": 0.0,
+          "ndcg@1": 0.0,
+          "mrr@1": 0.0,
+          "precision@3": 0.3333333333333333,
+          "recall@3": 1.0,
+          "hit@3": 1.0,
+          "ndcg@3": 0.5,
+          "mrr@3": 0.3333333333333333,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit@5": 1.0,
+          "ndcg@5": 0.5,
+          "mrr@5": 0.3333333333333333
+        },
+        "query_embedding_ms": 4.882,
+        "similarity_search_ms": 0.036
+      }
+    ]
+  },
+  "human_review": "pending",
+  "model_selection_decision": "pretrained MiniLM remains production/default retriever; fine-tuned checkpoint retained as exploratory candidate only"
+}

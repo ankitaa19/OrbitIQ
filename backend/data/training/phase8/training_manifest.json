@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "dataset_id": "orbitiq-phase8-source-grouped-candidates-v1",
+  "source_artifacts_unchanged": [
+    "phase5_development_queries.json",
+    "phase5_validation_queries.json",
+    "phase5_test_queries.json",
+    "faqs.json"
+  ],
+  "candidate_count": 49,
+  "query_count": 49,
+  "rows_by_split": {
+    "validation": 5,
+    "test": 11,
+    "train": 33
+  },
+  "positive_source_groups_by_split": {
+    "train": [
+      "esa-debris-faq",
+      "esa-space-debris",
+      "gps-basics",
+      "nasa-atmosphere",
+      "nasa-black-holes",
+      "nasa-cruise",
+      "nasa-earth-science-missions",
+      "nasa-earth-system-observatory",
+      "nasa-europa-clipper",
+      "nasa-gravity-mechanics",
+      "nasa-launchpad-satellite-orbits",
+      "nasa-mission-inception",
+      "nasa-orbits",
+      "nasa-perseverance",
+      "nasa-planets",
+      "nasa-satellite",
+      "nasa-scan",
+      "nasa-science-instruments",
+      "nasa-solar-storms",
+      "nasa-solar-system-facts",
+      "nasa-trajectories",
+      "nasa-webb-facts",
+      "noaa-geomagnetic-storms"
+    ],
+    "validation": [
+      "nasa-earth-remote-sensing",
+      "nasa-planetary-systems",
+      "nasa-voyager-spacecraft",
+      "noaa-solar-wind"
+    ],
+    "test": [
+      "nasa-earth-now-dashboard",
+      "nasa-launch",
+      "nasa-magnetosphere",
+      "nasa-spacecraft-classification",
+      "nasa-spacecraft-navigation",
+      "nasa-sun-facts",
+      "nasa-tdrs",
+      "nasa-webb-orbit"
+    ]
+  },
+  "source_group_leakage": {},
+  "excluded_near_duplicates": [
+    {
+      "origin_id": "faq-005",
+      "question": "Can OrbitIQ tell me a satellite's exact current position?",
+      "reason": "labeled_source_missing_from_search_corpus",
+      "document_id": "orbitiq-live-tracking-limitation"
+    }
+  ],
+  "domain_counts": {
+    "Earth observation": 7,
+    "Space environment": 9,
+    "Missions and exploration": 9,
+    "Orbital mechanics": 11,
+    "Satellites and spacecraft": 7,
+    "Astronomy": 6
+  },
+  "query_provenance_counts": {
+    "development_query": 30,
+    "reviewed_seed_faq": 19
+  },
+  "query_review_status_counts": {
+    "author_curated_source_label_pending_passage_review": 30,
+    "seed_FAQ_reviewed_source_link_pending_passage_review": 19
+  },
+  "positive_passage_alignment_reviews_pending": 49,
+  "hard_negative_labels_pending": 98,
+  "existing_heldout_questions_count": 10,
+  "new_independently_reviewed_heldout_questions": 0,
+  "candidate_jsonl_sha256": "e6828247c532d899f2afede4cd5d7f1825e9e4b1c25b1fe2648a353244300c00",
+  "candidate_data_is_human_verified": false,
+  "training_gate_passed": false,
+  "training_gate_blockers": [
+    "Every candidate positive passage requires direct human relevance confirmation.",
+    "Every hard negative requires review to exclude false negatives.",
+    "No new independently reviewed 40-60 query held-out benchmark is available; original held-out questions remain untouched."
+  ],
+  "quality_notes": [
+    "Questions and passages are selected from existing project artifacts; no scientific claims were generated.",
+    "Source-level relevance labels do not establish passage-level alignment.",
+    "Four-token shingle and sequence similarity checks are heuristic and cannot identify every semantic paraphrase.",
+    "The original validation and test artifacts are not changed or used for gradient updates."
+  ]
+}

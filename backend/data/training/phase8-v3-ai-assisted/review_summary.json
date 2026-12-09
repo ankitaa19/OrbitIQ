@@ -1,0 +1,1508 @@
+{
+  "manifest": {
+    "schema_version": 1,
+    "dataset_id": "orbitiq-phase8-training-v3-ai-assisted-review-v1",
+    "source_dataset_id": "orbitiq-phase8-training-v3",
+    "source_dataset_sha256": "759128460b99cfb286a4a5c58676854e57378d3a323d86c2d1194b99813f4b8b",
+    "reviewed_all_candidates": 116,
+    "ai_recommended_exploratory_eligible": 87,
+    "ai_screened_out": 29,
+    "eligible_rows_by_split": {
+      "validation": 14,
+      "train": 73
+    },
+    "ai_reviewed_jsonl_sha256": "c90516d5b7c5368bfbcbbb30f16d5b2306df8cfcf77c57f1b0278e58adaa18fe",
+    "eligible_training_jsonl_sha256": "fbe38ad3ecc58c7b18cc8345b3afb8f67b1ddb44c32d80c5d40a8494e401289e",
+    "negative_candidates_in_loss_pool": 174,
+    "reserved_source_leakage_count": 0,
+    "source_group_assignments": {
+      "esa-debris-faq": "train",
+      "esa-space-debris": "train",
+      "gps-basics": "train",
+      "nasa-artemis-science": "train",
+      "nasa-asteroids-comets": "train",
+      "nasa-atmosphere": "train",
+      "nasa-black-holes": "train",
+      "nasa-cruise": "train",
+      "nasa-earth-remote-sensing": "validation",
+      "nasa-earth-science-missions": "train",
+      "nasa-earth-system-observatory": "train",
+      "nasa-earthdata": "train",
+      "nasa-europa-clipper": "train",
+      "nasa-exoplanets": "validation",
+      "nasa-gravity-mechanics": "train",
+      "nasa-launchpad-satellite-orbits": "train",
+      "nasa-mission-inception": "train",
+      "nasa-orbits": "train",
+      "nasa-perseverance": "train",
+      "nasa-planetary-orbits": "train",
+      "nasa-planetary-systems": "validation",
+      "nasa-planets": "train",
+      "nasa-reference-systems": "train",
+      "nasa-satellite": "train",
+      "nasa-scan": "train",
+      "nasa-science-instruments": "train",
+      "nasa-solar-storms": "train",
+      "nasa-solar-system-facts": "train",
+      "nasa-spacecraft-telecom": "train",
+      "nasa-trajectories": "train",
+      "nasa-voyager-spacecraft": "validation",
+      "nasa-webb-facts": "train",
+      "noaa-geomagnetic-storms": "train",
+      "noaa-solar-wind": "validation"
+    },
+    "used_source_documents_by_split": {
+      "train": [
+        "esa-debris-faq",
+        "esa-space-debris",
+        "gps-basics",
+        "nasa-artemis-science",
+        "nasa-asteroids-comets",
+        "nasa-atmosphere",
+        "nasa-black-holes",
+        "nasa-cruise",
+        "nasa-earth-science-missions",
+        "nasa-earth-system-observatory",
+        "nasa-earthdata",
+        "nasa-europa-clipper",
+        "nasa-gravity-mechanics",
+        "nasa-launchpad-satellite-orbits",
+        "nasa-mission-inception",
+        "nasa-orbits",
+        "nasa-perseverance",
+        "nasa-planetary-orbits",
+        "nasa-planets",
+        "nasa-reference-systems",
+        "nasa-satellite",
+        "nasa-scan",
+        "nasa-science-instruments",
+        "nasa-solar-storms",
+        "nasa-solar-system-facts",
+        "nasa-spacecraft-telecom",
+        "nasa-trajectories",
+        "nasa-webb-facts",
+        "noaa-geomagnetic-storms"
+      ],
+      "validation": [
+        "nasa-earth-remote-sensing",
+        "nasa-exoplanets",
+        "nasa-planetary-systems",
+        "nasa-voyager-spacecraft",
+        "noaa-solar-wind"
+      ]
+    },
+    "review_provenance": {
+      "reviewer_type": "AI-assisted local embedding and deterministic corpus-integrity screening",
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "provider_calls": 0,
+      "human_approval": false,
+      "all_human_review_statuses": "pending",
+      "limitations": "Embedding alignment is not entailment or scientific verification. Automated review recommends exploratory use only; human release approval remains required."
+    },
+    "thresholds": {
+      "positive_alignment_min": 0.36,
+      "negative_question_similarity_max": 0.48,
+      "high_confidence_duplicate": 0.96
+    },
+    "related_question_pair_count": 0,
+    "related_question_pairs": [],
+    "split_protocol": "Every positive and negative passage used in the exploratory loss is non-held-out, corpus-backed, and source-group assigned to only one split. Held-out cases and labels are not loaded by training or validation selection.",
+    "exploratory_gate_passed": true,
+    "human_release_gate_passed": false
+  },
+  "records": [
+    {
+      "record_id": "development_query:ear-01:nasa-earth-remote-sensing",
+      "split": "validation",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.5261,
+      "negative_risks": [
+        0.3461,
+        0.301
+      ]
+    },
+    {
+      "record_id": "development_query:ear-02:nasa-earth-remote-sensing",
+      "split": "validation",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.5381,
+      "negative_risks": [
+        0.2348,
+        0.2128
+      ]
+    },
+    {
+      "record_id": "development_query:ear-04:nasa-earth-science-missions",
+      "split": "train",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "At least one candidate negative has elevated semantic overlap risk.",
+      "positive_score": 0.6526,
+      "negative_risks": [
+        0.5436,
+        0.3877
+      ]
+    },
+    {
+      "record_id": "development_query:ear-05:nasa-atmosphere",
+      "split": "train",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "At least one candidate negative has elevated semantic overlap risk.",
+      "positive_score": 0.7302,
+      "negative_risks": [
+        0.4986,
+        0.4881
+      ]
+    },
+    {
+      "record_id": "development_query:ear-06:nasa-earth-system-observatory",
+      "split": "train",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "At least one candidate negative has elevated semantic overlap risk.",
+      "positive_score": 0.6374,
+      "negative_risks": [
+        0.5232,
+        0.4708
+      ]
+    },
+    {
+      "record_id": "development_query:env-01:noaa-solar-wind",
+      "split": "validation",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.5688,
+      "negative_risks": [
+        0.1068,
+        0.3001
+      ]
+    },
+    {
+      "record_id": "development_query:env-02:noaa-geomagnetic-storms",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.7782,
+      "negative_risks": [
+        0.1838,
+        0.161
+      ]
+    },
+    {
+      "record_id": "development_query:env-03:noaa-geomagnetic-storms",
+      "split": "train",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "At least one candidate negative has elevated semantic overlap risk.",
+      "positive_score": 0.5751,
+      "negative_risks": [
+        0.4903,
+        0.1671
+      ]
+    },
+    {
+      "record_id": "development_query:env-06:nasa-solar-storms",
+      "split": "train",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "At least one candidate negative has elevated semantic overlap risk.",
+      "positive_score": 0.6127,
+      "negative_risks": [
+        0.5161,
+        0.0407
+      ]
+    },
+    {
+      "record_id": "development_query:mis-01:nasa-mission-inception",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.5534,
+      "negative_risks": [
+        0.431,
+        0.3467
+      ]
+    },
+    {
+      "record_id": "development_query:mis-02:nasa-cruise",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.6318,
+      "negative_risks": [
+        0.3312,
+        0.2514
+      ]
+    },
+    {
+      "record_id": "development_query:mis-03:nasa-cruise",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.548,
+      "negative_risks": [
+        0.4616,
+        0.4452
+      ]
+    },
+    {
+      "record_id": "development_query:mis-06:nasa-europa-clipper",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.6515,
+      "negative_risks": [
+        0.2504,
+        0.243
+      ]
+    },
+    {
+      "record_id": "development_query:orb-01:nasa-orbits",
+      "split": "train",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "At least one candidate negative has elevated semantic overlap risk.",
+      "positive_score": 0.7035,
+      "negative_risks": [
+        0.512,
+        0.4457
+      ]
+    },
+    {
+      "record_id": "development_query:orb-02:nasa-launchpad-satellite-orbits",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.6312,
+      "negative_risks": [
+        0.4415,
+        0.4254
+      ]
+    },
+    {
+      "record_id": "development_query:orb-04:nasa-gravity-mechanics",
+      "split": "train",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "At least one candidate negative has elevated semantic overlap risk.",
+      "positive_score": 0.5836,
+      "negative_risks": [
+        0.5313,
+        0.3689
+      ]
+    },
+    {
+      "record_id": "development_query:orb-05:nasa-trajectories",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.5522,
+      "negative_risks": [
+        0.4216,
+        0.3216
+      ]
+    },
+    {
+      "record_id": "development_query:orb-06:nasa-trajectories",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.6199,
+      "negative_risks": [
+        0.3805,
+        0.3666
+      ]
+    },
+    {
+      "record_id": "development_query:sat-02:nasa-scan",
+      "split": "train",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "At least one candidate negative has elevated semantic overlap risk.",
+      "positive_score": 0.5883,
+      "negative_risks": [
+        0.5267,
+        0.4771
+      ]
+    },
+    {
+      "record_id": "development_query:sat-05:nasa-science-instruments",
+      "split": "train",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "At least one candidate negative has elevated semantic overlap risk.",
+      "positive_score": 0.66,
+      "negative_risks": [
+        0.4802,
+        0.3325
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-001:nasa-scan",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.5398,
+      "negative_risks": [
+        0.3075,
+        0.3892
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-002:nasa-scan",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.6821,
+      "negative_risks": [
+        0.4473,
+        0.4398
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-003:nasa-scan",
+      "split": "train",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "At least one candidate negative has elevated semantic overlap risk.",
+      "positive_score": 0.6154,
+      "negative_risks": [
+        0.5159,
+        0.2796
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-004:nasa-scan",
+      "split": "train",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "At least one candidate negative has elevated semantic overlap risk.",
+      "positive_score": 0.5302,
+      "negative_risks": [
+        0.3466,
+        0.5142
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-013:nasa-spacecraft-telecom",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.5601,
+      "negative_risks": [
+        0.4788,
+        0.3589
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-014:nasa-spacecraft-telecom",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.4166,
+      "negative_risks": [
+        0.3888,
+        0.3689
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-015:nasa-spacecraft-telecom",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.4894,
+      "negative_risks": [
+        0.4026,
+        0.4584
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-016:nasa-spacecraft-telecom",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.4591,
+      "negative_risks": [
+        0.4527,
+        0.2585
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-017:nasa-science-instruments",
+      "split": "train",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "At least one candidate negative has elevated semantic overlap risk.",
+      "positive_score": 0.6691,
+      "negative_risks": [
+        0.5101,
+        0.4199
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-019:nasa-science-instruments",
+      "split": "train",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "At least one candidate negative has elevated semantic overlap risk.",
+      "positive_score": 0.6241,
+      "negative_risks": [
+        0.5393,
+        0.3806
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-020:nasa-science-instruments",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.4984,
+      "negative_risks": [
+        0.2897,
+        0.1734
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-025:nasa-reference-systems",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.4496,
+      "negative_risks": [
+        0.325,
+        0.2247
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-026:nasa-reference-systems",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.4371,
+      "negative_risks": [
+        0.3367,
+        0.2823
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-027:nasa-gravity-mechanics",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.565,
+      "negative_risks": [
+        0.4446,
+        0.3672
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-029:nasa-gravity-mechanics",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.5056,
+      "negative_risks": [
+        0.4436,
+        0.4523
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-030:nasa-gravity-mechanics",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.421,
+      "negative_risks": [
+        0.3125,
+        0.3212
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-031:nasa-trajectories",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.3831,
+      "negative_risks": [
+        -0.0096,
+        0.0854
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-032:nasa-trajectories",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.5612,
+      "negative_risks": [
+        0.4097,
+        0.2436
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-034:nasa-trajectories",
+      "split": "train",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "At least one candidate negative has elevated semantic overlap risk.",
+      "positive_score": 0.4579,
+      "negative_risks": [
+        0.4827,
+        0.3877
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-035:nasa-planetary-orbits",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.6725,
+      "negative_risks": [
+        0.4239,
+        0.3565
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-036:nasa-planetary-orbits",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.4691,
+      "negative_risks": [
+        0.4101,
+        0.2979
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-037:nasa-planetary-orbits",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.5311,
+      "negative_risks": [
+        0.4713,
+        0.4225
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-038:nasa-planetary-orbits",
+      "split": "train",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "At least one candidate negative has elevated semantic overlap risk.",
+      "positive_score": 0.621,
+      "negative_risks": [
+        0.5013,
+        0.381
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-039:nasa-orbits",
+      "split": "train",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "At least one candidate negative has elevated semantic overlap risk.",
+      "positive_score": 0.7796,
+      "negative_risks": [
+        0.5014,
+        0.4106
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-040:nasa-orbits",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.6031,
+      "negative_risks": [
+        0.421,
+        0.399
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-041:nasa-orbits",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.5841,
+      "negative_risks": [
+        0.3551,
+        0.3682
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-042:nasa-orbits",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.555,
+      "negative_risks": [
+        0.4705,
+        0.3372
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-043:nasa-launchpad-satellite-orbits",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.6754,
+      "negative_risks": [
+        0.459,
+        0.449
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-044:nasa-launchpad-satellite-orbits",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.3906,
+      "negative_risks": [
+        0.4048,
+        0.2556
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-045:nasa-launchpad-satellite-orbits",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.6356,
+      "negative_risks": [
+        0.3715,
+        0.4518
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-046:nasa-launchpad-satellite-orbits",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.4746,
+      "negative_risks": [
+        0.4341,
+        0.348
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-047:nasa-mission-inception",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.4581,
+      "negative_risks": [
+        0.3413,
+        0.2106
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-048:nasa-mission-inception",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.4797,
+      "negative_risks": [
+        0.3099,
+        0.2753
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-049:nasa-mission-inception",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.5347,
+      "negative_risks": [
+        0.4131,
+        0.3056
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-055:nasa-cruise",
+      "split": "train",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "At least one candidate negative has elevated semantic overlap risk.",
+      "positive_score": 0.5338,
+      "negative_risks": [
+        0.5207,
+        0.2722
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-056:nasa-cruise",
+      "split": "train",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "At least one candidate negative has elevated semantic overlap risk.",
+      "positive_score": 0.5374,
+      "negative_risks": [
+        0.4875,
+        0.417
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-057:nasa-cruise",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.5188,
+      "negative_risks": [
+        0.3246,
+        0.2888
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-058:nasa-cruise",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.4829,
+      "negative_risks": [
+        0.3755,
+        0.2683
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-059:nasa-europa-clipper",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.7354,
+      "negative_risks": [
+        0.233,
+        0.2387
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-060:nasa-europa-clipper",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.7106,
+      "negative_risks": [
+        0.3766,
+        0.2617
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-061:nasa-europa-clipper",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.6266,
+      "negative_risks": [
+        0.2511,
+        0.1341
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-062:nasa-europa-clipper",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.5502,
+      "negative_risks": [
+        0.2221,
+        0.1992
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-063:nasa-artemis-science",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.5879,
+      "negative_risks": [
+        0.2965,
+        0.2012
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-064:nasa-artemis-science",
+      "split": "train",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "At least one candidate negative has elevated semantic overlap risk.",
+      "positive_score": 0.5754,
+      "negative_risks": [
+        0.502,
+        0.3821
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-065:nasa-artemis-science",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.4487,
+      "negative_risks": [
+        0.3154,
+        0.2617
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-066:nasa-artemis-science",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.492,
+      "negative_risks": [
+        0.2723,
+        0.3094
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-067:nasa-earth-science-missions",
+      "split": "train",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "At least one candidate negative has elevated semantic overlap risk.",
+      "positive_score": 0.612,
+      "negative_risks": [
+        0.5155,
+        0.4465
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-068:nasa-earth-science-missions",
+      "split": "train",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "At least one candidate negative has elevated semantic overlap risk.",
+      "positive_score": 0.6498,
+      "negative_risks": [
+        0.4405,
+        0.4959
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-069:nasa-earth-science-missions",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.6383,
+      "negative_risks": [
+        0.3538,
+        0.4754
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-070:nasa-earth-science-missions",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.4776,
+      "negative_risks": [
+        0.4535,
+        0.3652
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-071:nasa-earth-remote-sensing",
+      "split": "validation",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.6574,
+      "negative_risks": [
+        0.2965,
+        0.2297
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-072:nasa-earth-remote-sensing",
+      "split": "validation",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.6112,
+      "negative_risks": [
+        0.2642,
+        0.3444
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-079:nasa-atmosphere",
+      "split": "train",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "At least one candidate negative has elevated semantic overlap risk.",
+      "positive_score": 0.705,
+      "negative_risks": [
+        0.5134,
+        0.4517
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-080:nasa-atmosphere",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.5604,
+      "negative_risks": [
+        0.4394,
+        0.4026
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-081:nasa-atmosphere",
+      "split": "train",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "At least one candidate negative has elevated semantic overlap risk.",
+      "positive_score": 0.6449,
+      "negative_risks": [
+        0.4914,
+        0.3913
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-082:nasa-atmosphere",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.6606,
+      "negative_risks": [
+        0.3473,
+        0.1837
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-083:nasa-earth-system-observatory",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.6225,
+      "negative_risks": [
+        0.3993,
+        0.272
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-084:nasa-earth-system-observatory",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.6297,
+      "negative_risks": [
+        0.3261,
+        0.3068
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-085:nasa-earth-system-observatory",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.6108,
+      "negative_risks": [
+        0.3839,
+        0.4664
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-086:nasa-earth-system-observatory",
+      "split": "train",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "At least one candidate negative has elevated semantic overlap risk.",
+      "positive_score": 0.5137,
+      "negative_risks": [
+        0.491,
+        0.4641
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-087:noaa-geomagnetic-storms",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.7759,
+      "negative_risks": [
+        0.1984,
+        0.1781
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-088:noaa-geomagnetic-storms",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.6873,
+      "negative_risks": [
+        0.1747,
+        0.1914
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-089:noaa-geomagnetic-storms",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.6235,
+      "negative_risks": [
+        0.219,
+        0.2174
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-090:noaa-geomagnetic-storms",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.5507,
+      "negative_risks": [
+        0.4525,
+        0.0922
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-091:noaa-solar-wind",
+      "split": "validation",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.6832,
+      "negative_risks": [
+        0.1564,
+        0.1972
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-092:noaa-solar-wind",
+      "split": "validation",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.6792,
+      "negative_risks": [
+        0.1971,
+        0.2106
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-093:noaa-solar-wind",
+      "split": "validation",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.4725,
+      "negative_risks": [
+        -0.0338,
+        0.1986
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-094:noaa-solar-wind",
+      "split": "validation",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.6308,
+      "negative_risks": [
+        0.1542,
+        0.2074
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-095:nasa-solar-storms",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.5866,
+      "negative_risks": [
+        0.4469,
+        0.2755
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-097:nasa-solar-storms",
+      "split": "train",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "At least one candidate negative has elevated semantic overlap risk.",
+      "positive_score": 0.6529,
+      "negative_risks": [
+        0.4858,
+        0.3995
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-098:nasa-solar-storms",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.67,
+      "negative_risks": [
+        0.3856,
+        0.2758
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-103:nasa-asteroids-comets",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.6179,
+      "negative_risks": [
+        0.3629,
+        0.316
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-104:nasa-asteroids-comets",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.6017,
+      "negative_risks": [
+        0.3565,
+        0.2277
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-105:nasa-asteroids-comets",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.4561,
+      "negative_risks": [
+        0.3121,
+        0.2274
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-106:nasa-asteroids-comets",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.4571,
+      "negative_risks": [
+        0.4545,
+        0.3615
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-107:nasa-exoplanets",
+      "split": "validation",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.7226,
+      "negative_risks": [
+        0.2391,
+        0.3148
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-108:nasa-exoplanets",
+      "split": "validation",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.5222,
+      "negative_risks": [
+        0.1136,
+        0.3396
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-109:nasa-exoplanets",
+      "split": "validation",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "Positive semantic alignment score 0.109 is below the conservative 0.36 threshold.",
+      "positive_score": 0.1088,
+      "negative_risks": [
+        0.1215,
+        0.1174
+      ]
+    },
+    {
+      "record_id": "faq:phase3-faq-110:nasa-exoplanets",
+      "split": "validation",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.4858,
+      "negative_risks": [
+        0.1389,
+        0.3825
+      ]
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-001:nasa-orbits",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.6956,
+      "negative_risks": [
+        0.4043,
+        0.3962
+      ]
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-002:nasa-orbits",
+      "split": "train",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "At least one candidate negative has elevated semantic overlap risk.",
+      "positive_score": 0.4191,
+      "negative_risks": [
+        0.5427,
+        0.4919
+      ]
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-003:nasa-launchpad-satellite-orbits",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.7433,
+      "negative_risks": [
+        0.3477,
+        0.315
+      ]
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-004:nasa-orbits",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.7867,
+      "negative_risks": [
+        0.4633,
+        0.3108
+      ]
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-006:nasa-satellite",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.7153,
+      "negative_risks": [
+        0.4615,
+        0.4034
+      ]
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-007:gps-basics",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.738,
+      "negative_risks": [
+        0.456,
+        0.3093
+      ]
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-008:esa-space-debris",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.7983,
+      "negative_risks": [
+        0.4309,
+        0.3689
+      ]
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-009:nasa-solar-system-facts",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.7867,
+      "negative_risks": [
+        0.4275,
+        0.2267
+      ]
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-010:nasa-planetary-systems",
+      "split": "validation",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.6462,
+      "negative_risks": [
+        0.3662,
+        0.3093
+      ]
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-012:nasa-voyager-spacecraft",
+      "split": "validation",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.5605,
+      "negative_risks": [
+        0.3779,
+        0.3667
+      ]
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-013:esa-debris-faq",
+      "split": "train",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "At least one candidate negative has elevated semantic overlap risk.",
+      "positive_score": 0.7535,
+      "negative_risks": [
+        0.5146,
+        0.3237
+      ]
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-014:nasa-webb-facts",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.6838,
+      "negative_risks": [
+        0.3188,
+        0.2877
+      ]
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-016:nasa-perseverance",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.657,
+      "negative_risks": [
+        0.3601,
+        0.3348
+      ]
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-017:nasa-solar-storms",
+      "split": "train",
+      "decision": "exclude_from_exploratory_until_repaired_or_reviewed",
+      "eligible": false,
+      "justification": "At least one candidate negative has elevated semantic overlap risk.",
+      "positive_score": 0.6742,
+      "negative_risks": [
+        0.5235,
+        0.382
+      ]
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-018:nasa-webb-facts",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.8005,
+      "negative_risks": [
+        0.1423,
+        0.0573
+      ]
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-019:nasa-black-holes",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.6211,
+      "negative_risks": [
+        0.3518,
+        0.1331
+      ]
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-020:nasa-planets",
+      "split": "train",
+      "decision": "recommend_for_exploratory_only",
+      "eligible": true,
+      "justification": "Corpus lineage is intact; positive alignment and both negative-risk screens meet exploratory thresholds. Scientific correctness, sufficiency, and negative irrelevance still need human confirmation.",
+      "positive_score": 0.7712,
+      "negative_risks": [
+        0.068,
+        0.1707
+      ]
+    }
+  ]
+}

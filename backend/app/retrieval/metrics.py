@@ -12,5 +12,8 @@ def metric_values(retrieved: Sequence[str], relevant: Set[str], k: int) -> dict[
     dcg=sum(hit/math.log2(rank+2) for rank,hit in enumerate(hits))
     ideal=sum(1/math.log2(rank+2) for rank in range(min(k,len(relevant))))
     ndcg=dcg/ideal if ideal else 0.0
-    mrr=next((1/(rank+1) for rank,doc in enumerate(retrieved) if doc in relevant),0.0)
+    # Reciprocal rank must use the same cutoff as the other metrics. The old
+    # implementation searched the full ranking and mislabeled that value as
+    # MRR@1/MRR@3 in evaluation reports.
+    mrr=next((1/(rank+1) for rank,doc in enumerate(top) if doc in relevant),0.0)
     return {"precision":precision,"recall":recall,"hit":float(any(hits)),"ndcg":ndcg,"mrr":mrr}

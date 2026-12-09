@@ -1,6 +1,6 @@
 import asyncio
 from types import SimpleNamespace
-from app.rag.service import answer,answer_with_metadata,make_prompt,requires_live_satellite_data,rewrite_followup,select_context,classify_evidence,extract_citation_ids
+from app.rag.service import answer,answer_with_metadata,make_prompt,requires_live_satellite_data,requires_unavailable_measurement,rewrite_followup,select_context,classify_evidence,extract_citation_ids
 
 def settings(**kwargs):
     values={'retrieval_threshold':0.22,'llm_provider':'none','openai_api_key':None,'gemini_api_key':None,'llm_model':'model','llm_timeout_seconds':1,'llm_max_output_tokens':64}
@@ -155,3 +155,16 @@ def test_live_position_detection_preserves_educational_questions():
         'How do satellites maintain their orbit?',
     ]:
         assert not requires_live_satellite_data(question),question
+
+
+def test_unavailable_asset_measurements_are_detected_without_rejecting_general_science():
+    for question in [
+        'What was the exact battery voltage recorded by TDRS-17 at 12:00 UTC on 2025-01-01?',
+        'What was the precise aerosol optical depth at 34.2° N, 118.3° W at 12:00 UTC on 2025-01-01?',
+        'What serial number is printed on the primary reaction wheel installed in the Webb telescope?',
+        'What exact fuel mass remained in a specific Starlink satellite at 2025-01-01 00:00 UTC?',
+        'What was the measured temperature of a named spacecraft component at a timestamp not covered by the knowledge base?',
+    ]:
+        assert requires_unavailable_measurement(question), question
+    for question in ['What is battery voltage?', 'How does aerosol optical depth measure atmospheric particles?', 'What is the mass of Earth?']:
+        assert not requires_unavailable_measurement(question), question

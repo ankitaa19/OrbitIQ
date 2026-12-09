@@ -1,0 +1,214 @@
+{
+  "status": "ai_assisted_exploratory_candidate_requires_human_review_and_independent_final_evaluation",
+  "training_performed": true,
+  "checkpoint_available": true,
+  "provider_calls": 0,
+  "review_protocol": "AI-assisted local embedding screen; not human approved",
+  "dataset_id": "orbitiq-phase8-training-v3-ai-assisted-review-v1",
+  "dataset_sha256": "fbe38ad3ecc58c7b18cc8345b3afb8f67b1ddb44c32d80c5d40a8494e401289e",
+  "base_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "base_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "loss": "cosine triplet margin loss",
+  "margin": 0.2,
+  "seed": 42,
+  "device": "mps",
+  "epochs_requested": 3,
+  "epochs_completed": 3,
+  "batch_size": 4,
+  "learning_rate": 2e-05,
+  "max_sequence_length": 128,
+  "training_triplets": 73,
+  "initial_weight_sha256": "ee4d4a69484c9d7ece3f81144a95280ddf87d5ec6fe53b4e5acaea9a2d02e96d",
+  "final_weight_sha256": "9dc60e1627bb9dae33ed849cec26cd914c6cf7eda5d477f87ff8035460987b99",
+  "weights_changed": true,
+  "baseline_validation": {
+    "hit@1": 0.8571428571428571,
+    "precision@1": 0.8571428571428571,
+    "recall@1": 0.8571428571428571,
+    "mrr@1": 0.8571428571428571,
+    "ndcg@1": 0.8571428571428571,
+    "hit@3": 1.0,
+    "precision@3": 0.3333333333333333,
+    "recall@3": 1.0,
+    "mrr@3": 0.9285714285714286,
+    "ndcg@3": 0.9472756790816368,
+    "hit@5": 1.0,
+    "precision@5": 0.20000000000000004,
+    "recall@5": 1.0,
+    "mrr@5": 0.9285714285714286,
+    "ndcg@5": 0.9472756790816368
+  },
+  "best_candidate_validation": {
+    "hit@1": 0.8571428571428571,
+    "precision@1": 0.8571428571428571,
+    "recall@1": 0.8571428571428571,
+    "mrr@1": 0.8571428571428571,
+    "ndcg@1": 0.8571428571428571,
+    "hit@3": 1.0,
+    "precision@3": 0.3333333333333333,
+    "recall@3": 1.0,
+    "mrr@3": 0.9285714285714286,
+    "ndcg@3": 0.9472756790816368,
+    "hit@5": 1.0,
+    "precision@5": 0.20000000000000004,
+    "recall@5": 1.0,
+    "mrr@5": 0.9285714285714286,
+    "ndcg@5": 0.9472756790816368
+  },
+  "best_validation_mrr": 0.9285714285714286,
+  "training_curves": [
+    {
+      "epoch": 1,
+      "training_loss": 0.06449591838999798,
+      "validation": {
+        "hit@1": 0.8571428571428571,
+        "precision@1": 0.8571428571428571,
+        "recall@1": 0.8571428571428571,
+        "mrr@1": 0.8571428571428571,
+        "ndcg@1": 0.8571428571428571,
+        "hit@3": 1.0,
+        "precision@3": 0.3333333333333333,
+        "recall@3": 1.0,
+        "mrr@3": 0.9285714285714286,
+        "ndcg@3": 0.9472756790816368,
+        "hit@5": 1.0,
+        "precision@5": 0.20000000000000004,
+        "recall@5": 1.0,
+        "mrr@5": 0.9285714285714286,
+        "ndcg@5": 0.9472756790816368
+      },
+      "learning_rate": 1.5000000000000002e-05,
+      "optimizer_steps": 19
+    },
+    {
+      "epoch": 2,
+      "training_loss": 0.026355020309749403,
+      "validation": {
+        "hit@1": 0.8571428571428571,
+        "precision@1": 0.8571428571428571,
+        "recall@1": 0.8571428571428571,
+        "mrr@1": 0.8571428571428571,
+        "ndcg@1": 0.8571428571428571,
+        "hit@3": 1.0,
+        "precision@3": 0.3333333333333333,
+        "recall@3": 1.0,
+        "mrr@3": 0.9285714285714286,
+        "ndcg@3": 0.9472756790816368,
+        "hit@5": 1.0,
+        "precision@5": 0.20000000000000004,
+        "recall@5": 1.0,
+        "mrr@5": 0.9285714285714286,
+        "ndcg@5": 0.9472756790816368
+      },
+      "learning_rate": 5.000000000000002e-06,
+      "optimizer_steps": 38
+    },
+    {
+      "epoch": 3,
+      "training_loss": 0.018478593543956156,
+      "validation": {
+        "hit@1": 0.8571428571428571,
+        "precision@1": 0.8571428571428571,
+        "recall@1": 0.8571428571428571,
+        "mrr@1": 0.8571428571428571,
+        "ndcg@1": 0.8571428571428571,
+        "hit@3": 1.0,
+        "precision@3": 0.3333333333333333,
+        "recall@3": 1.0,
+        "mrr@3": 0.9285714285714286,
+        "ndcg@3": 0.9472756790816368,
+        "hit@5": 1.0,
+        "precision@5": 0.20000000000000004,
+        "recall@5": 1.0,
+        "mrr@5": 0.9285714285714286,
+        "ndcg@5": 0.9472756790816368
+      },
+      "learning_rate": 0.0,
+      "optimizer_steps": 57
+    }
+  ],
+  "duration_seconds": 18.64,
+  "peak_process_rss_bytes": 248315904,
+  "checkpoint_path": "backend/data/models/phase8-v3-ai-assisted-minilm-triplet-v1",
+  "independent_heldout_evaluated": false,
+  "selection_note": "Checkpoint selection uses only non-heldout, source-group-isolated training and validation records. The independent held-out data is not loaded for optimizer updates or selection.",
+  "model_parameter_count": 22713216,
+  "checkpoint_size_bytes": 91588801,
+  "torch_version": "2.15.0",
+  "sentence_transformers_version": "6.3.0",
+  "python_version": "3.15.2",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "model_selection_metric": "validation MRR@5",
+  "training_data_protocol": "AI-assisted exploratory only; human release gate remains pending",
+  "training_loss_plot_status": "SVG generated from recorded epoch losses; matplotlib was unavailable.",
+  "checkpoint_manifest": [
+    {
+      "path": "backend/data/models/phase8-v3-ai-assisted-minilm-triplet-v1/1_Pooling/config.json",
+      "size_bytes": 90,
+      "sha256": "4fef0a7e8c8ee36e74c0fad89bab60ade72324442d43f559ea219bb7c2580710"
+    },
+    {
+      "path": "backend/data/models/phase8-v3-ai-assisted-minilm-triplet-v1/2_Normalize/config.json",
+      "size_bytes": 97,
+      "sha256": "cdb09dfca347a56aa2d691744e38d5ad3c7cbc2834e7181272b9a15328b82524"
+    },
+    {
+      "path": "backend/data/models/phase8-v3-ai-assisted-minilm-triplet-v1/README.md",
+      "size_bytes": 10502,
+      "sha256": "dcd602d2fd35c203a247304a06fec6654a12f7941b739f9221a064fe8dc3b7f0"
+    },
+    {
+      "path": "backend/data/models/phase8-v3-ai-assisted-minilm-triplet-v1/config.json",
+      "size_bytes": 746,
+      "sha256": "ec8b31b76f036dc8d39e539882dd29a7dba322c534f5ca19ff0947452fe4328a"
+    },
+    {
+      "path": "backend/data/models/phase8-v3-ai-assisted-minilm-triplet-v1/config_sentence_transformers.json",
+      "size_bytes": 278,
+      "sha256": "4c672e083e9ecac9ad91661bba5b8a53c452e484a4545caa87d0fd37d78dbb09"
+    },
+    {
+      "path": "backend/data/models/phase8-v3-ai-assisted-minilm-triplet-v1/model.safetensors",
+      "size_bytes": 90864192,
+      "sha256": "d22347fc921b485a7503a0cf59ad1da385fb42c3a15b542debf970440b49f636"
+    },
+    {
+      "path": "backend/data/models/phase8-v3-ai-assisted-minilm-triplet-v1/modules.json",
+      "size_bytes": 413,
+      "sha256": "3d02572a0455b832de67fb8e63a54981bc7e8b46e337c95e917bd8122a533bfd"
+    },
+    {
+      "path": "backend/data/models/phase8-v3-ai-assisted-minilm-triplet-v1/sentence_bert_config.json",
+      "size_bytes": 241,
+      "sha256": "3084164002c0bca01b0259c5327123803fce32e660a57feb93184ffead186fc8"
+    },
+    {
+      "path": "backend/data/models/phase8-v3-ai-assisted-minilm-triplet-v1/tokenizer.json",
+      "size_bytes": 711649,
+      "sha256": "2fc687b11de0bc1b3d8348f92e3b49ef1089a621506c7661fbf3248fcd54947e"
+    },
+    {
+      "path": "backend/data/models/phase8-v3-ai-assisted-minilm-triplet-v1/tokenizer_config.json",
+      "size_bytes": 593,
+      "sha256": "57ae5bb9fa54d30b7af97cd2344c1499d21af8ced33b402872b8b03930d89f9c"
+    }
+  ],
+  "checkpoint_directory_sha256": "c7d817dcad0e0bf0f7c637d1170edc52302431321e3f63c9981b6cee8f02c7d1",
+  "checkpoint_loaded_successfully": true,
+  "inference_smoke_test": {
+    "query": "What is orbital eccentricity?",
+    "embedding_shape": [
+      1,
+      384
+    ],
+    "embedding_norm": 1.0000001192092896,
+    "latency_ms": 2191.917
+  },
+  "ai_screened_train_records": 73,
+  "ai_screened_validation_records": 14,
+  "human_approved_train_records": 0,
+  "human_approved_validation_records": 0,
+  "train_records_used": 73,
+  "validation_records_used": 14,
+  "validation_metric_audit": "MRR is cutoff-limited. Corrected MRR@1 to the independently recomputed validation Hit@1; MRR@3 and MRR@5 were confirmed on the same frozen final checkpoint. Selection remains based only on MRR@5."
+}

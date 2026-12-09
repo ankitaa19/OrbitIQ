@@ -11,7 +11,7 @@ const consoleErrors=[],pageErrors=[],failed=[];
 page.on('console',msg=>{if(msg.type()==='error')consoleErrors.push(msg.text())});
 page.on('pageerror',error=>pageErrors.push(error.message));
 page.on('requestfailed',request=>failed.push({url:request.url(),error:request.failure()?.errorText}));
-await page.goto('http://localhost:3000',{waitUntil:'networkidle'});
+await page.goto('http://localhost:3020',{waitUntil:'networkidle'});
 await page.getByRole('heading',{name:'Overview',exact:true}).waitFor({state:'visible'});
 const sectionNav=page.locator('aside nav button');
 for(const name of names){

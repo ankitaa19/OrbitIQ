@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "dataset_id": "orbitiq-phase8-training-v2",
+  "candidate_count": 123,
+  "candidate_jsonl_sha256": "2437c793543d29fd03327d4e74ffb702059dd61b291a45b8bd3c6d83110524c6",
+  "rows_by_split": {
+    "validation": 17,
+    "train": 106
+  },
+  "domain_counts": {
+    "Earth observation": 22,
+    "Space environment": 27,
+    "Missions and exploration": 23,
+    "Orbital mechanics": 32,
+    "Satellites and spacecraft": 14,
+    "Astronomy": 5
+  },
+  "provenance_counts": {
+    "development_query": 21,
+    "AI_assisted_source_grounded_FAQ": 85,
+    "reviewed_seed_faq": 17
+  },
+  "source_document_count": 33,
+  "source_group_leakage": {},
+  "heldout_source_documents_excluded": [
+    "nasa-earth-now-dashboard",
+    "nasa-launch",
+    "nasa-magnetosphere",
+    "nasa-spacecraft-classification",
+    "nasa-spacecraft-navigation",
+    "nasa-sun-facts",
+    "nasa-tdrs",
+    "nasa-webb-orbit"
+  ],
+  "excluded_record_count": 36,
+  "excluded_reasons": {
+    "source_group_reserved_for_independent_heldout": 35,
+    "exact_or_near_duplicate_question": 1
+  },
+  "excluded_records": [
+    {
+      "record_id": "development_query:ear-03:nasa-earth-now-dashboard",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "development_query:env-04:nasa-magnetosphere",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "development_query:env-05:nasa-magnetosphere",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "development_query:mis-04:nasa-launch",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "development_query:mis-05:nasa-launch",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "development_query:sat-01:nasa-tdrs",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "development_query:sat-03:nasa-spacecraft-classification",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "development_query:sat-04:nasa-spacecraft-classification",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "development_query:sat-06:nasa-spacecraft-navigation",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-011:nasa-sun-facts",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-015:nasa-webb-orbit",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "faq:phase3-faq-005:nasa-tdrs",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "faq:phase3-faq-006:nasa-tdrs",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "faq:phase3-faq-007:nasa-tdrs",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "faq:phase3-faq-008:nasa-tdrs",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "faq:phase3-faq-009:nasa-spacecraft-classification",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "faq:phase3-faq-010:nasa-spacecraft-classification",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "faq:phase3-faq-011:nasa-spacecraft-classification",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "faq:phase3-faq-012:nasa-spacecraft-classification",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "faq:phase3-faq-018:nasa-science-instruments",
+      "reason": "exact_or_near_duplicate_question",
+      "matching_question": "What is the difference between active and passive remote sensing instruments?"
+    },
+    {
+      "record_id": "faq:phase3-faq-021:nasa-spacecraft-navigation",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "faq:phase3-faq-022:nasa-spacecraft-navigation",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "faq:phase3-faq-023:nasa-spacecraft-navigation",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "faq:phase3-faq-024:nasa-spacecraft-navigation",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "faq:phase3-faq-051:nasa-launch",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "faq:phase3-faq-052:nasa-launch",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "faq:phase3-faq-053:nasa-launch",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "faq:phase3-faq-054:nasa-launch",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "faq:phase3-faq-075:nasa-earth-now-dashboard",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "faq:phase3-faq-076:nasa-earth-now-dashboard",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "faq:phase3-faq-077:nasa-earth-now-dashboard",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "faq:phase3-faq-078:nasa-earth-now-dashboard",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "faq:phase3-faq-099:nasa-magnetosphere",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "faq:phase3-faq-100:nasa-magnetosphere",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "faq:phase3-faq-101:nasa-magnetosphere",
+      "reason": "source_group_reserved_for_independent_heldout"
+    },
+    {
+      "record_id": "faq:phase3-faq-102:nasa-magnetosphere",
+      "reason": "source_group_reserved_for_independent_heldout"
+    }
+  ],
+  "hard_negative_candidates": 246,
+  "hard_negative_reviews_pending": 246,
+  "positive_passage_reviews_pending": 123,
+  "question_accuracy_reviews_pending": 123,
+  "candidate_data_is_human_verified": false,
+  "training_gate_passed": false,
+  "training_gate_policy": "Exploratory training requires >=20 approved train pairs and >=5 approved validation pairs, with each used pair having all negatives reviewed and at least one retained irrelevant negative. Independent held-out review is reserved for final evaluation/release and does not block a small exploratory training run.",
+  "quality_notes": [
+    "All content comes from existing project queries, seed FAQs, generated source-grounded FAQs, and exact corpus passages.",
+    "AI-assisted FAQ candidates remain pending question accuracy and passage-alignment review.",
+    "All 8 source groups reserved for the independent candidate benchmark are excluded from this supervised dataset.",
+    "Source-group split isolation and near-duplicate cross-split checks passed.",
+    "No original phase 5 or phase 8 v1 evaluation artifact was modified."
+  ]
+}

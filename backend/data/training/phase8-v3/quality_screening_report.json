@@ -1,0 +1,3940 @@
+{
+  "schema_version": 1,
+  "dataset_id": "orbitiq-phase8-training-v3",
+  "method": "offline local embedding and lexical screening; no provider calls or human decisions",
+  "input_records": 123,
+  "retained_candidate_records": 116,
+  "excluded_semantic_duplicates": [
+    {
+      "excluded_record_id": "faq:phase3-faq-073:nasa-earth-remote-sensing",
+      "retained_record_id": "development_query:ear-02:nasa-earth-remote-sensing",
+      "cosine_similarity": 0.9275,
+      "reason": "high-confidence semantic duplicate; automated exclusion, not human review"
+    },
+    {
+      "excluded_record_id": "faq:phase3-faq-096:nasa-solar-storms",
+      "retained_record_id": "development_query:env-06:nasa-solar-storms",
+      "cosine_similarity": 0.9723,
+      "reason": "high-confidence semantic duplicate; automated exclusion, not human review"
+    }
+  ],
+  "positive_passage_audit_for_all_123": [
+    {
+      "record_id": "development_query:ear-01:nasa-earth-remote-sensing",
+      "question": "What does remote sensing mean for observing Earth from a satellite?",
+      "previous_chunk_id": "nasa-earth-remote-sensing-012",
+      "selected_chunk_ids": [
+        "nasa-earth-remote-sensing-002"
+      ],
+      "selected_alignment_score": 0.5261,
+      "best_single_source_chunk_id": "nasa-earth-remote-sensing-012",
+      "best_single_source_score": 0.6612,
+      "question_cosine": 0.4864,
+      "answer_cosine": null,
+      "lexical_coverage": 0.6667,
+      "selection_method": "manual_source_definition_alignment_correction_after_full_passage_inspection",
+      "similar_question_matches": [
+        {
+          "record_id": "faq:phase3-faq-071:nasa-earth-remote-sensing",
+          "question": "What is remote sensing?",
+          "cosine_similarity": 0.7993,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "development_query:ear-02:nasa-earth-remote-sensing",
+      "question": "How do radar and optical satellite sensors differ?",
+      "previous_chunk_id": "nasa-earth-remote-sensing-001",
+      "selected_chunk_ids": [
+        "nasa-earth-remote-sensing-010",
+        "nasa-earth-remote-sensing-011"
+      ],
+      "selected_alignment_score": 0.5381,
+      "best_single_source_chunk_id": "nasa-earth-remote-sensing-011",
+      "best_single_source_score": 0.5381,
+      "question_cosine": 0.577,
+      "answer_cosine": null,
+      "lexical_coverage": 0.4,
+      "selection_method": "exact_source_excerpts_combined_for_radar_vs_passive_optical_comparison",
+      "similar_question_matches": [
+        {
+          "record_id": "faq:phase3-faq-073:nasa-earth-remote-sensing",
+          "question": "What is the difference between radar and optical satellite sensing?",
+          "cosine_similarity": 0.9275,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "development_query:ear-04:nasa-earth-science-missions",
+      "question": "Which Earth system measurements are made by NASA Earth science missions?",
+      "previous_chunk_id": "nasa-earth-science-missions-001",
+      "selected_chunk_ids": [
+        "nasa-earth-science-missions-001"
+      ],
+      "selected_alignment_score": 0.6526,
+      "best_single_source_chunk_id": "nasa-earth-science-missions-001",
+      "best_single_source_score": 0.6526,
+      "question_cosine": 0.595,
+      "answer_cosine": null,
+      "lexical_coverage": 0.8571,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "development_query:ear-06:nasa-earth-system-observatory",
+          "question": "What is NASA's Earth System Observatory designed to measure with complementary missions?",
+          "cosine_similarity": 0.7923,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "development_query:ear-05:nasa-atmosphere",
+      "question": "What atmospheric gases, aerosols, and processes does NASA study?",
+      "previous_chunk_id": "nasa-atmosphere-001",
+      "selected_chunk_ids": [
+        "nasa-atmosphere-001"
+      ],
+      "selected_alignment_score": 0.7302,
+      "best_single_source_chunk_id": "nasa-atmosphere-001",
+      "best_single_source_score": 0.7302,
+      "question_cosine": 0.7012,
+      "answer_cosine": null,
+      "lexical_coverage": 0.8333,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "faq:phase3-faq-080:nasa-atmosphere",
+          "question": "What are aerosols in atmospheric research?",
+          "cosine_similarity": 0.8308,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "development_query:ear-06:nasa-earth-system-observatory",
+      "question": "What is NASA's Earth System Observatory designed to measure with complementary missions?",
+      "previous_chunk_id": "nasa-earth-system-observatory-001",
+      "selected_chunk_ids": [
+        "nasa-earth-science-missions-001"
+      ],
+      "selected_alignment_score": 0.6374,
+      "best_single_source_chunk_id": "nasa-earth-science-missions-001",
+      "best_single_source_score": 0.6374,
+      "question_cosine": 0.5703,
+      "answer_cosine": null,
+      "lexical_coverage": 0.875,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "development_query:ear-04:nasa-earth-science-missions",
+          "question": "Which Earth system measurements are made by NASA Earth science missions?",
+          "cosine_similarity": 0.7923,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        },
+        {
+          "record_id": "faq:phase3-faq-083:nasa-earth-system-observatory",
+          "question": "What is NASA's Earth System Observatory intended to do?",
+          "cosine_similarity": 0.8095,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "development_query:env-01:noaa-solar-wind",
+      "question": "What particles make up the solar wind?",
+      "previous_chunk_id": "noaa-solar-wind-001",
+      "selected_chunk_ids": [
+        "noaa-solar-wind-001"
+      ],
+      "selected_alignment_score": 0.5688,
+      "best_single_source_chunk_id": "noaa-solar-wind-001",
+      "best_single_source_score": 0.5688,
+      "question_cosine": 0.6163,
+      "answer_cosine": null,
+      "lexical_coverage": 0.4,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "faq:phase3-faq-091:noaa-solar-wind",
+          "question": "What is the solar wind made of?",
+          "cosine_similarity": 0.8571,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "development_query:env-02:noaa-geomagnetic-storms",
+      "question": "What is a geomagnetic storm and how does it disturb Earth's magnetosphere?",
+      "previous_chunk_id": "noaa-geomagnetic-storms-001",
+      "selected_chunk_ids": [
+        "noaa-geomagnetic-storms-001"
+      ],
+      "selected_alignment_score": 0.7782,
+      "best_single_source_chunk_id": "noaa-geomagnetic-storms-001",
+      "best_single_source_score": 0.7782,
+      "question_cosine": 0.7721,
+      "answer_cosine": null,
+      "lexical_coverage": 0.8,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "faq:phase3-faq-087:noaa-geomagnetic-storms",
+          "question": "What is a geomagnetic storm?",
+          "cosine_similarity": 0.8993,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        },
+        {
+          "record_id": "faq:phase3-faq-089:noaa-geomagnetic-storms",
+          "question": "What can geomagnetic storms affect on Earth?",
+          "cosine_similarity": 0.8446,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "development_query:env-03:noaa-geomagnetic-storms",
+      "question": "How can a coronal mass ejection transfer energy into Earth's magnetic environment?",
+      "previous_chunk_id": "noaa-geomagnetic-storms-001",
+      "selected_chunk_ids": [
+        "noaa-geomagnetic-storms-001"
+      ],
+      "selected_alignment_score": 0.5751,
+      "best_single_source_chunk_id": "noaa-geomagnetic-storms-001",
+      "best_single_source_score": 0.5751,
+      "question_cosine": 0.5257,
+      "answer_cosine": null,
+      "lexical_coverage": 0.75,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "development_query:env-06:nasa-solar-storms",
+      "question": "What is the difference between a solar flare and a coronal mass ejection?",
+      "previous_chunk_id": "solar-storms",
+      "selected_chunk_ids": [
+        "sun-weather"
+      ],
+      "selected_alignment_score": 0.6127,
+      "best_single_source_chunk_id": "sun-weather",
+      "best_single_source_score": 0.6127,
+      "question_cosine": 0.6647,
+      "answer_cosine": null,
+      "lexical_coverage": 0.4286,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "faq:phase3-faq-096:nasa-solar-storms",
+          "question": "How are solar flares and coronal mass ejections different?",
+          "cosine_similarity": 0.9723,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "development_query:mis-01:nasa-mission-inception",
+      "question": "What activities are included in mission inception before detailed spacecraft design?",
+      "previous_chunk_id": "nasa-mission-inception-001",
+      "selected_chunk_ids": [
+        "nasa-mission-inception-001"
+      ],
+      "selected_alignment_score": 0.5534,
+      "best_single_source_chunk_id": "nasa-mission-inception-001",
+      "best_single_source_score": 0.5534,
+      "question_cosine": 0.5332,
+      "answer_cosine": null,
+      "lexical_coverage": 0.625,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "development_query:mis-02:nasa-cruise",
+      "question": "What happens to a spacecraft during the cruise phase of a mission?",
+      "previous_chunk_id": "nasa-cruise-001",
+      "selected_chunk_ids": [
+        "nasa-cruise-001"
+      ],
+      "selected_alignment_score": 0.6318,
+      "best_single_source_chunk_id": "nasa-cruise-001",
+      "best_single_source_score": 0.6318,
+      "question_cosine": 0.575,
+      "answer_cosine": null,
+      "lexical_coverage": 0.8333,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "faq:phase3-faq-055:nasa-cruise",
+          "question": "What is the cruise phase of a space mission?",
+          "cosine_similarity": 0.8097,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "development_query:mis-03:nasa-cruise",
+      "question": "Why do flight teams monitor spacecraft telemetry and perform checkout after launch?",
+      "previous_chunk_id": "nasa-cruise-001",
+      "selected_chunk_ids": [
+        "nasa-science-instruments-001"
+      ],
+      "selected_alignment_score": 0.548,
+      "best_single_source_chunk_id": "nasa-science-instruments-001",
+      "best_single_source_score": 0.548,
+      "question_cosine": 0.5145,
+      "answer_cosine": null,
+      "lexical_coverage": 0.6667,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "faq:phase3-faq-056:nasa-cruise",
+          "question": "Why do mission teams check out a spacecraft after launch?",
+          "cosine_similarity": 0.8141,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "development_query:mis-06:nasa-europa-clipper",
+      "question": "What is Europa Clipper trying to determine about Europa's environment?",
+      "previous_chunk_id": "nasa-europa-clipper-001",
+      "selected_chunk_ids": [
+        "nasa-europa-clipper-002"
+      ],
+      "selected_alignment_score": 0.6515,
+      "best_single_source_chunk_id": "nasa-europa-clipper-002",
+      "best_single_source_score": 0.6515,
+      "question_cosine": 0.6472,
+      "answer_cosine": null,
+      "lexical_coverage": 0.6667,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "faq:phase3-faq-059:nasa-europa-clipper",
+          "question": "What is Europa Clipper designed to investigate?",
+          "cosine_similarity": 0.8434,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        },
+        {
+          "record_id": "faq:phase3-faq-061:nasa-europa-clipper",
+          "question": "What kinds of measurements will Europa Clipper make?",
+          "cosine_similarity": 0.7782,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "development_query:orb-01:nasa-orbits",
+      "question": "Which of Kepler's laws relates orbital period to the size of an orbit?",
+      "previous_chunk_id": "kepler",
+      "selected_chunk_ids": [
+        "kepler"
+      ],
+      "selected_alignment_score": 0.7035,
+      "best_single_source_chunk_id": "kepler",
+      "best_single_source_score": 0.7035,
+      "question_cosine": 0.7407,
+      "answer_cosine": null,
+      "lexical_coverage": 0.5714,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "faq:phase3-faq-039:nasa-orbits",
+          "question": "What does Kepler's third law say about orbital period?",
+          "cosine_similarity": 0.8424,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "development_query:orb-02:nasa-launchpad-satellite-orbits",
+      "question": "Why does a geostationary satellite stay above approximately one longitude?",
+      "previous_chunk_id": "orb-003",
+      "selected_chunk_ids": [
+        "orb-003"
+      ],
+      "selected_alignment_score": 0.6312,
+      "best_single_source_chunk_id": "orb-003",
+      "best_single_source_score": 0.6312,
+      "question_cosine": 0.648,
+      "answer_cosine": null,
+      "lexical_coverage": 0.5714,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "development_query:orb-03:nasa-gravity-mechanics",
+      "question": "What do periapsis and apoapsis mean in an elliptical orbit?",
+      "previous_chunk_id": "nasa-gravity-mechanics-002",
+      "selected_chunk_ids": [
+        "nasa-planetary-orbits-001"
+      ],
+      "selected_alignment_score": 0.6397,
+      "best_single_source_chunk_id": "nasa-planetary-orbits-001",
+      "best_single_source_score": 0.6397,
+      "question_cosine": 0.6509,
+      "answer_cosine": null,
+      "lexical_coverage": 0.6,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "faq:phase3-faq-028:nasa-gravity-mechanics",
+          "question": "What do periapsis and apoapsis mean?",
+          "cosine_similarity": 0.7803,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "development_query:orb-04:nasa-gravity-mechanics",
+      "question": "How can a spacecraft burn at apoapsis to raise its periapsis?",
+      "previous_chunk_id": "nasa-gravity-mechanics-002",
+      "selected_chunk_ids": [
+        "nasa-trajectories-003"
+      ],
+      "selected_alignment_score": 0.5836,
+      "best_single_source_chunk_id": "nasa-trajectories-003",
+      "best_single_source_score": 0.5836,
+      "question_cosine": 0.5601,
+      "answer_cosine": null,
+      "lexical_coverage": 0.6667,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "faq:phase3-faq-029:nasa-gravity-mechanics",
+          "question": "How can a burn at apoapsis change an orbit?",
+          "cosine_similarity": 0.8041,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "development_query:orb-05:nasa-trajectories",
+      "question": "How does a Hohmann transfer move a spacecraft between two orbits?",
+      "previous_chunk_id": "nasa-trajectories-001",
+      "selected_chunk_ids": [
+        "nasa-trajectories-001"
+      ],
+      "selected_alignment_score": 0.5522,
+      "best_single_source_chunk_id": "nasa-trajectories-001",
+      "best_single_source_score": 0.5522,
+      "question_cosine": 0.5064,
+      "answer_cosine": null,
+      "lexical_coverage": 0.7143,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "development_query:orb-06:nasa-trajectories",
+      "question": "How can a planet's gravity assist change a spacecraft's heliocentric velocity?",
+      "previous_chunk_id": "nasa-trajectories-006",
+      "selected_chunk_ids": [
+        "nasa-trajectories-004"
+      ],
+      "selected_alignment_score": 0.6199,
+      "best_single_source_chunk_id": "nasa-trajectories-004",
+      "best_single_source_score": 0.6199,
+      "question_cosine": 0.6336,
+      "answer_cosine": null,
+      "lexical_coverage": 0.5714,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "development_query:sat-02:nasa-scan",
+      "question": "How do NASA spacecraft exchange commands and science data with Earth?",
+      "previous_chunk_id": "nasa-scan-003",
+      "selected_chunk_ids": [
+        "nasa-science-instruments-001"
+      ],
+      "selected_alignment_score": 0.5883,
+      "best_single_source_chunk_id": "nasa-science-instruments-001",
+      "best_single_source_score": 0.5883,
+      "question_cosine": 0.593,
+      "answer_cosine": null,
+      "lexical_coverage": 0.5714,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "development_query:sat-05:nasa-science-instruments",
+      "question": "What is the difference between active and passive remote sensing instruments?",
+      "previous_chunk_id": "nasa-science-instruments-001",
+      "selected_chunk_ids": [
+        "nasa-scan-006"
+      ],
+      "selected_alignment_score": 0.66,
+      "best_single_source_chunk_id": "nasa-scan-006",
+      "best_single_source_score": 0.66,
+      "question_cosine": 0.685,
+      "answer_cosine": null,
+      "lexical_coverage": 0.5714,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "faq:phase3-faq-017:nasa-science-instruments",
+          "question": "What is the difference between a remote-sensing and a direct-sensing instrument?",
+          "cosine_similarity": 0.7857,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-001:nasa-scan",
+      "question": "What does NASA's SCaN program do?",
+      "previous_chunk_id": "nasa-scan-003",
+      "selected_chunk_ids": [
+        "nasa-scan-003"
+      ],
+      "selected_alignment_score": 0.5398,
+      "best_single_source_chunk_id": "nasa-scan-003",
+      "best_single_source_score": 0.5398,
+      "question_cosine": 0.5496,
+      "answer_cosine": 0.5351,
+      "lexical_coverage": 0.5294,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-002:nasa-scan",
+      "question": "How do satellites send information to Earth?",
+      "previous_chunk_id": "nasa-scan-003",
+      "selected_chunk_ids": [
+        "nasa-scan-003"
+      ],
+      "selected_alignment_score": 0.6821,
+      "best_single_source_chunk_id": "nasa-scan-003",
+      "best_single_source_score": 0.6821,
+      "question_cosine": 0.6918,
+      "answer_cosine": 0.75,
+      "lexical_coverage": 0.4444,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "faq:phase3-faq-003:nasa-scan",
+          "question": "What kinds of information can a satellite communicate?",
+          "cosine_similarity": 0.8066,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-003:nasa-scan",
+      "question": "What kinds of information can a satellite communicate?",
+      "previous_chunk_id": "nasa-scan-003",
+      "selected_chunk_ids": [
+        "nasa-scan-003"
+      ],
+      "selected_alignment_score": 0.6154,
+      "best_single_source_chunk_id": "nasa-scan-003",
+      "best_single_source_score": 0.6154,
+      "question_cosine": 0.6452,
+      "answer_cosine": 0.5961,
+      "lexical_coverage": 0.6,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "faq:phase3-faq-002:nasa-scan",
+          "question": "How do satellites send information to Earth?",
+          "cosine_similarity": 0.8066,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-004:nasa-scan",
+      "question": "Why are communications designed around each mission?",
+      "previous_chunk_id": "nasa-scan-003",
+      "selected_chunk_ids": [
+        "nasa-scan-003"
+      ],
+      "selected_alignment_score": 0.5302,
+      "best_single_source_chunk_id": "nasa-scan-003",
+      "best_single_source_score": 0.5302,
+      "question_cosine": 0.4104,
+      "answer_cosine": 0.5836,
+      "lexical_coverage": 0.6667,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-013:nasa-spacecraft-telecom",
+      "question": "What are uplink and downlink in spacecraft communications?",
+      "previous_chunk_id": "nasa-spacecraft-telecom-003",
+      "selected_chunk_ids": [
+        "nasa-spacecraft-telecom-003"
+      ],
+      "selected_alignment_score": 0.5601,
+      "best_single_source_chunk_id": "nasa-spacecraft-telecom-003",
+      "best_single_source_score": 0.5601,
+      "question_cosine": 0.5673,
+      "answer_cosine": 0.5097,
+      "lexical_coverage": 0.7,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-014:nasa-spacecraft-telecom",
+      "question": "What is an inter-spacecraft crosslink?",
+      "previous_chunk_id": "nasa-spacecraft-telecom-002",
+      "selected_chunk_ids": [
+        "nasa-spacecraft-telecom-003"
+      ],
+      "selected_alignment_score": 0.4166,
+      "best_single_source_chunk_id": "nasa-spacecraft-telecom-003",
+      "best_single_source_score": 0.4166,
+      "question_cosine": 0.4125,
+      "answer_cosine": 0.4531,
+      "lexical_coverage": 0.3125,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-015:nasa-spacecraft-telecom",
+      "question": "Why do deep-space missions need carefully designed communication systems?",
+      "previous_chunk_id": "nasa-spacecraft-telecom-003",
+      "selected_chunk_ids": [
+        "nasa-spacecraft-telecom-011"
+      ],
+      "selected_alignment_score": 0.4894,
+      "best_single_source_chunk_id": "nasa-spacecraft-telecom-011",
+      "best_single_source_score": 0.4894,
+      "question_cosine": 0.5107,
+      "answer_cosine": 0.5849,
+      "lexical_coverage": 0.1364,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-016:nasa-spacecraft-telecom",
+      "question": "What do modulation and coding do in a space link?",
+      "previous_chunk_id": "nasa-spacecraft-telecom-003",
+      "selected_chunk_ids": [
+        "nasa-spacecraft-telecom-012"
+      ],
+      "selected_alignment_score": 0.4591,
+      "best_single_source_chunk_id": "nasa-spacecraft-telecom-012",
+      "best_single_source_score": 0.4591,
+      "question_cosine": 0.5433,
+      "answer_cosine": 0.5071,
+      "lexical_coverage": 0.0952,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-017:nasa-science-instruments",
+      "question": "What is the difference between a remote-sensing and a direct-sensing instrument?",
+      "previous_chunk_id": "nasa-science-instruments-006",
+      "selected_chunk_ids": [
+        "nasa-science-instruments-003"
+      ],
+      "selected_alignment_score": 0.6691,
+      "best_single_source_chunk_id": "nasa-science-instruments-003",
+      "best_single_source_score": 0.6691,
+      "question_cosine": 0.6245,
+      "answer_cosine": 0.7392,
+      "lexical_coverage": 0.5625,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "development_query:sat-05:nasa-science-instruments",
+          "question": "What is the difference between active and passive remote sensing instruments?",
+          "cosine_similarity": 0.7857,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-019:nasa-science-instruments",
+      "question": "How can a spectrometer help a space mission?",
+      "previous_chunk_id": "nasa-science-instruments-011",
+      "selected_chunk_ids": [
+        "nasa-science-instruments-011"
+      ],
+      "selected_alignment_score": 0.6241,
+      "best_single_source_chunk_id": "nasa-science-instruments-011",
+      "best_single_source_score": 0.6241,
+      "question_cosine": 0.6447,
+      "answer_cosine": 0.6869,
+      "lexical_coverage": 0.375,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-020:nasa-science-instruments",
+      "question": "How do mission goals affect instrument selection?",
+      "previous_chunk_id": "nasa-science-instruments-014",
+      "selected_chunk_ids": [
+        "nasa-science-instruments-001"
+      ],
+      "selected_alignment_score": 0.4984,
+      "best_single_source_chunk_id": "nasa-science-instruments-001",
+      "best_single_source_score": 0.4984,
+      "question_cosine": 0.3606,
+      "answer_cosine": 0.6492,
+      "lexical_coverage": 0.375,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-025:nasa-reference-systems",
+      "question": "Why do spacecraft navigation teams define reference systems?",
+      "previous_chunk_id": "nasa-reference-systems-001",
+      "selected_chunk_ids": [
+        "nasa-reference-systems-006"
+      ],
+      "selected_alignment_score": 0.4496,
+      "best_single_source_chunk_id": "nasa-reference-systems-006",
+      "best_single_source_score": 0.4496,
+      "question_cosine": 0.4568,
+      "answer_cosine": 0.5418,
+      "lexical_coverage": 0.1429,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-026:nasa-reference-systems",
+      "question": "How are Earth-fixed and inertial coordinates different?",
+      "previous_chunk_id": "nasa-reference-systems-003",
+      "selected_chunk_ids": [
+        "nasa-reference-systems-001"
+      ],
+      "selected_alignment_score": 0.4371,
+      "best_single_source_chunk_id": "nasa-reference-systems-001",
+      "best_single_source_score": 0.4371,
+      "question_cosine": 0.416,
+      "answer_cosine": 0.5049,
+      "lexical_coverage": 0.2778,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-027:nasa-gravity-mechanics",
+      "question": "Why does an orbiting spacecraft keep falling around a planet?",
+      "previous_chunk_id": "nasa-gravity-mechanics-001",
+      "selected_chunk_ids": [
+        "orb-001"
+      ],
+      "selected_alignment_score": 0.565,
+      "best_single_source_chunk_id": "orb-001",
+      "best_single_source_score": 0.565,
+      "question_cosine": 0.5857,
+      "answer_cosine": 0.5546,
+      "lexical_coverage": 0.5455,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-028:nasa-gravity-mechanics",
+      "question": "What do periapsis and apoapsis mean?",
+      "previous_chunk_id": "nasa-gravity-mechanics-004",
+      "selected_chunk_ids": [
+        "nasa-planetary-orbits-001"
+      ],
+      "selected_alignment_score": 0.5831,
+      "best_single_source_chunk_id": "nasa-planetary-orbits-001",
+      "best_single_source_score": 0.5831,
+      "question_cosine": 0.544,
+      "answer_cosine": 0.6413,
+      "lexical_coverage": 0.5,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "development_query:orb-03:nasa-gravity-mechanics",
+          "question": "What do periapsis and apoapsis mean in an elliptical orbit?",
+          "cosine_similarity": 0.7803,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-029:nasa-gravity-mechanics",
+      "question": "How can a burn at apoapsis change an orbit?",
+      "previous_chunk_id": "nasa-gravity-mechanics-002",
+      "selected_chunk_ids": [
+        "nasa-trajectories-003"
+      ],
+      "selected_alignment_score": 0.5056,
+      "best_single_source_chunk_id": "nasa-trajectories-003",
+      "best_single_source_score": 0.5056,
+      "question_cosine": 0.537,
+      "answer_cosine": 0.5744,
+      "lexical_coverage": 0.2105,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "development_query:orb-04:nasa-gravity-mechanics",
+          "question": "How can a spacecraft burn at apoapsis to raise its periapsis?",
+          "cosine_similarity": 0.8041,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-030:nasa-gravity-mechanics",
+      "question": "How can atmospheric drag lead to orbital decay?",
+      "previous_chunk_id": "nasa-gravity-mechanics-001",
+      "selected_chunk_ids": [
+        "nasa-gravity-mechanics-004"
+      ],
+      "selected_alignment_score": 0.421,
+      "best_single_source_chunk_id": "nasa-gravity-mechanics-004",
+      "best_single_source_score": 0.421,
+      "question_cosine": 0.3004,
+      "answer_cosine": 0.5253,
+      "lexical_coverage": 0.4,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-031:nasa-trajectories",
+      "question": "What is a Hohmann transfer?",
+      "previous_chunk_id": "nasa-trajectories-001",
+      "selected_chunk_ids": [
+        "nasa-trajectories-001"
+      ],
+      "selected_alignment_score": 0.3831,
+      "best_single_source_chunk_id": "nasa-trajectories-001",
+      "best_single_source_score": 0.3831,
+      "question_cosine": 0.3281,
+      "answer_cosine": 0.4587,
+      "lexical_coverage": 0.2857,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-032:nasa-trajectories",
+      "question": "How can a gravity assist change a spacecraft's path?",
+      "previous_chunk_id": "nasa-trajectories-006",
+      "selected_chunk_ids": [
+        "nasa-trajectories-004"
+      ],
+      "selected_alignment_score": 0.5612,
+      "best_single_source_chunk_id": "nasa-trajectories-004",
+      "best_single_source_score": 0.5612,
+      "question_cosine": 0.5719,
+      "answer_cosine": 0.5928,
+      "lexical_coverage": 0.4348,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-033:nasa-trajectories",
+      "question": "Why do interplanetary missions have launch windows?",
+      "previous_chunk_id": "nasa-trajectories-003",
+      "selected_chunk_ids": [
+        "nasa-trajectories-001"
+      ],
+      "selected_alignment_score": 0.3911,
+      "best_single_source_chunk_id": "nasa-trajectories-001",
+      "best_single_source_score": 0.3911,
+      "question_cosine": 0.3604,
+      "answer_cosine": 0.4343,
+      "lexical_coverage": 0.3333,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-034:nasa-trajectories",
+      "question": "What is the purpose of an interplanetary transfer orbit?",
+      "previous_chunk_id": "nasa-trajectories-001",
+      "selected_chunk_ids": [
+        "orb-001"
+      ],
+      "selected_alignment_score": 0.4579,
+      "best_single_source_chunk_id": "orb-001",
+      "best_single_source_score": 0.4579,
+      "question_cosine": 0.4591,
+      "answer_cosine": 0.5119,
+      "lexical_coverage": 0.2857,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-035:nasa-planetary-orbits",
+      "question": "What makes a geostationary orbit different from a geosynchronous orbit?",
+      "previous_chunk_id": "nasa-planetary-orbits-001",
+      "selected_chunk_ids": [
+        "orb-003"
+      ],
+      "selected_alignment_score": 0.6725,
+      "best_single_source_chunk_id": "orb-003",
+      "best_single_source_score": 0.6725,
+      "question_cosine": 0.6803,
+      "answer_cosine": 0.6865,
+      "lexical_coverage": 0.6087,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-036:nasa-planetary-orbits",
+      "question": "What is a polar orbit useful for?",
+      "previous_chunk_id": "nasa-planetary-orbits-001",
+      "selected_chunk_ids": [
+        "orb-001"
+      ],
+      "selected_alignment_score": 0.4691,
+      "best_single_source_chunk_id": "orb-001",
+      "best_single_source_score": 0.4691,
+      "question_cosine": 0.4856,
+      "answer_cosine": 0.5523,
+      "lexical_coverage": 0.1667,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-037:nasa-planetary-orbits",
+      "question": "What is a Sun-synchronous orbit?",
+      "previous_chunk_id": "nasa-planetary-orbits-001",
+      "selected_chunk_ids": [
+        "nasa-planetary-orbits-001"
+      ],
+      "selected_alignment_score": 0.5311,
+      "best_single_source_chunk_id": "nasa-planetary-orbits-001",
+      "best_single_source_score": 0.5311,
+      "question_cosine": 0.5128,
+      "answer_cosine": 0.5622,
+      "lexical_coverage": 0.48,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-038:nasa-planetary-orbits",
+      "question": "What does orbital inclination describe?",
+      "previous_chunk_id": "nasa-planetary-orbits-001",
+      "selected_chunk_ids": [
+        "nasa-planetary-orbits-002"
+      ],
+      "selected_alignment_score": 0.621,
+      "best_single_source_chunk_id": "nasa-planetary-orbits-002",
+      "best_single_source_score": 0.621,
+      "question_cosine": 0.6489,
+      "answer_cosine": 0.637,
+      "lexical_coverage": 0.5,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-039:nasa-orbits",
+      "question": "What does Kepler's third law say about orbital period?",
+      "previous_chunk_id": "kepler",
+      "selected_chunk_ids": [
+        "kepler"
+      ],
+      "selected_alignment_score": 0.7796,
+      "best_single_source_chunk_id": "kepler",
+      "best_single_source_score": 0.7796,
+      "question_cosine": 0.796,
+      "answer_cosine": 0.8364,
+      "lexical_coverage": 0.56,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "development_query:orb-01:nasa-orbits",
+          "question": "Which of Kepler's laws relates orbital period to the size of an orbit?",
+          "cosine_similarity": 0.8424,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-040:nasa-orbits",
+      "question": "Does a satellite in a higher circular Earth orbit move faster or slower?",
+      "previous_chunk_id": "orb-002",
+      "selected_chunk_ids": [
+        "orb-002"
+      ],
+      "selected_alignment_score": 0.6031,
+      "best_single_source_chunk_id": "orb-002",
+      "best_single_source_score": 0.6031,
+      "question_cosine": 0.6006,
+      "answer_cosine": 0.6381,
+      "lexical_coverage": 0.5,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-041:nasa-orbits",
+      "question": "What keeps a satellite from falling directly back to Earth?",
+      "previous_chunk_id": "orb-001",
+      "selected_chunk_ids": [
+        "orb-001"
+      ],
+      "selected_alignment_score": 0.5841,
+      "best_single_source_chunk_id": "orb-001",
+      "best_single_source_score": 0.5841,
+      "question_cosine": 0.5121,
+      "answer_cosine": 0.6616,
+      "lexical_coverage": 0.5238,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-042:nasa-orbits",
+      "question": "What determines the shape of an ideal two-body orbit?",
+      "previous_chunk_id": "orb-001",
+      "selected_chunk_ids": [
+        "orb-001"
+      ],
+      "selected_alignment_score": 0.555,
+      "best_single_source_chunk_id": "orb-001",
+      "best_single_source_score": 0.555,
+      "question_cosine": 0.5094,
+      "answer_cosine": 0.685,
+      "lexical_coverage": 0.2632,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-043:nasa-launchpad-satellite-orbits",
+      "question": "What is Low Earth Orbit?",
+      "previous_chunk_id": "orb-003",
+      "selected_chunk_ids": [
+        "orb-003"
+      ],
+      "selected_alignment_score": 0.6754,
+      "best_single_source_chunk_id": "orb-003",
+      "best_single_source_score": 0.6754,
+      "question_cosine": 0.6483,
+      "answer_cosine": 0.7679,
+      "lexical_coverage": 0.4545,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-044:nasa-launchpad-satellite-orbits",
+      "question": "Why do many low-orbit satellite services use constellations?",
+      "previous_chunk_id": "orb-003",
+      "selected_chunk_ids": [
+        "orb-001"
+      ],
+      "selected_alignment_score": 0.3906,
+      "best_single_source_chunk_id": "orb-001",
+      "best_single_source_score": 0.3906,
+      "question_cosine": 0.3928,
+      "answer_cosine": 0.483,
+      "lexical_coverage": 0.0952,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-045:nasa-launchpad-satellite-orbits",
+      "question": "Why does a geostationary satellite appear stationary from the ground?",
+      "previous_chunk_id": "orb-003",
+      "selected_chunk_ids": [
+        "orb-003"
+      ],
+      "selected_alignment_score": 0.6356,
+      "best_single_source_chunk_id": "orb-003",
+      "best_single_source_score": 0.6356,
+      "question_cosine": 0.5795,
+      "answer_cosine": 0.6887,
+      "lexical_coverage": 0.6111,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-046:nasa-launchpad-satellite-orbits",
+      "question": "Why can orbit altitude affect satellite coverage?",
+      "previous_chunk_id": "orb-003",
+      "selected_chunk_ids": [
+        "orb-003"
+      ],
+      "selected_alignment_score": 0.4746,
+      "best_single_source_chunk_id": "orb-003",
+      "best_single_source_score": 0.4746,
+      "question_cosine": 0.4705,
+      "answer_cosine": 0.5231,
+      "lexical_coverage": 0.3333,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-047:nasa-mission-inception",
+      "question": "What happens during mission inception?",
+      "previous_chunk_id": "nasa-mission-inception-003",
+      "selected_chunk_ids": [
+        "nasa-mission-inception-002"
+      ],
+      "selected_alignment_score": 0.4581,
+      "best_single_source_chunk_id": "nasa-mission-inception-002",
+      "best_single_source_score": 0.4581,
+      "question_cosine": 0.3673,
+      "answer_cosine": 0.5471,
+      "lexical_coverage": 0.4091,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-048:nasa-mission-inception",
+      "question": "Why does a mission concept go through feasibility analysis?",
+      "previous_chunk_id": "nasa-mission-inception-001",
+      "selected_chunk_ids": [
+        "nasa-mission-inception-003"
+      ],
+      "selected_alignment_score": 0.4797,
+      "best_single_source_chunk_id": "nasa-mission-inception-003",
+      "best_single_source_score": 0.4797,
+      "question_cosine": 0.4571,
+      "answer_cosine": 0.5678,
+      "lexical_coverage": 0.2609,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-049:nasa-mission-inception",
+      "question": "How do science goals influence spacecraft design?",
+      "previous_chunk_id": "nasa-mission-inception-002",
+      "selected_chunk_ids": [
+        "nasa-mission-inception-002"
+      ],
+      "selected_alignment_score": 0.5347,
+      "best_single_source_chunk_id": "nasa-mission-inception-002",
+      "best_single_source_score": 0.5347,
+      "question_cosine": 0.5477,
+      "answer_cosine": 0.5512,
+      "lexical_coverage": 0.45,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-050:nasa-mission-inception",
+      "question": "Why are mission risks evaluated early?",
+      "previous_chunk_id": "nasa-mission-inception-001",
+      "selected_chunk_ids": [
+        "nasa-mission-inception-003"
+      ],
+      "selected_alignment_score": 0.3851,
+      "best_single_source_chunk_id": "nasa-mission-inception-003",
+      "best_single_source_score": 0.3851,
+      "question_cosine": 0.339,
+      "answer_cosine": 0.4541,
+      "lexical_coverage": 0.2857,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-055:nasa-cruise",
+      "question": "What is the cruise phase of a space mission?",
+      "previous_chunk_id": "nasa-cruise-001",
+      "selected_chunk_ids": [
+        "nasa-cruise-001"
+      ],
+      "selected_alignment_score": 0.5338,
+      "best_single_source_chunk_id": "nasa-cruise-001",
+      "best_single_source_score": 0.5338,
+      "question_cosine": 0.6039,
+      "answer_cosine": 0.526,
+      "lexical_coverage": 0.381,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "development_query:mis-02:nasa-cruise",
+          "question": "What happens to a spacecraft during the cruise phase of a mission?",
+          "cosine_similarity": 0.8097,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-056:nasa-cruise",
+      "question": "Why do mission teams check out a spacecraft after launch?",
+      "previous_chunk_id": "nasa-cruise-001",
+      "selected_chunk_ids": [
+        "nasa-science-instruments-001"
+      ],
+      "selected_alignment_score": 0.5374,
+      "best_single_source_chunk_id": "nasa-science-instruments-001",
+      "best_single_source_score": 0.5374,
+      "question_cosine": 0.4845,
+      "answer_cosine": 0.5846,
+      "lexical_coverage": 0.5238,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "development_query:mis-03:nasa-cruise",
+          "question": "Why do flight teams monitor spacecraft telemetry and perform checkout after launch?",
+          "cosine_similarity": 0.8141,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-057:nasa-cruise",
+      "question": "What do flight teams do during an interplanetary cruise?",
+      "previous_chunk_id": "nasa-cruise-002",
+      "selected_chunk_ids": [
+        "nasa-cruise-002"
+      ],
+      "selected_alignment_score": 0.5188,
+      "best_single_source_chunk_id": "nasa-cruise-002",
+      "best_single_source_score": 0.5188,
+      "question_cosine": 0.3384,
+      "answer_cosine": 0.6783,
+      "lexical_coverage": 0.4762,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-058:nasa-cruise",
+      "question": "Why does a spacecraft need communications during cruise?",
+      "previous_chunk_id": "nasa-cruise-003",
+      "selected_chunk_ids": [
+        "nasa-spacecraft-telecom-011"
+      ],
+      "selected_alignment_score": 0.4829,
+      "best_single_source_chunk_id": "nasa-spacecraft-telecom-011",
+      "best_single_source_score": 0.4829,
+      "question_cosine": 0.5569,
+      "answer_cosine": 0.4974,
+      "lexical_coverage": 0.25,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-059:nasa-europa-clipper",
+      "question": "What is Europa Clipper designed to investigate?",
+      "previous_chunk_id": "nasa-europa-clipper-002",
+      "selected_chunk_ids": [
+        "nasa-europa-clipper-002"
+      ],
+      "selected_alignment_score": 0.7354,
+      "best_single_source_chunk_id": "nasa-europa-clipper-002",
+      "best_single_source_score": 0.7354,
+      "question_cosine": 0.6908,
+      "answer_cosine": 0.7782,
+      "lexical_coverage": 0.7143,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "development_query:mis-06:nasa-europa-clipper",
+          "question": "What is Europa Clipper trying to determine about Europa's environment?",
+          "cosine_similarity": 0.8434,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        },
+        {
+          "record_id": "faq:phase3-faq-061:nasa-europa-clipper",
+          "question": "What kinds of measurements will Europa Clipper make?",
+          "cosine_similarity": 0.7939,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-060:nasa-europa-clipper",
+      "question": "Why will Europa Clipper make repeated flybys instead of orbiting Europa?",
+      "previous_chunk_id": "nasa-europa-clipper-001",
+      "selected_chunk_ids": [
+        "nasa-europa-clipper-001"
+      ],
+      "selected_alignment_score": 0.7106,
+      "best_single_source_chunk_id": "nasa-europa-clipper-001",
+      "best_single_source_score": 0.7106,
+      "question_cosine": 0.6943,
+      "answer_cosine": 0.8119,
+      "lexical_coverage": 0.4348,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-061:nasa-europa-clipper",
+      "question": "What kinds of measurements will Europa Clipper make?",
+      "previous_chunk_id": "nasa-europa-clipper-001",
+      "selected_chunk_ids": [
+        "nasa-europa-clipper-002"
+      ],
+      "selected_alignment_score": 0.6266,
+      "best_single_source_chunk_id": "nasa-europa-clipper-002",
+      "best_single_source_score": 0.6266,
+      "question_cosine": 0.6397,
+      "answer_cosine": 0.6563,
+      "lexical_coverage": 0.5,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "development_query:mis-06:nasa-europa-clipper",
+          "question": "What is Europa Clipper trying to determine about Europa's environment?",
+          "cosine_similarity": 0.7782,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        },
+        {
+          "record_id": "faq:phase3-faq-059:nasa-europa-clipper",
+          "question": "What is Europa Clipper designed to investigate?",
+          "cosine_similarity": 0.7939,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-062:nasa-europa-clipper",
+      "question": "Why is Europa considered relevant to habitability research?",
+      "previous_chunk_id": "nasa-europa-clipper-002",
+      "selected_chunk_ids": [
+        "nasa-europa-clipper-002"
+      ],
+      "selected_alignment_score": 0.5502,
+      "best_single_source_chunk_id": "nasa-europa-clipper-002",
+      "best_single_source_score": 0.5502,
+      "question_cosine": 0.4393,
+      "answer_cosine": 0.6483,
+      "lexical_coverage": 0.5238,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-063:nasa-artemis-science",
+      "question": "What scientific questions does Artemis aim to investigate?",
+      "previous_chunk_id": "nasa-artemis-science-001",
+      "selected_chunk_ids": [
+        "nasa-artemis-science-001"
+      ],
+      "selected_alignment_score": 0.5879,
+      "best_single_source_chunk_id": "nasa-artemis-science-001",
+      "best_single_source_score": 0.5879,
+      "question_cosine": 0.5,
+      "answer_cosine": 0.6391,
+      "lexical_coverage": 0.65,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-064:nasa-artemis-science",
+      "question": "How can human and robotic lunar exploration complement each other?",
+      "previous_chunk_id": "nasa-artemis-science-001",
+      "selected_chunk_ids": [
+        "mars"
+      ],
+      "selected_alignment_score": 0.5754,
+      "best_single_source_chunk_id": "mars",
+      "best_single_source_score": 0.5754,
+      "question_cosine": 0.5807,
+      "answer_cosine": 0.6483,
+      "lexical_coverage": 0.3333,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-065:nasa-artemis-science",
+      "question": "Why is the lunar south pole scientifically interesting?",
+      "previous_chunk_id": "nasa-artemis-science-001",
+      "selected_chunk_ids": [
+        "nasa-artemis-science-001"
+      ],
+      "selected_alignment_score": 0.4487,
+      "best_single_source_chunk_id": "nasa-artemis-science-001",
+      "best_single_source_score": 0.4487,
+      "question_cosine": 0.4942,
+      "answer_cosine": 0.4657,
+      "lexical_coverage": 0.28,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-066:nasa-artemis-science",
+      "question": "What can crewed lunar missions teach future Mars missions?",
+      "previous_chunk_id": "nasa-artemis-science-001",
+      "selected_chunk_ids": [
+        "nasa-artemis-science-001"
+      ],
+      "selected_alignment_score": 0.492,
+      "best_single_source_chunk_id": "nasa-artemis-science-001",
+      "best_single_source_score": 0.492,
+      "question_cosine": 0.472,
+      "answer_cosine": 0.4827,
+      "lexical_coverage": 0.5714,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-067:nasa-earth-science-missions",
+      "question": "What does NASA study with Earth-observing missions?",
+      "previous_chunk_id": "nasa-earth-science-missions-001",
+      "selected_chunk_ids": [
+        "earth-observation"
+      ],
+      "selected_alignment_score": 0.612,
+      "best_single_source_chunk_id": "earth-observation",
+      "best_single_source_score": 0.612,
+      "question_cosine": 0.5781,
+      "answer_cosine": 0.7375,
+      "lexical_coverage": 0.3043,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-068:nasa-earth-science-missions",
+      "question": "How can satellite observations support weather and water research?",
+      "previous_chunk_id": "nasa-earth-science-missions-001",
+      "selected_chunk_ids": [
+        "earth-observation"
+      ],
+      "selected_alignment_score": 0.6498,
+      "best_single_source_chunk_id": "earth-observation",
+      "best_single_source_score": 0.6498,
+      "question_cosine": 0.6868,
+      "answer_cosine": 0.7123,
+      "lexical_coverage": 0.36,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-069:nasa-earth-science-missions",
+      "question": "Why do Earth scientists combine satellite and ground observations?",
+      "previous_chunk_id": "nasa-earth-science-missions-001",
+      "selected_chunk_ids": [
+        "earth-observation"
+      ],
+      "selected_alignment_score": 0.6383,
+      "best_single_source_chunk_id": "earth-observation",
+      "best_single_source_score": 0.6383,
+      "question_cosine": 0.6578,
+      "answer_cosine": 0.7597,
+      "lexical_coverage": 0.2083,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-070:nasa-earth-science-missions",
+      "question": "What is the role of a satellite mission such as Aqua?",
+      "previous_chunk_id": "nasa-earth-science-missions-001",
+      "selected_chunk_ids": [
+        "nasa-earth-science-missions-001"
+      ],
+      "selected_alignment_score": 0.4776,
+      "best_single_source_chunk_id": "nasa-earth-science-missions-001",
+      "best_single_source_score": 0.4776,
+      "question_cosine": 0.4192,
+      "answer_cosine": 0.4708,
+      "lexical_coverage": 0.6471,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-071:nasa-earth-remote-sensing",
+      "question": "What is remote sensing?",
+      "previous_chunk_id": "nasa-earth-remote-sensing-005",
+      "selected_chunk_ids": [
+        "nasa-earth-remote-sensing-005"
+      ],
+      "selected_alignment_score": 0.6574,
+      "best_single_source_chunk_id": "nasa-earth-remote-sensing-005",
+      "best_single_source_score": 0.6574,
+      "question_cosine": 0.6064,
+      "answer_cosine": 0.7002,
+      "lexical_coverage": 0.6522,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "development_query:ear-01:nasa-earth-remote-sensing",
+          "question": "What does remote sensing mean for observing Earth from a satellite?",
+          "cosine_similarity": 0.7993,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-072:nasa-earth-remote-sensing",
+      "question": "How can different wavelengths reveal different Earth features?",
+      "previous_chunk_id": "nasa-earth-remote-sensing-006",
+      "selected_chunk_ids": [
+        "nasa-earth-remote-sensing-006"
+      ],
+      "selected_alignment_score": 0.6112,
+      "best_single_source_chunk_id": "nasa-earth-remote-sensing-006",
+      "best_single_source_score": 0.6112,
+      "question_cosine": 0.5419,
+      "answer_cosine": 0.7406,
+      "lexical_coverage": 0.381,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-073:nasa-earth-remote-sensing",
+      "question": "What is the difference between radar and optical satellite sensing?",
+      "previous_chunk_id": "nasa-earth-remote-sensing-010",
+      "selected_chunk_ids": [
+        "nasa-earth-remote-sensing-011"
+      ],
+      "selected_alignment_score": 0.6148,
+      "best_single_source_chunk_id": "nasa-earth-remote-sensing-011",
+      "best_single_source_score": 0.6148,
+      "question_cosine": 0.5681,
+      "answer_cosine": 0.7467,
+      "lexical_coverage": 0.32,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "development_query:ear-02:nasa-earth-remote-sensing",
+          "question": "How do radar and optical satellite sensors differ?",
+          "cosine_similarity": 0.9275,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-074:nasa-earth-remote-sensing",
+      "question": "Why do remote-sensing data need calibration and validation?",
+      "previous_chunk_id": "nasa-earth-remote-sensing-015",
+      "selected_chunk_ids": [
+        "nasa-earth-remote-sensing-005"
+      ],
+      "selected_alignment_score": 0.3819,
+      "best_single_source_chunk_id": "nasa-earth-remote-sensing-005",
+      "best_single_source_score": 0.3819,
+      "question_cosine": 0.4892,
+      "answer_cosine": 0.3505,
+      "lexical_coverage": 0.2083,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-079:nasa-atmosphere",
+      "question": "What does NASA's Earth atmosphere research study?",
+      "previous_chunk_id": "nasa-atmosphere-001",
+      "selected_chunk_ids": [
+        "nasa-atmosphere-001"
+      ],
+      "selected_alignment_score": 0.705,
+      "best_single_source_chunk_id": "nasa-atmosphere-001",
+      "best_single_source_score": 0.705,
+      "question_cosine": 0.6405,
+      "answer_cosine": 0.7338,
+      "lexical_coverage": 0.7778,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-080:nasa-atmosphere",
+      "question": "What are aerosols in atmospheric research?",
+      "previous_chunk_id": "nasa-atmosphere-001",
+      "selected_chunk_ids": [
+        "nasa-atmosphere-001"
+      ],
+      "selected_alignment_score": 0.5604,
+      "best_single_source_chunk_id": "nasa-atmosphere-001",
+      "best_single_source_score": 0.5604,
+      "question_cosine": 0.6346,
+      "answer_cosine": 0.5374,
+      "lexical_coverage": 0.4444,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "development_query:ear-05:nasa-atmosphere",
+          "question": "What atmospheric gases, aerosols, and processes does NASA study?",
+          "cosine_similarity": 0.8308,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-081:nasa-atmosphere",
+      "question": "Why do scientists measure atmospheric trace gases?",
+      "previous_chunk_id": "nasa-atmosphere-001",
+      "selected_chunk_ids": [
+        "nasa-atmosphere-006"
+      ],
+      "selected_alignment_score": 0.6449,
+      "best_single_source_chunk_id": "nasa-atmosphere-006",
+      "best_single_source_score": 0.6449,
+      "question_cosine": 0.5825,
+      "answer_cosine": 0.6759,
+      "lexical_coverage": 0.7059,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-082:nasa-atmosphere",
+      "question": "How can atmospheric observations improve climate understanding?",
+      "previous_chunk_id": "nasa-atmosphere-001",
+      "selected_chunk_ids": [
+        "nasa-atmosphere-001"
+      ],
+      "selected_alignment_score": 0.6606,
+      "best_single_source_chunk_id": "nasa-atmosphere-001",
+      "best_single_source_score": 0.6606,
+      "question_cosine": 0.6418,
+      "answer_cosine": 0.7346,
+      "lexical_coverage": 0.4762,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-083:nasa-earth-system-observatory",
+      "question": "What is NASA's Earth System Observatory intended to do?",
+      "previous_chunk_id": "nasa-earth-system-observatory-001",
+      "selected_chunk_ids": [
+        "nasa-earth-science-missions-002"
+      ],
+      "selected_alignment_score": 0.6225,
+      "best_single_source_chunk_id": "nasa-earth-science-missions-002",
+      "best_single_source_score": 0.6225,
+      "question_cosine": 0.5598,
+      "answer_cosine": 0.7351,
+      "lexical_coverage": 0.4286,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "development_query:ear-06:nasa-earth-system-observatory",
+          "question": "What is NASA's Earth System Observatory designed to measure with complementary missions?",
+          "cosine_similarity": 0.8095,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-084:nasa-earth-system-observatory",
+      "question": "Why use several complementary Earth-observing satellites?",
+      "previous_chunk_id": "nasa-earth-system-observatory-002",
+      "selected_chunk_ids": [
+        "earth-observation"
+      ],
+      "selected_alignment_score": 0.6297,
+      "best_single_source_chunk_id": "earth-observation",
+      "best_single_source_score": 0.6297,
+      "question_cosine": 0.5928,
+      "answer_cosine": 0.7186,
+      "lexical_coverage": 0.4444,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-085:nasa-earth-system-observatory",
+      "question": "How can Earth observations support natural-hazard decisions?",
+      "previous_chunk_id": "nasa-earth-system-observatory-001",
+      "selected_chunk_ids": [
+        "earth-observation"
+      ],
+      "selected_alignment_score": 0.6108,
+      "best_single_source_chunk_id": "earth-observation",
+      "best_single_source_score": 0.6108,
+      "question_cosine": 0.5308,
+      "answer_cosine": 0.7508,
+      "lexical_coverage": 0.375,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-086:nasa-earth-system-observatory",
+      "question": "What is the difference between an Earth observation and a forecast?",
+      "previous_chunk_id": "nasa-earth-system-observatory-001",
+      "selected_chunk_ids": [
+        "earth-observation"
+      ],
+      "selected_alignment_score": 0.5137,
+      "best_single_source_chunk_id": "earth-observation",
+      "best_single_source_score": 0.5137,
+      "question_cosine": 0.5417,
+      "answer_cosine": 0.5912,
+      "lexical_coverage": 0.2,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-087:noaa-geomagnetic-storms",
+      "question": "What is a geomagnetic storm?",
+      "previous_chunk_id": "noaa-geomagnetic-storms-001",
+      "selected_chunk_ids": [
+        "noaa-geomagnetic-storms-001"
+      ],
+      "selected_alignment_score": 0.7759,
+      "best_single_source_chunk_id": "noaa-geomagnetic-storms-001",
+      "best_single_source_score": 0.7759,
+      "question_cosine": 0.7242,
+      "answer_cosine": 0.8259,
+      "lexical_coverage": 0.75,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "development_query:env-02:noaa-geomagnetic-storms",
+          "question": "What is a geomagnetic storm and how does it disturb Earth's magnetosphere?",
+          "cosine_similarity": 0.8993,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        },
+        {
+          "record_id": "faq:phase3-faq-089:noaa-geomagnetic-storms",
+          "question": "What can geomagnetic storms affect on Earth?",
+          "cosine_similarity": 0.8171,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-088:noaa-geomagnetic-storms",
+      "question": "How can a coronal mass ejection cause a geomagnetic storm?",
+      "previous_chunk_id": "noaa-geomagnetic-storms-001",
+      "selected_chunk_ids": [
+        "noaa-geomagnetic-storms-001"
+      ],
+      "selected_alignment_score": 0.6873,
+      "best_single_source_chunk_id": "noaa-geomagnetic-storms-001",
+      "best_single_source_score": 0.6873,
+      "question_cosine": 0.6964,
+      "answer_cosine": 0.7321,
+      "lexical_coverage": 0.5238,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-089:noaa-geomagnetic-storms",
+      "question": "What can geomagnetic storms affect on Earth?",
+      "previous_chunk_id": "noaa-geomagnetic-storms-002",
+      "selected_chunk_ids": [
+        "noaa-geomagnetic-storms-002"
+      ],
+      "selected_alignment_score": 0.6235,
+      "best_single_source_chunk_id": "noaa-geomagnetic-storms-002",
+      "best_single_source_score": 0.6235,
+      "question_cosine": 0.6569,
+      "answer_cosine": 0.6275,
+      "lexical_coverage": 0.5263,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "development_query:env-02:noaa-geomagnetic-storms",
+          "question": "What is a geomagnetic storm and how does it disturb Earth's magnetosphere?",
+          "cosine_similarity": 0.8446,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        },
+        {
+          "record_id": "faq:phase3-faq-087:noaa-geomagnetic-storms",
+          "question": "What is a geomagnetic storm?",
+          "cosine_similarity": 0.8171,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-090:noaa-geomagnetic-storms",
+      "question": "Why is a geomagnetic storm's impact not identical everywhere?",
+      "previous_chunk_id": "noaa-geomagnetic-storms-002",
+      "selected_chunk_ids": [
+        "noaa-geomagnetic-storms-002"
+      ],
+      "selected_alignment_score": 0.5507,
+      "best_single_source_chunk_id": "noaa-geomagnetic-storms-002",
+      "best_single_source_score": 0.5507,
+      "question_cosine": 0.5778,
+      "answer_cosine": 0.5658,
+      "lexical_coverage": 0.4348,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-091:noaa-solar-wind",
+      "question": "What is the solar wind made of?",
+      "previous_chunk_id": "noaa-solar-wind-001",
+      "selected_chunk_ids": [
+        "noaa-solar-wind-001"
+      ],
+      "selected_alignment_score": 0.6832,
+      "best_single_source_chunk_id": "noaa-solar-wind-001",
+      "best_single_source_score": 0.6832,
+      "question_cosine": 0.6565,
+      "answer_cosine": 0.7279,
+      "lexical_coverage": 0.6111,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "development_query:env-01:noaa-solar-wind",
+          "question": "What particles make up the solar wind?",
+          "cosine_similarity": 0.8571,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-092:noaa-solar-wind",
+      "question": "Why does solar-wind speed vary?",
+      "previous_chunk_id": "noaa-solar-wind-001",
+      "selected_chunk_ids": [
+        "noaa-solar-wind-001"
+      ],
+      "selected_alignment_score": 0.6792,
+      "best_single_source_chunk_id": "noaa-solar-wind-001",
+      "best_single_source_score": 0.6792,
+      "question_cosine": 0.6838,
+      "answer_cosine": 0.6972,
+      "lexical_coverage": 0.6111,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-093:noaa-solar-wind",
+      "question": "What is a corotating interaction region?",
+      "previous_chunk_id": "noaa-solar-wind-001",
+      "selected_chunk_ids": [
+        "noaa-solar-wind-002"
+      ],
+      "selected_alignment_score": 0.4725,
+      "best_single_source_chunk_id": "noaa-solar-wind-002",
+      "best_single_source_score": 0.4725,
+      "question_cosine": 0.3096,
+      "answer_cosine": 0.6274,
+      "lexical_coverage": 0.4,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-094:noaa-solar-wind",
+      "question": "How does the solar wind interact with Earth's magnetic field?",
+      "previous_chunk_id": "noaa-solar-wind-002",
+      "selected_chunk_ids": [
+        "noaa-solar-wind-002"
+      ],
+      "selected_alignment_score": 0.6308,
+      "best_single_source_chunk_id": "noaa-solar-wind-002",
+      "best_single_source_score": 0.6308,
+      "question_cosine": 0.642,
+      "answer_cosine": 0.6954,
+      "lexical_coverage": 0.4,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-095:nasa-solar-storms",
+      "question": "What does the term space weather describe?",
+      "previous_chunk_id": "sun-weather",
+      "selected_chunk_ids": [
+        "sun-weather"
+      ],
+      "selected_alignment_score": 0.5866,
+      "best_single_source_chunk_id": "sun-weather",
+      "best_single_source_score": 0.5866,
+      "question_cosine": 0.3958,
+      "answer_cosine": 0.7104,
+      "lexical_coverage": 0.6818,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-096:nasa-solar-storms",
+      "question": "How are solar flares and coronal mass ejections different?",
+      "previous_chunk_id": "sun-weather",
+      "selected_chunk_ids": [
+        "sun-weather"
+      ],
+      "selected_alignment_score": 0.7055,
+      "best_single_source_chunk_id": "sun-weather",
+      "best_single_source_score": 0.7055,
+      "question_cosine": 0.6754,
+      "answer_cosine": 0.8162,
+      "lexical_coverage": 0.4348,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "development_query:env-06:nasa-solar-storms",
+          "question": "What is the difference between a solar flare and a coronal mass ejection?",
+          "cosine_similarity": 0.9723,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-097:nasa-solar-storms",
+      "question": "Why can space weather affect satellites?",
+      "previous_chunk_id": "sun-weather",
+      "selected_chunk_ids": [
+        "solar-storms"
+      ],
+      "selected_alignment_score": 0.6529,
+      "best_single_source_chunk_id": "solar-storms",
+      "best_single_source_score": 0.6529,
+      "question_cosine": 0.5525,
+      "answer_cosine": 0.7448,
+      "lexical_coverage": 0.619,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "reviewed_seed_faq:faq-017:nasa-solar-storms",
+          "question": "How can solar storms affect satellites?",
+          "cosine_similarity": 0.8095,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-098:nasa-solar-storms",
+      "question": "How does a solar event affect Earth at different timescales?",
+      "previous_chunk_id": "solar-storms",
+      "selected_chunk_ids": [
+        "solar-storms"
+      ],
+      "selected_alignment_score": 0.67,
+      "best_single_source_chunk_id": "solar-storms",
+      "best_single_source_score": 0.67,
+      "question_cosine": 0.4959,
+      "answer_cosine": 0.7194,
+      "lexical_coverage": 0.9565,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-103:nasa-asteroids-comets",
+      "question": "How are asteroids and comets different?",
+      "previous_chunk_id": "nasa-asteroids-comets-001",
+      "selected_chunk_ids": [
+        "nasa-asteroids-comets-001"
+      ],
+      "selected_alignment_score": 0.6179,
+      "best_single_source_chunk_id": "nasa-asteroids-comets-001",
+      "best_single_source_score": 0.6179,
+      "question_cosine": 0.6502,
+      "answer_cosine": 0.7093,
+      "lexical_coverage": 0.25,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-104:nasa-asteroids-comets",
+      "question": "What can asteroids and comets tell scientists about the early solar system?",
+      "previous_chunk_id": "nasa-asteroids-comets-001",
+      "selected_chunk_ids": [
+        "nasa-asteroids-comets-001"
+      ],
+      "selected_alignment_score": 0.6017,
+      "best_single_source_chunk_id": "nasa-asteroids-comets-001",
+      "best_single_source_score": 0.6017,
+      "question_cosine": 0.7104,
+      "answer_cosine": 0.5462,
+      "lexical_coverage": 0.5,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-105:nasa-asteroids-comets",
+      "question": "What is the difference between a meteoroid, meteor, and meteorite?",
+      "previous_chunk_id": "nasa-asteroids-comets-002",
+      "selected_chunk_ids": [
+        "nasa-asteroids-comets-001"
+      ],
+      "selected_alignment_score": 0.4561,
+      "best_single_source_chunk_id": "nasa-asteroids-comets-001",
+      "best_single_source_score": 0.4561,
+      "question_cosine": 0.4457,
+      "answer_cosine": 0.5537,
+      "lexical_coverage": 0.1765,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-106:nasa-asteroids-comets",
+      "question": "Why does NASA study near-Earth asteroids?",
+      "previous_chunk_id": "nasa-asteroids-comets-003",
+      "selected_chunk_ids": [
+        "nasa-asteroids-comets-003"
+      ],
+      "selected_alignment_score": 0.4571,
+      "best_single_source_chunk_id": "nasa-asteroids-comets-003",
+      "best_single_source_score": 0.4571,
+      "question_cosine": 0.5234,
+      "answer_cosine": 0.4277,
+      "lexical_coverage": 0.381,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-107:nasa-exoplanets",
+      "question": "What is an exoplanet?",
+      "previous_chunk_id": "nasa-exoplanets-001",
+      "selected_chunk_ids": [
+        "nasa-exoplanets-001"
+      ],
+      "selected_alignment_score": 0.7226,
+      "best_single_source_chunk_id": "nasa-exoplanets-001",
+      "best_single_source_score": 0.7226,
+      "question_cosine": 0.6399,
+      "answer_cosine": 0.7842,
+      "lexical_coverage": 0.7391,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-108:nasa-exoplanets",
+      "question": "How can astronomers find an exoplanet that is too far away to image directly?",
+      "previous_chunk_id": "nasa-exoplanets-002",
+      "selected_chunk_ids": [
+        "nasa-exoplanets-002"
+      ],
+      "selected_alignment_score": 0.5222,
+      "best_single_source_chunk_id": "nasa-exoplanets-002",
+      "best_single_source_score": 0.5222,
+      "question_cosine": 0.6109,
+      "answer_cosine": 0.4736,
+      "lexical_coverage": 0.45,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-109:nasa-exoplanets",
+      "question": "What does the transit method measure?",
+      "previous_chunk_id": "nasa-exoplanets-006",
+      "selected_chunk_ids": [
+        "nasa-exoplanets-001"
+      ],
+      "selected_alignment_score": 0.1088,
+      "best_single_source_chunk_id": "nasa-exoplanets-002",
+      "best_single_source_score": 0.2926,
+      "question_cosine": -0.0733,
+      "answer_cosine": 0.1951,
+      "lexical_coverage": 0.3,
+      "selection_method": "source_passage_with_explicit_transit_definition",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-110:nasa-exoplanets",
+      "question": "Does finding an exoplanet mean it can support life?",
+      "previous_chunk_id": "nasa-exoplanets-001",
+      "selected_chunk_ids": [
+        "nasa-exoplanets-001"
+      ],
+      "selected_alignment_score": 0.4858,
+      "best_single_source_chunk_id": "nasa-exoplanets-001",
+      "best_single_source_score": 0.4858,
+      "question_cosine": 0.6591,
+      "answer_cosine": 0.3811,
+      "lexical_coverage": 0.375,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-001:nasa-orbits",
+      "question": "Why do satellites stay in orbit?",
+      "previous_chunk_id": "orb-001",
+      "selected_chunk_ids": [
+        "orb-001"
+      ],
+      "selected_alignment_score": 0.6956,
+      "best_single_source_chunk_id": "orb-001",
+      "best_single_source_score": 0.6956,
+      "question_cosine": 0.7,
+      "answer_cosine": 0.6958,
+      "lexical_coverage": 0.6842,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-002:nasa-orbits",
+      "question": "How can a spacecraft orbit Earth without falling down?",
+      "previous_chunk_id": "orb-001",
+      "selected_chunk_ids": [
+        "orb-001"
+      ],
+      "selected_alignment_score": 0.4191,
+      "best_single_source_chunk_id": "orb-001",
+      "best_single_source_score": 0.4191,
+      "question_cosine": 0.5739,
+      "answer_cosine": 0.2827,
+      "lexical_coverage": 0.4545,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-003:nasa-launchpad-satellite-orbits",
+      "question": "What is the difference between LEO and GEO?",
+      "previous_chunk_id": "orb-003",
+      "selected_chunk_ids": [
+        "orb-003"
+      ],
+      "selected_alignment_score": 0.7433,
+      "best_single_source_chunk_id": "orb-003",
+      "best_single_source_score": 0.7433,
+      "question_cosine": 0.5649,
+      "answer_cosine": 0.8547,
+      "lexical_coverage": 0.8462,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-004:nasa-orbits",
+      "question": "How does orbital altitude affect orbital speed?",
+      "previous_chunk_id": "orb-002",
+      "selected_chunk_ids": [
+        "orb-002"
+      ],
+      "selected_alignment_score": 0.7867,
+      "best_single_source_chunk_id": "orb-002",
+      "best_single_source_score": 0.7867,
+      "question_cosine": 0.6148,
+      "answer_cosine": 0.8822,
+      "lexical_coverage": 0.9231,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-006:nasa-satellite",
+      "question": "What does a satellite bus do?",
+      "previous_chunk_id": "sat-components",
+      "selected_chunk_ids": [
+        "sat-components"
+      ],
+      "selected_alignment_score": 0.7153,
+      "best_single_source_chunk_id": "sat-components",
+      "best_single_source_score": 0.7153,
+      "question_cosine": 0.7234,
+      "answer_cosine": 0.6915,
+      "lexical_coverage": 0.7692,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-007:gps-basics",
+      "question": "How do GPS satellites help determine position?",
+      "previous_chunk_id": "gps",
+      "selected_chunk_ids": [
+        "gps"
+      ],
+      "selected_alignment_score": 0.738,
+      "best_single_source_chunk_id": "gps",
+      "best_single_source_score": 0.738,
+      "question_cosine": 0.6618,
+      "answer_cosine": 0.7615,
+      "lexical_coverage": 0.8571,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-008:esa-space-debris",
+      "question": "What is space debris?",
+      "previous_chunk_id": "esa-debris",
+      "selected_chunk_ids": [
+        "esa-debris"
+      ],
+      "selected_alignment_score": 0.7983,
+      "best_single_source_chunk_id": "esa-debris",
+      "best_single_source_score": 0.7983,
+      "question_cosine": 0.7421,
+      "answer_cosine": 0.8681,
+      "lexical_coverage": 0.7222,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "reviewed_seed_faq:faq-013:esa-debris-faq",
+          "question": "How is space debris tracked?",
+          "cosine_similarity": 0.7754,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-009:nasa-solar-system-facts",
+      "question": "How did the solar system form?",
+      "previous_chunk_id": "solar-system-facts",
+      "selected_chunk_ids": [
+        "solar-system-facts"
+      ],
+      "selected_alignment_score": 0.7867,
+      "best_single_source_chunk_id": "solar-system-facts",
+      "best_single_source_score": 0.7867,
+      "question_cosine": 0.7399,
+      "answer_cosine": 0.8316,
+      "lexical_coverage": 0.7647,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-010:nasa-planetary-systems",
+      "question": "How do planetary systems form?",
+      "previous_chunk_id": "planetary-systems",
+      "selected_chunk_ids": [
+        "planetary-systems"
+      ],
+      "selected_alignment_score": 0.6462,
+      "best_single_source_chunk_id": "planetary-systems",
+      "best_single_source_score": 0.6462,
+      "question_cosine": 0.7238,
+      "answer_cosine": 0.6396,
+      "lexical_coverage": 0.4706,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-012:nasa-voyager-spacecraft",
+      "question": "How does Voyager point its antenna toward Earth?",
+      "previous_chunk_id": "voyager-craft",
+      "selected_chunk_ids": [
+        "voyager-craft"
+      ],
+      "selected_alignment_score": 0.5605,
+      "best_single_source_chunk_id": "voyager-craft",
+      "best_single_source_score": 0.5605,
+      "question_cosine": 0.5369,
+      "answer_cosine": 0.5234,
+      "lexical_coverage": 0.7368,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-013:esa-debris-faq",
+      "question": "How is space debris tracked?",
+      "previous_chunk_id": "esa-debris-faq",
+      "selected_chunk_ids": [
+        "esa-debris-faq"
+      ],
+      "selected_alignment_score": 0.7535,
+      "best_single_source_chunk_id": "esa-debris-faq",
+      "best_single_source_score": 0.7535,
+      "question_cosine": 0.709,
+      "answer_cosine": 0.7276,
+      "lexical_coverage": 0.9474,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "reviewed_seed_faq:faq-008:esa-space-debris",
+          "question": "What is space debris?",
+          "cosine_similarity": 0.7754,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-014:nasa-webb-facts",
+      "question": "What does the James Webb Space Telescope observe?",
+      "previous_chunk_id": "webb-infrared",
+      "selected_chunk_ids": [
+        "webb-facts"
+      ],
+      "selected_alignment_score": 0.6838,
+      "best_single_source_chunk_id": "webb-facts",
+      "best_single_source_score": 0.6838,
+      "question_cosine": 0.8092,
+      "answer_cosine": 0.7323,
+      "lexical_coverage": 0.2143,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-016:nasa-perseverance",
+      "question": "What is the Perseverance rover looking for on Mars?",
+      "previous_chunk_id": "perseverance",
+      "selected_chunk_ids": [
+        "perseverance"
+      ],
+      "selected_alignment_score": 0.657,
+      "best_single_source_chunk_id": "perseverance",
+      "best_single_source_score": 0.657,
+      "question_cosine": 0.6559,
+      "answer_cosine": 0.5963,
+      "lexical_coverage": 0.85,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-017:nasa-solar-storms",
+      "question": "How can solar storms affect satellites?",
+      "previous_chunk_id": "solar-storms",
+      "selected_chunk_ids": [
+        "solar-storms"
+      ],
+      "selected_alignment_score": 0.6742,
+      "best_single_source_chunk_id": "solar-storms",
+      "best_single_source_score": 0.6742,
+      "question_cosine": 0.7303,
+      "answer_cosine": 0.7244,
+      "lexical_coverage": 0.375,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [
+        {
+          "record_id": "faq:phase3-faq-097:nasa-solar-storms",
+          "question": "Why can space weather affect satellites?",
+          "cosine_similarity": 0.8095,
+          "automated_status": "potential_close_paraphrase_review_pending"
+        }
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-018:nasa-webb-facts",
+      "question": "Why is Webb an infrared telescope?",
+      "previous_chunk_id": "webb-infrared",
+      "selected_chunk_ids": [
+        "webb-infrared"
+      ],
+      "selected_alignment_score": 0.8005,
+      "best_single_source_chunk_id": "webb-infrared",
+      "best_single_source_score": 0.8005,
+      "question_cosine": 0.783,
+      "answer_cosine": 0.8706,
+      "lexical_coverage": 0.625,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-019:nasa-black-holes",
+      "question": "How do astronomers detect black holes?",
+      "previous_chunk_id": "blackhole-observe",
+      "selected_chunk_ids": [
+        "blackhole-observe"
+      ],
+      "selected_alignment_score": 0.6211,
+      "best_single_source_chunk_id": "blackhole-observe",
+      "best_single_source_score": 0.6211,
+      "question_cosine": 0.6498,
+      "answer_cosine": 0.5833,
+      "lexical_coverage": 0.6667,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "reviewed_seed_faq:faq-020:nasa-planets",
+      "question": "How many planets are in our solar system?",
+      "previous_chunk_id": "solar-system-planets",
+      "selected_chunk_ids": [
+        "solar-system-planets"
+      ],
+      "selected_alignment_score": 0.7712,
+      "best_single_source_chunk_id": "solar-system-planets",
+      "best_single_source_score": 0.7712,
+      "question_cosine": 0.7281,
+      "answer_cosine": 0.8394,
+      "lexical_coverage": 0.6667,
+      "selection_method": "dense_question_answer_and_lexical_ranking_within_nonheldout_split",
+      "similar_question_matches": [],
+      "human_review_status": "pending"
+    }
+  ],
+  "negative_candidate_regeneration": {
+    "reserved_documents": [
+      "nasa-earth-now-dashboard",
+      "nasa-launch",
+      "nasa-magnetosphere",
+      "nasa-spacecraft-classification",
+      "nasa-spacecraft-navigation",
+      "nasa-sun-facts",
+      "nasa-tdrs",
+      "nasa-webb-orbit"
+    ],
+    "reserved_source_negative_leaks_in_output": 0,
+    "output_negative_candidate_count": 232,
+    "output_risk_threshold": 0.55,
+    "screened_out_candidate_count": 91,
+    "screened_out_candidates": [
+      {
+        "record_id": "development_query:ear-04:nasa-earth-science-missions",
+        "split": "train",
+        "chunk_id": "earth-observation",
+        "document_id": "nasa-earthdata",
+        "source_group": "nasa-earthdata",
+        "source_reserved": false,
+        "question_cosine": 0.5781,
+        "answer_cosine": null,
+        "lexical_coverage": 0.2857,
+        "relevance_risk_score": 0.5781,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "development_query:ear-04:nasa-earth-science-missions",
+        "split": "train",
+        "chunk_id": "nasa-atmosphere-007",
+        "document_id": "nasa-atmosphere",
+        "source_group": "nasa-atmosphere",
+        "source_reserved": false,
+        "question_cosine": 0.4969,
+        "answer_cosine": null,
+        "lexical_coverage": 0.8571,
+        "relevance_risk_score": 0.6171,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "development_query:ear-05:nasa-atmosphere",
+        "split": "train",
+        "chunk_id": "nasa-earth-science-missions-001",
+        "document_id": "nasa-earth-science-missions",
+        "source_group": "nasa-earth-science-missions",
+        "source_reserved": false,
+        "question_cosine": 0.5437,
+        "answer_cosine": null,
+        "lexical_coverage": 0.8333,
+        "relevance_risk_score": 0.6,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "development_query:ear-06:nasa-earth-system-observatory",
+        "split": "train",
+        "chunk_id": "earth-observation",
+        "document_id": "nasa-earthdata",
+        "source_group": "nasa-earthdata",
+        "source_reserved": false,
+        "question_cosine": 0.5643,
+        "answer_cosine": null,
+        "lexical_coverage": 0.25,
+        "relevance_risk_score": 0.5643,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "development_query:ear-06:nasa-earth-system-observatory",
+        "split": "train",
+        "chunk_id": "nasa-earth-system-observatory-002",
+        "document_id": "nasa-earth-system-observatory",
+        "source_group": "nasa-earth-system-observatory",
+        "source_reserved": false,
+        "question_cosine": 0.6356,
+        "answer_cosine": null,
+        "lexical_coverage": 0.625,
+        "relevance_risk_score": 0.6356,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "development_query:env-02:noaa-geomagnetic-storms",
+        "split": "train",
+        "chunk_id": "sun-weather",
+        "document_id": "nasa-solar-storms",
+        "source_group": "nasa-solar-storms",
+        "source_reserved": false,
+        "question_cosine": 0.5568,
+        "answer_cosine": null,
+        "lexical_coverage": 0.2,
+        "relevance_risk_score": 0.5568,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "development_query:env-02:noaa-geomagnetic-storms",
+        "split": "train",
+        "chunk_id": "solar-storms",
+        "document_id": "nasa-solar-storms",
+        "source_group": "nasa-solar-storms",
+        "source_reserved": false,
+        "question_cosine": 0.5676,
+        "answer_cosine": null,
+        "lexical_coverage": 0.2,
+        "relevance_risk_score": 0.5676,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "development_query:mis-02:nasa-cruise",
+        "split": "train",
+        "chunk_id": "nasa-mission-inception-003",
+        "document_id": "nasa-mission-inception",
+        "source_group": "nasa-mission-inception",
+        "source_reserved": false,
+        "question_cosine": 0.4323,
+        "answer_cosine": null,
+        "lexical_coverage": 0.8333,
+        "relevance_risk_score": 0.6,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "development_query:mis-03:nasa-cruise",
+        "split": "train",
+        "chunk_id": "nasa-cruise-001",
+        "document_id": "nasa-cruise",
+        "source_group": "nasa-cruise",
+        "source_reserved": false,
+        "question_cosine": 0.3308,
+        "answer_cosine": null,
+        "lexical_coverage": 0.7778,
+        "relevance_risk_score": 0.56,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "development_query:orb-03:nasa-gravity-mechanics",
+        "question": "What do periapsis and apoapsis mean in an elliptical orbit?",
+        "reason": "No eligible source passage explicitly defines periapsis and apoapsis; selected passage does not adequately answer the question.",
+        "status": "excluded_pending_source_repair",
+        "human_review_status": "pending"
+      },
+      {
+        "record_id": "development_query:sat-02:nasa-scan",
+        "split": "train",
+        "chunk_id": "nasa-scan-007",
+        "document_id": "nasa-scan",
+        "source_group": "nasa-scan",
+        "source_reserved": false,
+        "question_cosine": 0.5678,
+        "answer_cosine": null,
+        "lexical_coverage": 0.4286,
+        "relevance_risk_score": 0.5678,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "development_query:sat-02:nasa-scan",
+        "split": "train",
+        "chunk_id": "nasa-atmosphere-010",
+        "document_id": "nasa-atmosphere",
+        "source_group": "nasa-atmosphere",
+        "source_reserved": false,
+        "question_cosine": 0.5508,
+        "answer_cosine": null,
+        "lexical_coverage": 0.2857,
+        "relevance_risk_score": 0.5508,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "development_query:sat-05:nasa-science-instruments",
+        "split": "train",
+        "chunk_id": "nasa-science-instruments-001",
+        "document_id": "nasa-science-instruments",
+        "source_group": "nasa-science-instruments",
+        "source_reserved": false,
+        "question_cosine": 0.4677,
+        "answer_cosine": null,
+        "lexical_coverage": 0.8571,
+        "relevance_risk_score": 0.6171,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "development_query:sat-05:nasa-science-instruments",
+        "split": "train",
+        "chunk_id": "nasa-science-instruments-003",
+        "document_id": "nasa-science-instruments",
+        "source_group": "nasa-science-instruments",
+        "source_reserved": false,
+        "question_cosine": 0.6163,
+        "answer_cosine": null,
+        "lexical_coverage": 0.5714,
+        "relevance_risk_score": 0.6163,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "development_query:sat-05:nasa-science-instruments",
+        "split": "train",
+        "chunk_id": "nasa-science-instruments-016",
+        "document_id": "nasa-science-instruments",
+        "source_group": "nasa-science-instruments",
+        "source_reserved": false,
+        "question_cosine": 0.439,
+        "answer_cosine": null,
+        "lexical_coverage": 0.8571,
+        "relevance_risk_score": 0.6171,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-002:nasa-scan",
+        "split": "train",
+        "chunk_id": "sat-components",
+        "document_id": "nasa-satellite",
+        "source_group": "nasa-satellite",
+        "source_reserved": false,
+        "question_cosine": 0.5845,
+        "answer_cosine": 0.6442,
+        "lexical_coverage": 0.2778,
+        "relevance_risk_score": 0.6442,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-002:nasa-scan",
+        "split": "train",
+        "chunk_id": "earth-observation",
+        "document_id": "nasa-earthdata",
+        "source_group": "nasa-earthdata",
+        "source_reserved": false,
+        "question_cosine": 0.5874,
+        "answer_cosine": 0.5824,
+        "lexical_coverage": 0.0556,
+        "relevance_risk_score": 0.5874,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-002:nasa-scan",
+        "split": "train",
+        "chunk_id": "gps",
+        "document_id": "gps-basics",
+        "source_group": "gps-basics",
+        "source_reserved": false,
+        "question_cosine": 0.5754,
+        "answer_cosine": 0.6641,
+        "lexical_coverage": 0.2778,
+        "relevance_risk_score": 0.6641,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-002:nasa-scan",
+        "split": "train",
+        "chunk_id": "nasa-spacecraft-telecom-003",
+        "document_id": "nasa-spacecraft-telecom",
+        "source_group": "nasa-spacecraft-telecom",
+        "source_reserved": false,
+        "question_cosine": 0.5852,
+        "answer_cosine": 0.6215,
+        "lexical_coverage": 0.1667,
+        "relevance_risk_score": 0.6215,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-003:nasa-scan",
+        "split": "train",
+        "chunk_id": "sat-components",
+        "document_id": "nasa-satellite",
+        "source_group": "nasa-satellite",
+        "source_reserved": false,
+        "question_cosine": 0.6029,
+        "answer_cosine": 0.582,
+        "lexical_coverage": 0.1333,
+        "relevance_risk_score": 0.6029,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-003:nasa-scan",
+        "split": "train",
+        "chunk_id": "nasa-spacecraft-telecom-003",
+        "document_id": "nasa-spacecraft-telecom",
+        "source_group": "nasa-spacecraft-telecom",
+        "source_reserved": false,
+        "question_cosine": 0.5698,
+        "answer_cosine": 0.528,
+        "lexical_coverage": 0.4667,
+        "relevance_risk_score": 0.5698,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-003:nasa-scan",
+        "split": "train",
+        "chunk_id": "nasa-science-instruments-001",
+        "document_id": "nasa-science-instruments",
+        "source_group": "nasa-science-instruments",
+        "source_reserved": false,
+        "question_cosine": 0.3891,
+        "answer_cosine": 0.5677,
+        "lexical_coverage": 0.4,
+        "relevance_risk_score": 0.5677,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-004:nasa-scan",
+        "split": "train",
+        "chunk_id": "nasa-science-instruments-001",
+        "document_id": "nasa-science-instruments",
+        "source_group": "nasa-science-instruments",
+        "source_reserved": false,
+        "question_cosine": 0.4138,
+        "answer_cosine": 0.6376,
+        "lexical_coverage": 0.3333,
+        "relevance_risk_score": 0.6376,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-015:nasa-spacecraft-telecom",
+        "split": "train",
+        "chunk_id": "nasa-scan-004",
+        "document_id": "nasa-scan",
+        "source_group": "nasa-scan",
+        "source_reserved": false,
+        "question_cosine": 0.3761,
+        "answer_cosine": 0.5589,
+        "lexical_coverage": 0.3182,
+        "relevance_risk_score": 0.5589,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-017:nasa-science-instruments",
+        "split": "train",
+        "chunk_id": "earth-observation",
+        "document_id": "nasa-earthdata",
+        "source_group": "nasa-earthdata",
+        "source_reserved": false,
+        "question_cosine": 0.5284,
+        "answer_cosine": 0.5844,
+        "lexical_coverage": 0.125,
+        "relevance_risk_score": 0.5844,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-017:nasa-science-instruments",
+        "split": "train",
+        "chunk_id": "nasa-scan-007",
+        "document_id": "nasa-scan",
+        "source_group": "nasa-scan",
+        "source_reserved": false,
+        "question_cosine": 0.5302,
+        "answer_cosine": 0.604,
+        "lexical_coverage": 0.1875,
+        "relevance_risk_score": 0.604,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-020:nasa-science-instruments",
+        "split": "train",
+        "chunk_id": "nasa-mission-inception-004",
+        "document_id": "nasa-mission-inception",
+        "source_group": "nasa-mission-inception",
+        "source_reserved": false,
+        "question_cosine": 0.3799,
+        "answer_cosine": 0.5658,
+        "lexical_coverage": 0.25,
+        "relevance_risk_score": 0.5658,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-027:nasa-gravity-mechanics",
+        "split": "train",
+        "chunk_id": "nasa-gravity-mechanics-004",
+        "document_id": "nasa-gravity-mechanics",
+        "source_group": "nasa-gravity-mechanics",
+        "source_reserved": false,
+        "question_cosine": 0.4852,
+        "answer_cosine": 0.5532,
+        "lexical_coverage": 0.2727,
+        "relevance_risk_score": 0.5532,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-028:nasa-gravity-mechanics",
+        "question": "What do periapsis and apoapsis mean?",
+        "reason": "No eligible source passage explicitly defines periapsis and apoapsis; selected passage does not adequately answer the question.",
+        "status": "excluded_pending_source_repair",
+        "human_review_status": "pending"
+      },
+      {
+        "record_id": "faq:phase3-faq-029:nasa-gravity-mechanics",
+        "split": "train",
+        "chunk_id": "nasa-gravity-mechanics-003",
+        "document_id": "nasa-gravity-mechanics",
+        "source_group": "nasa-gravity-mechanics",
+        "source_reserved": false,
+        "question_cosine": 0.4257,
+        "answer_cosine": 0.553,
+        "lexical_coverage": 0.2105,
+        "relevance_risk_score": 0.553,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-033:nasa-trajectories",
+        "question": "Why do interplanetary missions have launch windows?",
+        "reason": "Launch-window evidence is confined to a reserved held-out source document.",
+        "status": "excluded_pending_source_repair",
+        "human_review_status": "pending"
+      },
+      {
+        "record_id": "faq:phase3-faq-035:nasa-planetary-orbits",
+        "split": "train",
+        "chunk_id": "orb-001",
+        "document_id": "nasa-orbits",
+        "source_group": "nasa-orbits",
+        "source_reserved": false,
+        "question_cosine": 0.5106,
+        "answer_cosine": 0.5804,
+        "lexical_coverage": 0.087,
+        "relevance_risk_score": 0.5804,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-037:nasa-planetary-orbits",
+        "split": "train",
+        "chunk_id": "orb-001",
+        "document_id": "nasa-orbits",
+        "source_group": "nasa-orbits",
+        "source_reserved": false,
+        "question_cosine": 0.5549,
+        "answer_cosine": 0.5709,
+        "lexical_coverage": 0.16,
+        "relevance_risk_score": 0.5709,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-040:nasa-orbits",
+        "split": "train",
+        "chunk_id": "orb-003",
+        "document_id": "nasa-launchpad-satellite-orbits",
+        "source_group": "nasa-launchpad-satellite-orbits",
+        "source_reserved": false,
+        "question_cosine": 0.4968,
+        "answer_cosine": 0.5859,
+        "lexical_coverage": 0.3125,
+        "relevance_risk_score": 0.5859,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-043:nasa-launchpad-satellite-orbits",
+        "split": "train",
+        "chunk_id": "orb-001",
+        "document_id": "nasa-orbits",
+        "source_group": "nasa-orbits",
+        "source_reserved": false,
+        "question_cosine": 0.5692,
+        "answer_cosine": 0.4995,
+        "lexical_coverage": 0.0909,
+        "relevance_risk_score": 0.5692,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-049:nasa-mission-inception",
+        "split": "train",
+        "chunk_id": "nasa-science-instruments-001",
+        "document_id": "nasa-science-instruments",
+        "source_group": "nasa-science-instruments",
+        "source_reserved": false,
+        "question_cosine": 0.4654,
+        "answer_cosine": 0.5833,
+        "lexical_coverage": 0.2,
+        "relevance_risk_score": 0.5833,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-050:nasa-mission-inception",
+        "question": "Why are mission risks evaluated early?",
+        "reason": "The selected source document does not support the claimed reason mission risks are evaluated early.",
+        "status": "excluded_pending_source_repair",
+        "human_review_status": "pending"
+      },
+      {
+        "record_id": "faq:phase3-faq-066:nasa-artemis-science",
+        "split": "train",
+        "chunk_id": "mars",
+        "document_id": "nasa-perseverance",
+        "source_group": "nasa-perseverance",
+        "source_reserved": false,
+        "question_cosine": 0.4996,
+        "answer_cosine": 0.5669,
+        "lexical_coverage": 0.1429,
+        "relevance_risk_score": 0.5669,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-067:nasa-earth-science-missions",
+        "split": "train",
+        "chunk_id": "mars",
+        "document_id": "nasa-perseverance",
+        "source_group": "nasa-perseverance",
+        "source_reserved": false,
+        "question_cosine": 0.5678,
+        "answer_cosine": 0.5237,
+        "lexical_coverage": 0.087,
+        "relevance_risk_score": 0.5678,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-067:nasa-earth-science-missions",
+        "split": "train",
+        "chunk_id": "nasa-scan-007",
+        "document_id": "nasa-scan",
+        "source_group": "nasa-scan",
+        "source_reserved": false,
+        "question_cosine": 0.5466,
+        "answer_cosine": 0.6345,
+        "lexical_coverage": 0.2609,
+        "relevance_risk_score": 0.6345,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-067:nasa-earth-science-missions",
+        "split": "train",
+        "chunk_id": "nasa-science-instruments-001",
+        "document_id": "nasa-science-instruments",
+        "source_group": "nasa-science-instruments",
+        "source_reserved": false,
+        "question_cosine": 0.5057,
+        "answer_cosine": 0.5587,
+        "lexical_coverage": 0.1304,
+        "relevance_risk_score": 0.5587,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-067:nasa-earth-science-missions",
+        "split": "train",
+        "chunk_id": "nasa-earth-science-missions-001",
+        "document_id": "nasa-earth-science-missions",
+        "source_group": "nasa-earth-science-missions",
+        "source_reserved": false,
+        "question_cosine": 0.4878,
+        "answer_cosine": 0.6184,
+        "lexical_coverage": 0.7391,
+        "relevance_risk_score": 0.6184,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-067:nasa-earth-science-missions",
+        "split": "train",
+        "chunk_id": "nasa-earth-science-missions-002",
+        "document_id": "nasa-earth-science-missions",
+        "source_group": "nasa-earth-science-missions",
+        "source_reserved": false,
+        "question_cosine": 0.5107,
+        "answer_cosine": 0.6129,
+        "lexical_coverage": 0.4783,
+        "relevance_risk_score": 0.6129,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-067:nasa-earth-science-missions",
+        "split": "train",
+        "chunk_id": "nasa-atmosphere-005",
+        "document_id": "nasa-atmosphere",
+        "source_group": "nasa-atmosphere",
+        "source_reserved": false,
+        "question_cosine": 0.4576,
+        "answer_cosine": 0.5738,
+        "lexical_coverage": 0.5217,
+        "relevance_risk_score": 0.5738,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-067:nasa-earth-science-missions",
+        "split": "train",
+        "chunk_id": "nasa-atmosphere-010",
+        "document_id": "nasa-atmosphere",
+        "source_group": "nasa-atmosphere",
+        "source_reserved": false,
+        "question_cosine": 0.6388,
+        "answer_cosine": 0.6278,
+        "lexical_coverage": 0.087,
+        "relevance_risk_score": 0.6388,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-067:nasa-earth-science-missions",
+        "split": "train",
+        "chunk_id": "nasa-earth-system-observatory-002",
+        "document_id": "nasa-earth-system-observatory",
+        "source_group": "nasa-earth-system-observatory",
+        "source_reserved": false,
+        "question_cosine": 0.5466,
+        "answer_cosine": 0.5932,
+        "lexical_coverage": 0.3478,
+        "relevance_risk_score": 0.5932,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-068:nasa-earth-science-missions",
+        "split": "train",
+        "chunk_id": "nasa-scan-007",
+        "document_id": "nasa-scan",
+        "source_group": "nasa-scan",
+        "source_reserved": false,
+        "question_cosine": 0.4858,
+        "answer_cosine": 0.5646,
+        "lexical_coverage": 0.24,
+        "relevance_risk_score": 0.5646,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-068:nasa-earth-science-missions",
+        "split": "train",
+        "chunk_id": "nasa-earth-science-missions-001",
+        "document_id": "nasa-earth-science-missions",
+        "source_group": "nasa-earth-science-missions",
+        "source_reserved": false,
+        "question_cosine": 0.5488,
+        "answer_cosine": 0.6332,
+        "lexical_coverage": 0.6,
+        "relevance_risk_score": 0.6332,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-068:nasa-earth-science-missions",
+        "split": "train",
+        "chunk_id": "nasa-earth-science-missions-002",
+        "document_id": "nasa-earth-science-missions",
+        "source_group": "nasa-earth-science-missions",
+        "source_reserved": false,
+        "question_cosine": 0.6206,
+        "answer_cosine": 0.6786,
+        "lexical_coverage": 0.56,
+        "relevance_risk_score": 0.6786,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-068:nasa-earth-science-missions",
+        "split": "train",
+        "chunk_id": "nasa-atmosphere-003",
+        "document_id": "nasa-atmosphere",
+        "source_group": "nasa-atmosphere",
+        "source_reserved": false,
+        "question_cosine": 0.462,
+        "answer_cosine": 0.5697,
+        "lexical_coverage": 0.28,
+        "relevance_risk_score": 0.5697,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-068:nasa-earth-science-missions",
+        "split": "train",
+        "chunk_id": "nasa-atmosphere-004",
+        "document_id": "nasa-atmosphere",
+        "source_group": "nasa-atmosphere",
+        "source_reserved": false,
+        "question_cosine": 0.4588,
+        "answer_cosine": 0.5513,
+        "lexical_coverage": 0.44,
+        "relevance_risk_score": 0.5513,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-068:nasa-earth-science-missions",
+        "split": "train",
+        "chunk_id": "nasa-atmosphere-005",
+        "document_id": "nasa-atmosphere",
+        "source_group": "nasa-atmosphere",
+        "source_reserved": false,
+        "question_cosine": 0.5398,
+        "answer_cosine": 0.6266,
+        "lexical_coverage": 0.44,
+        "relevance_risk_score": 0.6266,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-068:nasa-earth-science-missions",
+        "split": "train",
+        "chunk_id": "nasa-atmosphere-009",
+        "document_id": "nasa-atmosphere",
+        "source_group": "nasa-atmosphere",
+        "source_reserved": false,
+        "question_cosine": 0.4273,
+        "answer_cosine": 0.5584,
+        "lexical_coverage": 0.32,
+        "relevance_risk_score": 0.5584,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-068:nasa-earth-science-missions",
+        "split": "train",
+        "chunk_id": "nasa-atmosphere-010",
+        "document_id": "nasa-atmosphere",
+        "source_group": "nasa-atmosphere",
+        "source_reserved": false,
+        "question_cosine": 0.4832,
+        "answer_cosine": 0.6135,
+        "lexical_coverage": 0.04,
+        "relevance_risk_score": 0.6135,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-068:nasa-earth-science-missions",
+        "split": "train",
+        "chunk_id": "nasa-earth-system-observatory-001",
+        "document_id": "nasa-earth-system-observatory",
+        "source_group": "nasa-earth-system-observatory",
+        "source_reserved": false,
+        "question_cosine": 0.522,
+        "answer_cosine": 0.5989,
+        "lexical_coverage": 0.32,
+        "relevance_risk_score": 0.5989,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-069:nasa-earth-science-missions",
+        "split": "train",
+        "chunk_id": "sat-components",
+        "document_id": "nasa-satellite",
+        "source_group": "nasa-satellite",
+        "source_reserved": false,
+        "question_cosine": 0.3996,
+        "answer_cosine": 0.5923,
+        "lexical_coverage": 0.0417,
+        "relevance_risk_score": 0.5923,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-069:nasa-earth-science-missions",
+        "split": "train",
+        "chunk_id": "nasa-scan-003",
+        "document_id": "nasa-scan",
+        "source_group": "nasa-scan",
+        "source_reserved": false,
+        "question_cosine": 0.4559,
+        "answer_cosine": 0.626,
+        "lexical_coverage": 0.2083,
+        "relevance_risk_score": 0.626,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-074:nasa-earth-remote-sensing",
+        "question": "Why do remote-sensing data need calibration and validation?",
+        "reason": "No eligible source passage supports the calibration and validation claim in this question.",
+        "status": "excluded_pending_source_repair",
+        "human_review_status": "pending"
+      },
+      {
+        "record_id": "faq:phase3-faq-079:nasa-atmosphere",
+        "split": "train",
+        "chunk_id": "nasa-earth-science-missions-001",
+        "document_id": "nasa-earth-science-missions",
+        "source_group": "nasa-earth-science-missions",
+        "source_reserved": false,
+        "question_cosine": 0.5354,
+        "answer_cosine": 0.5502,
+        "lexical_coverage": 0.5,
+        "relevance_risk_score": 0.5502,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-079:nasa-atmosphere",
+        "split": "train",
+        "chunk_id": "nasa-earth-system-observatory-001",
+        "document_id": "nasa-earth-system-observatory",
+        "source_group": "nasa-earth-system-observatory",
+        "source_reserved": false,
+        "question_cosine": 0.5371,
+        "answer_cosine": 0.5771,
+        "lexical_coverage": 0.6111,
+        "relevance_risk_score": 0.5771,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-082:nasa-atmosphere",
+        "split": "train",
+        "chunk_id": "earth-observation",
+        "document_id": "nasa-earthdata",
+        "source_group": "nasa-earthdata",
+        "source_reserved": false,
+        "question_cosine": 0.5388,
+        "answer_cosine": 0.5737,
+        "lexical_coverage": 0.2857,
+        "relevance_risk_score": 0.5737,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-082:nasa-atmosphere",
+        "split": "train",
+        "chunk_id": "nasa-earth-science-missions-001",
+        "document_id": "nasa-earth-science-missions",
+        "source_group": "nasa-earth-science-missions",
+        "source_reserved": false,
+        "question_cosine": 0.5017,
+        "answer_cosine": 0.5655,
+        "lexical_coverage": 0.4762,
+        "relevance_risk_score": 0.5655,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-082:nasa-atmosphere",
+        "split": "train",
+        "chunk_id": "nasa-earth-science-missions-002",
+        "document_id": "nasa-earth-science-missions",
+        "source_group": "nasa-earth-science-missions",
+        "source_reserved": false,
+        "question_cosine": 0.5345,
+        "answer_cosine": 0.552,
+        "lexical_coverage": 0.2857,
+        "relevance_risk_score": 0.552,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-082:nasa-atmosphere",
+        "split": "train",
+        "chunk_id": "nasa-earth-system-observatory-001",
+        "document_id": "nasa-earth-system-observatory",
+        "source_group": "nasa-earth-system-observatory",
+        "source_reserved": false,
+        "question_cosine": 0.602,
+        "answer_cosine": 0.616,
+        "lexical_coverage": 0.3333,
+        "relevance_risk_score": 0.616,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-083:nasa-earth-system-observatory",
+        "split": "train",
+        "chunk_id": "earth-observation",
+        "document_id": "nasa-earthdata",
+        "source_group": "nasa-earthdata",
+        "source_reserved": false,
+        "question_cosine": 0.5432,
+        "answer_cosine": 0.6652,
+        "lexical_coverage": 0.2381,
+        "relevance_risk_score": 0.6652,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-083:nasa-earth-system-observatory",
+        "split": "train",
+        "chunk_id": "nasa-scan-007",
+        "document_id": "nasa-scan",
+        "source_group": "nasa-scan",
+        "source_reserved": false,
+        "question_cosine": 0.5229,
+        "answer_cosine": 0.5923,
+        "lexical_coverage": 0.3333,
+        "relevance_risk_score": 0.5923,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-083:nasa-earth-system-observatory",
+        "split": "train",
+        "chunk_id": "nasa-atmosphere-001",
+        "document_id": "nasa-atmosphere",
+        "source_group": "nasa-atmosphere",
+        "source_reserved": false,
+        "question_cosine": 0.4687,
+        "answer_cosine": 0.5749,
+        "lexical_coverage": 0.2381,
+        "relevance_risk_score": 0.5749,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-083:nasa-earth-system-observatory",
+        "split": "train",
+        "chunk_id": "nasa-atmosphere-003",
+        "document_id": "nasa-atmosphere",
+        "source_group": "nasa-atmosphere",
+        "source_reserved": false,
+        "question_cosine": 0.5401,
+        "answer_cosine": 0.5901,
+        "lexical_coverage": 0.1905,
+        "relevance_risk_score": 0.5901,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-083:nasa-earth-system-observatory",
+        "split": "train",
+        "chunk_id": "nasa-atmosphere-005",
+        "document_id": "nasa-atmosphere",
+        "source_group": "nasa-atmosphere",
+        "source_reserved": false,
+        "question_cosine": 0.4588,
+        "answer_cosine": 0.612,
+        "lexical_coverage": 0.4286,
+        "relevance_risk_score": 0.612,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-083:nasa-earth-system-observatory",
+        "split": "train",
+        "chunk_id": "nasa-atmosphere-006",
+        "document_id": "nasa-atmosphere",
+        "source_group": "nasa-atmosphere",
+        "source_reserved": false,
+        "question_cosine": 0.4459,
+        "answer_cosine": 0.5861,
+        "lexical_coverage": 0.3333,
+        "relevance_risk_score": 0.5861,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-083:nasa-earth-system-observatory",
+        "split": "train",
+        "chunk_id": "nasa-atmosphere-007",
+        "document_id": "nasa-atmosphere",
+        "source_group": "nasa-atmosphere",
+        "source_reserved": false,
+        "question_cosine": 0.5556,
+        "answer_cosine": 0.5951,
+        "lexical_coverage": 0.2857,
+        "relevance_risk_score": 0.5951,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-083:nasa-earth-system-observatory",
+        "split": "train",
+        "chunk_id": "nasa-atmosphere-009",
+        "document_id": "nasa-atmosphere",
+        "source_group": "nasa-atmosphere",
+        "source_reserved": false,
+        "question_cosine": 0.5032,
+        "answer_cosine": 0.582,
+        "lexical_coverage": 0.2381,
+        "relevance_risk_score": 0.582,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-083:nasa-earth-system-observatory",
+        "split": "train",
+        "chunk_id": "nasa-atmosphere-010",
+        "document_id": "nasa-atmosphere",
+        "source_group": "nasa-atmosphere",
+        "source_reserved": false,
+        "question_cosine": 0.6676,
+        "answer_cosine": 0.5432,
+        "lexical_coverage": 0.0476,
+        "relevance_risk_score": 0.6676,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-083:nasa-earth-system-observatory",
+        "split": "train",
+        "chunk_id": "nasa-earth-system-observatory-001",
+        "document_id": "nasa-earth-system-observatory",
+        "source_group": "nasa-earth-system-observatory",
+        "source_reserved": false,
+        "question_cosine": 0.5779,
+        "answer_cosine": 0.6253,
+        "lexical_coverage": 0.4762,
+        "relevance_risk_score": 0.6253,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-083:nasa-earth-system-observatory",
+        "split": "train",
+        "chunk_id": "nasa-earth-system-observatory-002",
+        "document_id": "nasa-earth-system-observatory",
+        "source_group": "nasa-earth-system-observatory",
+        "source_reserved": false,
+        "question_cosine": 0.6889,
+        "answer_cosine": 0.6222,
+        "lexical_coverage": 0.4286,
+        "relevance_risk_score": 0.6889,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-085:nasa-earth-system-observatory",
+        "split": "train",
+        "chunk_id": "nasa-earth-system-observatory-002",
+        "document_id": "nasa-earth-system-observatory",
+        "source_group": "nasa-earth-system-observatory",
+        "source_reserved": false,
+        "question_cosine": 0.4969,
+        "answer_cosine": 0.5884,
+        "lexical_coverage": 0.1667,
+        "relevance_risk_score": 0.5884,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-087:noaa-geomagnetic-storms",
+        "split": "train",
+        "chunk_id": "sun-weather",
+        "document_id": "nasa-solar-storms",
+        "source_group": "nasa-solar-storms",
+        "source_reserved": false,
+        "question_cosine": 0.5184,
+        "answer_cosine": 0.6145,
+        "lexical_coverage": 0.3,
+        "relevance_risk_score": 0.6145,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-087:noaa-geomagnetic-storms",
+        "split": "train",
+        "chunk_id": "solar-storms",
+        "document_id": "nasa-solar-storms",
+        "source_group": "nasa-solar-storms",
+        "source_reserved": false,
+        "question_cosine": 0.5113,
+        "answer_cosine": 0.611,
+        "lexical_coverage": 0.25,
+        "relevance_risk_score": 0.611,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-088:noaa-geomagnetic-storms",
+        "split": "train",
+        "chunk_id": "sun-weather",
+        "document_id": "nasa-solar-storms",
+        "source_group": "nasa-solar-storms",
+        "source_reserved": false,
+        "question_cosine": 0.6007,
+        "answer_cosine": 0.6385,
+        "lexical_coverage": 0.2857,
+        "relevance_risk_score": 0.6385,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-088:noaa-geomagnetic-storms",
+        "split": "train",
+        "chunk_id": "solar-storms",
+        "document_id": "nasa-solar-storms",
+        "source_group": "nasa-solar-storms",
+        "source_reserved": false,
+        "question_cosine": 0.5883,
+        "answer_cosine": 0.6436,
+        "lexical_coverage": 0.381,
+        "relevance_risk_score": 0.6436,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-089:noaa-geomagnetic-storms",
+        "split": "train",
+        "chunk_id": "sun-weather",
+        "document_id": "nasa-solar-storms",
+        "source_group": "nasa-solar-storms",
+        "source_reserved": false,
+        "question_cosine": 0.5901,
+        "answer_cosine": 0.5607,
+        "lexical_coverage": 0.3158,
+        "relevance_risk_score": 0.5901,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-089:noaa-geomagnetic-storms",
+        "split": "train",
+        "chunk_id": "solar-storms",
+        "document_id": "nasa-solar-storms",
+        "source_group": "nasa-solar-storms",
+        "source_reserved": false,
+        "question_cosine": 0.6519,
+        "answer_cosine": 0.7262,
+        "lexical_coverage": 0.2105,
+        "relevance_risk_score": 0.7262,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-090:noaa-geomagnetic-storms",
+        "split": "train",
+        "chunk_id": "solar-storms",
+        "document_id": "nasa-solar-storms",
+        "source_group": "nasa-solar-storms",
+        "source_reserved": false,
+        "question_cosine": 0.4755,
+        "answer_cosine": 0.6218,
+        "lexical_coverage": 0.2174,
+        "relevance_risk_score": 0.6218,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-104:nasa-asteroids-comets",
+        "split": "train",
+        "chunk_id": "solar-system-facts",
+        "document_id": "nasa-solar-system-facts",
+        "source_group": "nasa-solar-system-facts",
+        "source_reserved": false,
+        "question_cosine": 0.5324,
+        "answer_cosine": 0.6511,
+        "lexical_coverage": 0.2778,
+        "relevance_risk_score": 0.6511,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-106:nasa-asteroids-comets",
+        "split": "train",
+        "chunk_id": "earth-observation",
+        "document_id": "nasa-earthdata",
+        "source_group": "nasa-earthdata",
+        "source_reserved": false,
+        "question_cosine": 0.2822,
+        "answer_cosine": 0.6487,
+        "lexical_coverage": 0.2381,
+        "relevance_risk_score": 0.6487,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "faq:phase3-faq-107:nasa-exoplanets",
+        "split": "validation",
+        "chunk_id": "planetary-systems",
+        "document_id": "nasa-planetary-systems",
+        "source_group": "nasa-planetary-systems",
+        "source_reserved": false,
+        "question_cosine": 0.5837,
+        "answer_cosine": 0.5971,
+        "lexical_coverage": 0.3478,
+        "relevance_risk_score": 0.5971,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "reviewed_seed_faq:faq-006:nasa-satellite",
+        "split": "train",
+        "chunk_id": "nasa-scan-003",
+        "document_id": "nasa-scan",
+        "source_group": "nasa-scan",
+        "source_reserved": false,
+        "question_cosine": 0.552,
+        "answer_cosine": 0.327,
+        "lexical_coverage": 0.2308,
+        "relevance_risk_score": 0.552,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "reviewed_seed_faq:faq-007:gps-basics",
+        "split": "train",
+        "chunk_id": "nasa-scan-004",
+        "document_id": "nasa-scan",
+        "source_group": "nasa-scan",
+        "source_reserved": false,
+        "question_cosine": 0.4476,
+        "answer_cosine": 0.5783,
+        "lexical_coverage": 0.2857,
+        "relevance_risk_score": 0.5783,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "reviewed_seed_faq:faq-008:esa-space-debris",
+        "split": "train",
+        "chunk_id": "esa-debris-faq",
+        "document_id": "esa-debris-faq",
+        "source_group": "esa-debris-faq",
+        "source_reserved": false,
+        "question_cosine": 0.701,
+        "answer_cosine": 0.6901,
+        "lexical_coverage": 0.3333,
+        "relevance_risk_score": 0.701,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "reviewed_seed_faq:faq-013:esa-debris-faq",
+        "split": "train",
+        "chunk_id": "esa-debris",
+        "document_id": "esa-space-debris",
+        "source_group": "esa-space-debris",
+        "source_reserved": false,
+        "question_cosine": 0.6284,
+        "answer_cosine": 0.3861,
+        "lexical_coverage": 0.2105,
+        "relevance_risk_score": 0.6284,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      },
+      {
+        "record_id": "reviewed_seed_faq:faq-020:nasa-planets",
+        "split": "train",
+        "chunk_id": "solar-system-facts",
+        "document_id": "nasa-solar-system-facts",
+        "source_group": "nasa-solar-system-facts",
+        "source_reserved": false,
+        "question_cosine": 0.6266,
+        "answer_cosine": 0.5359,
+        "lexical_coverage": 0.2,
+        "relevance_risk_score": 0.6266,
+        "reason": "potentially_relevant_false_negative_excluded_from_negative_candidates",
+        "human_label": "not_applicable_screened_out_not_human_judged"
+      }
+    ]
+  },
+  "question_similarity_pairs_all_123": [
+    {
+      "record_id_a": "development_query:ear-01:nasa-earth-remote-sensing",
+      "record_id_b": "faq:phase3-faq-071:nasa-earth-remote-sensing",
+      "question_a": "What does remote sensing mean for observing Earth from a satellite?",
+      "question_b": "What is remote sensing?",
+      "split_a": "validation",
+      "split_b": "validation",
+      "cosine_similarity": 0.7993,
+      "text_near_duplicate": false,
+      "same_split": true,
+      "automated_status": "potential_close_paraphrase_review_pending"
+    },
+    {
+      "record_id_a": "development_query:ear-02:nasa-earth-remote-sensing",
+      "record_id_b": "faq:phase3-faq-073:nasa-earth-remote-sensing",
+      "question_a": "How do radar and optical satellite sensors differ?",
+      "question_b": "What is the difference between radar and optical satellite sensing?",
+      "split_a": "validation",
+      "split_b": "validation",
+      "cosine_similarity": 0.9275,
+      "text_near_duplicate": false,
+      "same_split": true,
+      "automated_status": "potential_close_paraphrase_review_pending"
+    },
+    {
+      "record_id_a": "development_query:ear-04:nasa-earth-science-missions",
+      "record_id_b": "development_query:ear-06:nasa-earth-system-observatory",
+      "question_a": "Which Earth system measurements are made by NASA Earth science missions?",
+      "question_b": "What is NASA's Earth System Observatory designed to measure with complementary missions?",
+      "split_a": "train",
+      "split_b": "train",
+      "cosine_similarity": 0.7923,
+      "text_near_duplicate": false,
+      "same_split": true,
+      "automated_status": "potential_close_paraphrase_review_pending"
+    },
+    {
+      "record_id_a": "development_query:ear-05:nasa-atmosphere",
+      "record_id_b": "faq:phase3-faq-080:nasa-atmosphere",
+      "question_a": "What atmospheric gases, aerosols, and processes does NASA study?",
+      "question_b": "What are aerosols in atmospheric research?",
+      "split_a": "train",
+      "split_b": "train",
+      "cosine_similarity": 0.8308,
+      "text_near_duplicate": false,
+      "same_split": true,
+      "automated_status": "potential_close_paraphrase_review_pending"
+    },
+    {
+      "record_id_a": "development_query:ear-06:nasa-earth-system-observatory",
+      "record_id_b": "faq:phase3-faq-083:nasa-earth-system-observatory",
+      "question_a": "What is NASA's Earth System Observatory designed to measure with complementary missions?",
+      "question_b": "What is NASA's Earth System Observatory intended to do?",
+      "split_a": "train",
+      "split_b": "train",
+      "cosine_similarity": 0.8095,
+      "text_near_duplicate": false,
+      "same_split": true,
+      "automated_status": "potential_close_paraphrase_review_pending"
+    },
+    {
+      "record_id_a": "development_query:env-01:noaa-solar-wind",
+      "record_id_b": "faq:phase3-faq-091:noaa-solar-wind",
+      "question_a": "What particles make up the solar wind?",
+      "question_b": "What is the solar wind made of?",
+      "split_a": "validation",
+      "split_b": "validation",
+      "cosine_similarity": 0.8571,
+      "text_near_duplicate": false,
+      "same_split": true,
+      "automated_status": "potential_close_paraphrase_review_pending"
+    },
+    {
+      "record_id_a": "development_query:env-02:noaa-geomagnetic-storms",
+      "record_id_b": "faq:phase3-faq-087:noaa-geomagnetic-storms",
+      "question_a": "What is a geomagnetic storm and how does it disturb Earth's magnetosphere?",
+      "question_b": "What is a geomagnetic storm?",
+      "split_a": "train",
+      "split_b": "train",
+      "cosine_similarity": 0.8993,
+      "text_near_duplicate": false,
+      "same_split": true,
+      "automated_status": "potential_close_paraphrase_review_pending"
+    },
+    {
+      "record_id_a": "development_query:env-02:noaa-geomagnetic-storms",
+      "record_id_b": "faq:phase3-faq-089:noaa-geomagnetic-storms",
+      "question_a": "What is a geomagnetic storm and how does it disturb Earth's magnetosphere?",
+      "question_b": "What can geomagnetic storms affect on Earth?",
+      "split_a": "train",
+      "split_b": "train",
+      "cosine_similarity": 0.8446,
+      "text_near_duplicate": false,
+      "same_split": true,
+      "automated_status": "potential_close_paraphrase_review_pending"
+    },
+    {
+      "record_id_a": "development_query:env-06:nasa-solar-storms",
+      "record_id_b": "faq:phase3-faq-096:nasa-solar-storms",
+      "question_a": "What is the difference between a solar flare and a coronal mass ejection?",
+      "question_b": "How are solar flares and coronal mass ejections different?",
+      "split_a": "train",
+      "split_b": "train",
+      "cosine_similarity": 0.9723,
+      "text_near_duplicate": false,
+      "same_split": true,
+      "automated_status": "potential_close_paraphrase_review_pending"
+    },
+    {
+      "record_id_a": "development_query:mis-02:nasa-cruise",
+      "record_id_b": "faq:phase3-faq-055:nasa-cruise",
+      "question_a": "What happens to a spacecraft during the cruise phase of a mission?",
+      "question_b": "What is the cruise phase of a space mission?",
+      "split_a": "train",
+      "split_b": "train",
+      "cosine_similarity": 0.8097,
+      "text_near_duplicate": false,
+      "same_split": true,
+      "automated_status": "potential_close_paraphrase_review_pending"
+    },
+    {
+      "record_id_a": "development_query:mis-03:nasa-cruise",
+      "record_id_b": "faq:phase3-faq-056:nasa-cruise",
+      "question_a": "Why do flight teams monitor spacecraft telemetry and perform checkout after launch?",
+      "question_b": "Why do mission teams check out a spacecraft after launch?",
+      "split_a": "train",
+      "split_b": "train",
+      "cosine_similarity": 0.8141,
+      "text_near_duplicate": false,
+      "same_split": true,
+      "automated_status": "potential_close_paraphrase_review_pending"
+    },
+    {
+      "record_id_a": "development_query:mis-06:nasa-europa-clipper",
+      "record_id_b": "faq:phase3-faq-059:nasa-europa-clipper",
+      "question_a": "What is Europa Clipper trying to determine about Europa's environment?",
+      "question_b": "What is Europa Clipper designed to investigate?",
+      "split_a": "train",
+      "split_b": "train",
+      "cosine_similarity": 0.8434,
+      "text_near_duplicate": false,
+      "same_split": true,
+      "automated_status": "potential_close_paraphrase_review_pending"
+    },
+    {
+      "record_id_a": "development_query:mis-06:nasa-europa-clipper",
+      "record_id_b": "faq:phase3-faq-061:nasa-europa-clipper",
+      "question_a": "What is Europa Clipper trying to determine about Europa's environment?",
+      "question_b": "What kinds of measurements will Europa Clipper make?",
+      "split_a": "train",
+      "split_b": "train",
+      "cosine_similarity": 0.7782,
+      "text_near_duplicate": false,
+      "same_split": true,
+      "automated_status": "potential_close_paraphrase_review_pending"
+    },
+    {
+      "record_id_a": "development_query:orb-01:nasa-orbits",
+      "record_id_b": "faq:phase3-faq-039:nasa-orbits",
+      "question_a": "Which of Kepler's laws relates orbital period to the size of an orbit?",
+      "question_b": "What does Kepler's third law say about orbital period?",
+      "split_a": "train",
+      "split_b": "train",
+      "cosine_similarity": 0.8424,
+      "text_near_duplicate": false,
+      "same_split": true,
+      "automated_status": "potential_close_paraphrase_review_pending"
+    },
+    {
+      "record_id_a": "development_query:orb-03:nasa-gravity-mechanics",
+      "record_id_b": "faq:phase3-faq-028:nasa-gravity-mechanics",
+      "question_a": "What do periapsis and apoapsis mean in an elliptical orbit?",
+      "question_b": "What do periapsis and apoapsis mean?",
+      "split_a": "train",
+      "split_b": "train",
+      "cosine_similarity": 0.7803,
+      "text_near_duplicate": false,
+      "same_split": true,
+      "automated_status": "potential_close_paraphrase_review_pending"
+    },
+    {
+      "record_id_a": "development_query:orb-04:nasa-gravity-mechanics",
+      "record_id_b": "faq:phase3-faq-029:nasa-gravity-mechanics",
+      "question_a": "How can a spacecraft burn at apoapsis to raise its periapsis?",
+      "question_b": "How can a burn at apoapsis change an orbit?",
+      "split_a": "train",
+      "split_b": "train",
+      "cosine_similarity": 0.8041,
+      "text_near_duplicate": false,
+      "same_split": true,
+      "automated_status": "potential_close_paraphrase_review_pending"
+    },
+    {
+      "record_id_a": "development_query:sat-05:nasa-science-instruments",
+      "record_id_b": "faq:phase3-faq-017:nasa-science-instruments",
+      "question_a": "What is the difference between active and passive remote sensing instruments?",
+      "question_b": "What is the difference between a remote-sensing and a direct-sensing instrument?",
+      "split_a": "train",
+      "split_b": "train",
+      "cosine_similarity": 0.7857,
+      "text_near_duplicate": false,
+      "same_split": true,
+      "automated_status": "potential_close_paraphrase_review_pending"
+    },
+    {
+      "record_id_a": "faq:phase3-faq-002:nasa-scan",
+      "record_id_b": "faq:phase3-faq-003:nasa-scan",
+      "question_a": "How do satellites send information to Earth?",
+      "question_b": "What kinds of information can a satellite communicate?",
+      "split_a": "train",
+      "split_b": "train",
+      "cosine_similarity": 0.8066,
+      "text_near_duplicate": false,
+      "same_split": true,
+      "automated_status": "potential_close_paraphrase_review_pending"
+    },
+    {
+      "record_id_a": "faq:phase3-faq-059:nasa-europa-clipper",
+      "record_id_b": "faq:phase3-faq-061:nasa-europa-clipper",
+      "question_a": "What is Europa Clipper designed to investigate?",
+      "question_b": "What kinds of measurements will Europa Clipper make?",
+      "split_a": "train",
+      "split_b": "train",
+      "cosine_similarity": 0.7939,
+      "text_near_duplicate": false,
+      "same_split": true,
+      "automated_status": "potential_close_paraphrase_review_pending"
+    },
+    {
+      "record_id_a": "faq:phase3-faq-087:noaa-geomagnetic-storms",
+      "record_id_b": "faq:phase3-faq-089:noaa-geomagnetic-storms",
+      "question_a": "What is a geomagnetic storm?",
+      "question_b": "What can geomagnetic storms affect on Earth?",
+      "split_a": "train",
+      "split_b": "train",
+      "cosine_similarity": 0.8171,
+      "text_near_duplicate": false,
+      "same_split": true,
+      "automated_status": "potential_close_paraphrase_review_pending"
+    },
+    {
+      "record_id_a": "faq:phase3-faq-097:nasa-solar-storms",
+      "record_id_b": "reviewed_seed_faq:faq-017:nasa-solar-storms",
+      "question_a": "Why can space weather affect satellites?",
+      "question_b": "How can solar storms affect satellites?",
+      "split_a": "train",
+      "split_b": "train",
+      "cosine_similarity": 0.8095,
+      "text_near_duplicate": false,
+      "same_split": true,
+      "automated_status": "potential_close_paraphrase_review_pending"
+    },
+    {
+      "record_id_a": "reviewed_seed_faq:faq-008:esa-space-debris",
+      "record_id_b": "reviewed_seed_faq:faq-013:esa-debris-faq",
+      "question_a": "What is space debris?",
+      "question_b": "How is space debris tracked?",
+      "split_a": "train",
+      "split_b": "train",
+      "cosine_similarity": 0.7754,
+      "text_near_duplicate": false,
+      "same_split": true,
+      "automated_status": "potential_close_paraphrase_review_pending"
+    }
+  ],
+  "human_review_status": "pending"
+}

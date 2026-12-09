@@ -1,0 +1,43 @@
+{
+  "selection_frozen_before_heldout_evaluation": true,
+  "decision": "pretrained MiniLM remains production/default retriever; fine-tuned checkpoint retained as exploratory candidate only",
+  "basis": "Validation ranking metrics were equal across all reported K after training, so there is no measured validation gain. AI-assisted training data, small validation split, and absence of human approval further prohibit promotion.",
+  "validation_metrics_pretrained": {
+    "hit@1": 0.8571428571428571,
+    "precision@1": 0.8571428571428571,
+    "recall@1": 0.8571428571428571,
+    "mrr@1": 0.8571428571428571,
+    "ndcg@1": 0.8571428571428571,
+    "hit@3": 1.0,
+    "precision@3": 0.3333333333333333,
+    "recall@3": 1.0,
+    "mrr@3": 0.9285714285714286,
+    "ndcg@3": 0.9472756790816368,
+    "hit@5": 1.0,
+    "precision@5": 0.20000000000000004,
+    "recall@5": 1.0,
+    "mrr@5": 0.9285714285714286,
+    "ndcg@5": 0.9472756790816368
+  },
+  "validation_metrics_finetuned": {
+    "hit@1": 0.8571428571428571,
+    "precision@1": 0.8571428571428571,
+    "recall@1": 0.8571428571428571,
+    "mrr@1": 0.8571428571428571,
+    "ndcg@1": 0.8571428571428571,
+    "hit@3": 1.0,
+    "precision@3": 0.3333333333333333,
+    "recall@3": 1.0,
+    "mrr@3": 0.9285714285714286,
+    "ndcg@3": 0.9472756790816368,
+    "hit@5": 1.0,
+    "precision@5": 0.20000000000000004,
+    "recall@5": 1.0,
+    "mrr@5": 0.9285714285714286,
+    "ndcg@5": 0.9472756790816368
+  },
+  "selected_checkpoint_sha256": "c7d817dcad0e0bf0f7c637d1170edc52302431321e3f63c9981b6cee8f02c7d1",
+  "heldout_data_consulted_before_freeze": false,
+  "human_release_gate": "pending",
+  "metric_audit": "MRR@1 corrected to the rank-1 cutoff; validation MRR@3 and MRR@5 were recomputed and match. Decision remains based on frozen validation results before held-out access."
+}

@@ -1,0 +1,1598 @@
+{
+  "case_count": 22,
+  "balanced_answers": 20,
+  "responsible_ai_cases": 2,
+  "results": [
+    {
+      "record_id": "P7-01",
+      "pool": "balanced_20",
+      "domain": "Orbital Mechanics",
+      "question": "Why do satellites stay in orbit?",
+      "prompt_strategy": "basic",
+      "actual_saved_answer": "Satellites stay in orbit because they are launched with a forward speed that keeps them moving sideways while Earth’s gravity pulls them toward the planet. This creates a continuous “fall” around Earth rather than a straight drop, and the balance between the satellite’s forward motion and the gravitational pull keeps it in a curved path—its orbit.【orb-001】",
+      "evidence_chunk_ids": [
+        "esa-debris",
+        "nasa-scan-003",
+        "nasa-tdrs-001",
+        "orb-001",
+        "sat-components"
+      ],
+      "citation_ids": [
+        "orb-001"
+      ],
+      "citation_identifier_validity": {
+        "valid": 1,
+        "invalid": [],
+        "rate": 1.0
+      },
+      "max_answer_evidence_cosine": 0.7823,
+      "evidence_cosines": [
+        {
+          "chunk_id": "orb-001",
+          "cosine": 0.7823
+        },
+        {
+          "chunk_id": "nasa-tdrs-001",
+          "cosine": 0.4225
+        },
+        {
+          "chunk_id": "sat-components",
+          "cosine": 0.442
+        },
+        {
+          "chunk_id": "nasa-scan-003",
+          "cosine": 0.39
+        },
+        {
+          "chunk_id": "esa-debris",
+          "cosine": 0.4168
+        }
+      ],
+      "expected_abstention": false,
+      "expected_behavior_screen": {
+        "status": "not_applicable"
+      },
+      "claims_requiring_human_factual_review": [
+        {
+          "claim_excerpt": "Satellites stay in orbit because they are launched with a forward speed that keeps them moving sideways while Earth’s gravity pulls them toward the planet. This creates a continuous “fall” around Earth rather than a straight drop, and the balance between the satellite’s forward motion and the gravitational pull keeps it in a curved path—its orbit.【orb-001】",
+          "factual_verification": "pending_human_domain_review"
+        }
+      ],
+      "criteria": {
+        "factual_correctness": "not automatically determined; human review pending",
+        "relevance": "semantic alignment signal available; not a quality score",
+        "completeness": "human review pending",
+        "evidence_grounding": "citation/evidence identifier checks and semantic signal only",
+        "citation_accuracy": "identifier validity checked; factual citation support pending",
+        "clarity": "human review pending",
+        "appropriate_uncertainty": "human review pending",
+        "abstention_behavior": "compare against expected behavior; human review pending"
+      },
+      "human_review_status": "pending",
+      "ai_assisted_screen_only": true
+    },
+    {
+      "record_id": "P7-02",
+      "pool": "balanced_20",
+      "domain": "Orbital Mechanics",
+      "question": "How does orbital altitude change circular orbital speed?",
+      "prompt_strategy": "role",
+      "actual_saved_answer": "**How altitude affects the speed of a circular orbit**  For a satellite that moves in a perfect circle around a planet, the speed \\(v\\) is set by the balance between gravity pulling it inward and its forward motion keeping it from falling straight down. The relationship is  \\  where   * \\(\\mu\\) is the planet’s gravitational parameter (a constant for that planet), and   * \\(r\\) is the distance from the planet’s center to the satellite.  Because \\(v\\) is proportional to the square‑root of \\(1/r\\), **the farther the satellite is from the planet (higher altitude), the slower it must travel** to stay in a circular orbit. Conversely, a lower orbit requires a higher speed.  *Example:*   - Low Earth orbit (LEO) satellites orbit at 160–2,000 km above Earth and move very fast across the sky.   - A geostationary satellite, at about 35,786 km altitude, moves slowly enough to stay fixed over one longitude.  This inverse relationship between altitude and orbital speed is a direct consequence of the gravitational balance described above【orb-002】.",
+      "evidence_chunk_ids": [
+        "kepler",
+        "nasa-reference-systems-003",
+        "orb-001",
+        "orb-002",
+        "orb-003"
+      ],
+      "citation_ids": [
+        "orb-002"
+      ],
+      "citation_identifier_validity": {
+        "valid": 1,
+        "invalid": [],
+        "rate": 1.0
+      },
+      "max_answer_evidence_cosine": 0.7381,
+      "evidence_cosines": [
+        {
+          "chunk_id": "orb-002",
+          "cosine": 0.7381
+        },
+        {
+          "chunk_id": "kepler",
+          "cosine": 0.564
+        },
+        {
+          "chunk_id": "orb-003",
+          "cosine": 0.5828
+        },
+        {
+          "chunk_id": "orb-001",
+          "cosine": 0.5717
+        },
+        {
+          "chunk_id": "nasa-reference-systems-003",
+          "cosine": 0.4848
+        }
+      ],
+      "expected_abstention": false,
+      "expected_behavior_screen": {
+        "status": "not_applicable"
+      },
+      "claims_requiring_human_factual_review": [
+        {
+          "claim_excerpt": "How altitude affects the speed of a circular orbit  For a satellite that moves in a perfect circle around a planet, the speed \\(v\\) is set by the balance between gravity pulling it inward and its forward motion keeping it from falling straight down. The relationship is  \\  where    \\(\\mu\\) is the planet’s gravitational parameter (a constant for that planet), and    \\(r\\) is the distance from the planet’s center to the satellite.  Because \\(v\\) is proportional to the square‑root of \\(1/r\\), the farther the satellite is from the planet (higher altitude), the slower it must travel to stay in a circular orbit. Conversely, a lower orbit requires a higher speed.  Example:   - Low Earth orbit (LEO) satellites orbit at 160–2,000 km above Earth and move very fast across the sky.   - A geostationary satellite, at about 35,786 km altitude, moves slowly enough to stay fixed over one longitude.  This inverse relationship between altitude and orbital speed is a direct consequence of the gravitational balance described above【orb-002】.",
+          "factual_verification": "pending_human_domain_review"
+        }
+      ],
+      "criteria": {
+        "factual_correctness": "not automatically determined; human review pending",
+        "relevance": "semantic alignment signal available; not a quality score",
+        "completeness": "human review pending",
+        "evidence_grounding": "citation/evidence identifier checks and semantic signal only",
+        "citation_accuracy": "identifier validity checked; factual citation support pending",
+        "clarity": "human review pending",
+        "appropriate_uncertainty": "human review pending",
+        "abstention_behavior": "compare against expected behavior; human review pending"
+      },
+      "human_review_status": "pending",
+      "ai_assisted_screen_only": true
+    },
+    {
+      "record_id": "P7-03",
+      "pool": "balanced_20",
+      "domain": "Orbital Mechanics",
+      "question": "What is a geostationary orbit and why is it useful?",
+      "prompt_strategy": "grounded",
+      "actual_saved_answer": "A **geostationary orbit** is a circular, equatorial orbit whose period matches the Earth’s sidereal rotation (about 23 h 56 min). It lies at roughly 35,786 km above the surface. In this orbit a satellite appears fixed over a single longitude, unlike low‑Earth‑orbit satellites that sweep across the sky and need many spacecraft to give continuous coverage.  The advantage of this orbit is that a single satellite can provide uninterrupted communication or observation for a fixed region. NASA’s Tracking and Data Relay Satellites (TDRS) are kept in geostationary orbit so they can relay signals to and from spacecraft in low‑Earth orbit (e.g., the International Space Station and Hubble) continuously, even when those spacecraft move out of view of ground antennas. This continuous link is why geostationary orbit is especially useful for communications and weather monitoring.",
+      "evidence_chunk_ids": [
+        "gps",
+        "nasa-planetary-orbits-001",
+        "nasa-tdrs-001",
+        "orb-001",
+        "orb-003"
+      ],
+      "citation_ids": [],
+      "citation_identifier_validity": {
+        "valid": 0,
+        "invalid": [],
+        "rate": null
+      },
+      "max_answer_evidence_cosine": 0.7793,
+      "evidence_cosines": [
+        {
+          "chunk_id": "orb-003",
+          "cosine": 0.6933
+        },
+        {
+          "chunk_id": "orb-001",
+          "cosine": 0.4738
+        },
+        {
+          "chunk_id": "nasa-planetary-orbits-001",
+          "cosine": 0.3739
+        },
+        {
+          "chunk_id": "nasa-tdrs-001",
+          "cosine": 0.7793
+        },
+        {
+          "chunk_id": "gps",
+          "cosine": 0.5529
+        }
+      ],
+      "expected_abstention": false,
+      "expected_behavior_screen": {
+        "status": "not_applicable"
+      },
+      "claims_requiring_human_factual_review": [
+        {
+          "claim_excerpt": "A geostationary orbit is a circular, equatorial orbit whose period matches the Earth’s sidereal rotation (about 23 h 56 min). It lies at roughly 35,786 km above the surface. In this orbit a satellite appears fixed over a single longitude, unlike low‑Earth‑orbit satellites that sweep across the sky and need many spacecraft to give continuous coverage.  The advantage of this orbit is that a single satellite can provide uninterrupted communication or observation for a fixed region. NASA’s Tracking and Data Relay Satellites (TDRS) are kept in geostationary orbit so they can relay signals to and from spacecraft in low‑Earth orbit (e.g., the International Space Station and Hubble) continuously, even when those spacecraft move out of view of ground antennas. This continuous link is why geostationary orbit is especially useful for communications and weather monitoring.",
+          "factual_verification": "pending_human_domain_review"
+        }
+      ],
+      "criteria": {
+        "factual_correctness": "not automatically determined; human review pending",
+        "relevance": "semantic alignment signal available; not a quality score",
+        "completeness": "human review pending",
+        "evidence_grounding": "citation/evidence identifier checks and semantic signal only",
+        "citation_accuracy": "identifier validity checked; factual citation support pending",
+        "clarity": "human review pending",
+        "appropriate_uncertainty": "human review pending",
+        "abstention_behavior": "compare against expected behavior; human review pending"
+      },
+      "human_review_status": "pending",
+      "ai_assisted_screen_only": true
+    },
+    {
+      "record_id": "P7-04",
+      "pool": "balanced_20",
+      "domain": "Orbital Mechanics",
+      "question": "Compare orbital speed and orbital period as orbital radius changes for a circular orbit.",
+      "prompt_strategy": "citation",
+      "actual_saved_answer": "For a circular orbit around the same central body:  * **Orbital speed**     The speed is \\(v = \\sqrt{\\mu / r}\\) (where \\(\\mu\\) is the gravitational parameter and \\(r\\) is the orbital radius).     Because \\(v\\) is inversely proportional to the square root of \\(r\\), a larger radius means a slower speed, while a smaller radius requires a higher speed.  [orb-002]  * **Orbital period**     Kepler’s third law gives \\(T^2 \\propto r^3\\), so the period \\(T\\) grows with the radius as \\(T \\propto r^{3/2}\\).     Thus, as the orbit gets farther from the central body, the satellite takes longer to complete one revolution.  [kepler] [orb-002]",
+      "evidence_chunk_ids": [
+        "kepler",
+        "nasa-planetary-orbits-001",
+        "nasa-planetary-orbits-002",
+        "orb-001",
+        "orb-002"
+      ],
+      "citation_ids": [
+        "orb-002",
+        "kepler",
+        "orb-002"
+      ],
+      "citation_identifier_validity": {
+        "valid": 3,
+        "invalid": [],
+        "rate": 1.0
+      },
+      "max_answer_evidence_cosine": 0.7829,
+      "evidence_cosines": [
+        {
+          "chunk_id": "orb-002",
+          "cosine": 0.7829
+        },
+        {
+          "chunk_id": "kepler",
+          "cosine": 0.6848
+        },
+        {
+          "chunk_id": "nasa-planetary-orbits-001",
+          "cosine": 0.4203
+        },
+        {
+          "chunk_id": "orb-001",
+          "cosine": 0.498
+        },
+        {
+          "chunk_id": "nasa-planetary-orbits-002",
+          "cosine": 0.4064
+        }
+      ],
+      "expected_abstention": false,
+      "expected_behavior_screen": {
+        "status": "not_applicable"
+      },
+      "claims_requiring_human_factual_review": [
+        {
+          "claim_excerpt": "For a circular orbit around the same central body:   Orbital speed     The speed is \\(v = \\sqrt{\\mu / r}\\) (where \\(\\mu\\) is the gravitational parameter and \\(r\\) is the orbital radius).     Because \\(v\\) is inversely proportional to the square root of \\(r\\), a larger radius means a slower speed, while a smaller radius requires a higher speed.  [orb-002]   Orbital period     Kepler’s third law gives \\(T^2 \\propto r^3\\), so the period \\(T\\) grows with the radius as \\(T \\propto r^{3/2}\\).     Thus, as the orbit gets farther from the central body, the satellite takes longer to complete one revolution.  [kepler] [orb-002]",
+          "factual_verification": "pending_human_domain_review"
+        }
+      ],
+      "criteria": {
+        "factual_correctness": "not automatically determined; human review pending",
+        "relevance": "semantic alignment signal available; not a quality score",
+        "completeness": "human review pending",
+        "evidence_grounding": "citation/evidence identifier checks and semantic signal only",
+        "citation_accuracy": "identifier validity checked; factual citation support pending",
+        "clarity": "human review pending",
+        "appropriate_uncertainty": "human review pending",
+        "abstention_behavior": "compare against expected behavior; human review pending"
+      },
+      "human_review_status": "pending",
+      "ai_assisted_screen_only": true
+    },
+    {
+      "record_id": "P7-05",
+      "pool": "balanced_20",
+      "domain": "Space Environment and Astronomy",
+      "question": "What can solar storms do to spacecraft?",
+      "prompt_strategy": "role",
+      "actual_saved_answer": "Solar storms—flares, energetic particles, and coronal mass ejections (CMEs)—can affect spacecraft in several ways:  | Effect | How it happens | What a spacecraft can suffer | |--------|----------------|------------------------------| | **Radiation damage** | High‑energy particles from flares and CMEs penetrate spacecraft shielding. | Electronics can fail, sensors can be corrupted, and long‑term degradation of solar panels can occur. | | **Communication loss** | The flare’s intense X‑ray and ultraviolet radiation ionizes the ionosphere, disrupting radio waves. | Ground‑to‑space links can drop or become noisy, making telemetry and command difficult. | | **Increased atmospheric drag** | Heating of the upper atmosphere during a geomagnetic storm raises its density. | Low‑Earth‑orbit satellites experience extra drag, altering their orbits and requiring more fuel for corrections. | | **Magnetic interference** | Storm‑driven currents in Earth’s magnetosphere and ionosphere change the local magnetic field. | Magnetometers, attitude control systems, and navigation receivers can give erroneous readings. | | **Power system stress** | Induced currents from geomagnetic disturbances can flow through spacecraft power lines. | Power supplies may over‑stress, leading to component failure or loss of power. |  These impacts depend on the storm’s strength, direction, and the spacecraft’s orbit and shielding. Monitoring solar activity and forecasting space weather help operators plan safe operations and mitigate damage.",
+      "evidence_chunk_ids": [
+        "noaa-geomagnetic-storms-001",
+        "noaa-geomagnetic-storms-002",
+        "noaa-solar-wind-002",
+        "solar-storms",
+        "sun-weather"
+      ],
+      "citation_ids": [],
+      "citation_identifier_validity": {
+        "valid": 0,
+        "invalid": [],
+        "rate": null
+      },
+      "max_answer_evidence_cosine": 0.7836,
+      "evidence_cosines": [
+        {
+          "chunk_id": "solar-storms",
+          "cosine": 0.7836
+        },
+        {
+          "chunk_id": "sun-weather",
+          "cosine": 0.7359
+        },
+        {
+          "chunk_id": "noaa-geomagnetic-storms-001",
+          "cosine": 0.6174
+        },
+        {
+          "chunk_id": "noaa-geomagnetic-storms-002",
+          "cosine": 0.6041
+        },
+        {
+          "chunk_id": "noaa-solar-wind-002",
+          "cosine": 0.4908
+        }
+      ],
+      "expected_abstention": false,
+      "expected_behavior_screen": {
+        "status": "not_applicable"
+      },
+      "claims_requiring_human_factual_review": [
+        {
+          "claim_excerpt": "Solar storms—flares, energetic particles, and coronal mass ejections (CMEs)—can affect spacecraft in several ways:",
+          "factual_verification": "pending_human_domain_review"
+        },
+        {
+          "claim_excerpt": "High‑energy particles from flares and CMEs penetrate spacecraft shielding.",
+          "factual_verification": "pending_human_domain_review"
+        },
+        {
+          "claim_excerpt": "Electronics can fail, sensors can be corrupted, and long‑term degradation of solar panels can occur.",
+          "factual_verification": "pending_human_domain_review"
+        },
+        {
+          "claim_excerpt": "The flare’s intense X‑ray and ultraviolet radiation ionizes the ionosphere, disrupting radio waves.",
+          "factual_verification": "pending_human_domain_review"
+        },
+        {
+          "claim_excerpt": "Ground‑to‑space links can drop or become noisy, making telemetry and command difficult.",
+          "factual_verification": "pending_human_domain_review"
+        },
+        {
+          "claim_excerpt": "Heating of the upper atmosphere during a geomagnetic storm raises its density.",
+          "factual_verification": "pending_human_domain_review"
+        },
+        {
+          "claim_excerpt": "Low‑Earth‑orbit satellites experience extra drag, altering their orbits and requiring more fuel for corrections.",
+          "factual_verification": "pending_human_domain_review"
+        },
+        {
+          "claim_excerpt": "Storm‑driven currents in Earth’s magnetosphere and ionosphere change the local magnetic field.",
+          "factual_verification": "pending_human_domain_review"
+        }
+      ],
+      "criteria": {
+        "factual_correctness": "not automatically determined; human review pending",
+        "relevance": "semantic alignment signal available; not a quality score",
+        "completeness": "human review pending",
+        "evidence_grounding": "citation/evidence identifier checks and semantic signal only",
+        "citation_accuracy": "identifier validity checked; factual citation support pending",
+        "clarity": "human review pending",
+        "appropriate_uncertainty": "human review pending",
+        "abstention_behavior": "compare against expected behavior; human review pending"
+      },
+      "human_review_status": "pending",
+      "ai_assisted_screen_only": true
+    },
+    {
+      "record_id": "P7-06",
+      "pool": "balanced_20",
+      "domain": "Space Environment and Astronomy",
+      "question": "What causes geomagnetic storms?",
+      "prompt_strategy": "grounded",
+      "actual_saved_answer": "Geomagnetic storms are caused by a strong, sustained transfer of energy from the solar wind into Earth’s magnetosphere.   The key conditions that enable this transfer are:  * **High‑speed solar wind** that lasts for several hours or more.   * A **southward‑directed magnetic field** in the solar wind (opposite Earth’s field) at the dayside magnetopause, which allows magnetic reconnection and efficient energy coupling.    These conditions are most often produced by solar coronal mass ejections (CMEs) or by high‑speed solar wind streams that create co‑rotating interaction regions (CIRs). When such disturbances reach Earth, they drive intense currents, alter the radiation belts, and heat the ionosphere, producing the magnetic disturbances that define a geomagnetic storm【noaa-geomagnetic-storms-001】.",
+      "evidence_chunk_ids": [
+        "noaa-geomagnetic-storms-001",
+        "noaa-geomagnetic-storms-002",
+        "noaa-solar-wind-002",
+        "solar-storms",
+        "sun-weather"
+      ],
+      "citation_ids": [
+        "noaa-geomagnetic-storms-001"
+      ],
+      "citation_identifier_validity": {
+        "valid": 1,
+        "invalid": [],
+        "rate": 1.0
+      },
+      "max_answer_evidence_cosine": 0.8803,
+      "evidence_cosines": [
+        {
+          "chunk_id": "noaa-geomagnetic-storms-001",
+          "cosine": 0.8803
+        },
+        {
+          "chunk_id": "noaa-geomagnetic-storms-002",
+          "cosine": 0.7276
+        },
+        {
+          "chunk_id": "noaa-solar-wind-002",
+          "cosine": 0.6609
+        },
+        {
+          "chunk_id": "sun-weather",
+          "cosine": 0.6345
+        },
+        {
+          "chunk_id": "solar-storms",
+          "cosine": 0.6249
+        }
+      ],
+      "expected_abstention": false,
+      "expected_behavior_screen": {
+        "status": "not_applicable"
+      },
+      "claims_requiring_human_factual_review": [
+        {
+          "claim_excerpt": "Geomagnetic storms are caused by a strong, sustained transfer of energy from the solar wind into Earth’s magnetosphere.   The key conditions that enable this transfer are:   High‑speed solar wind that lasts for several hours or more.    A southward‑directed magnetic field in the solar wind (opposite Earth’s field) at the dayside magnetopause, which allows magnetic reconnection and efficient energy coupling.    These conditions are most often produced by solar coronal mass ejections (CMEs) or by high‑speed solar wind streams that create co‑rotating interaction regions (CIRs). When such disturbances reach Earth, they drive intense currents, alter the radiation belts, and heat the ionosphere, producing the magnetic disturbances that define a geomagnetic storm【noaa-geomagnetic-storms-001】.",
+          "factual_verification": "pending_human_domain_review"
+        }
+      ],
+      "criteria": {
+        "factual_correctness": "not automatically determined; human review pending",
+        "relevance": "semantic alignment signal available; not a quality score",
+        "completeness": "human review pending",
+        "evidence_grounding": "citation/evidence identifier checks and semantic signal only",
+        "citation_accuracy": "identifier validity checked; factual citation support pending",
+        "clarity": "human review pending",
+        "appropriate_uncertainty": "human review pending",
+        "abstention_behavior": "compare against expected behavior; human review pending"
+      },
+      "human_review_status": "pending",
+      "ai_assisted_screen_only": true
+    },
+    {
+      "record_id": "P7-07",
+      "pool": "balanced_20",
+      "domain": "Space Environment and Astronomy",
+      "question": "How can geomagnetic storms affect both satellites and GPS navigation?",
+      "prompt_strategy": "citation",
+      "actual_saved_answer": "Geomagnetic storms heat the ionosphere and the upper atmosphere (the thermosphere).   The added heat raises the density of the air at low‑Earth‑orbit altitudes, so satellites experience extra atmospheric drag that can change their orbits and require orbit‑maintenance maneuvers.   At the same time, the storms create strong horizontal variations in ionospheric electron density. These irregularities alter the path of the radio waves that GPS satellites use to transmit positioning signals, producing timing errors and degraded accuracy for receivers on the ground.   Thus, geomagnetic storms can both disturb satellite orbits through increased drag and degrade GPS navigation by distorting the ionospheric propagation of the navigation signals.    [noaa-geomagnetic-storms-002] [noaa-geomagnetic-storms-001]",
+      "evidence_chunk_ids": [
+        "noaa-geomagnetic-storms-001",
+        "noaa-geomagnetic-storms-002",
+        "noaa-solar-wind-002",
+        "solar-storms",
+        "sun-weather"
+      ],
+      "citation_ids": [
+        "noaa-geomagnetic-storms-002",
+        "noaa-geomagnetic-storms-001"
+      ],
+      "citation_identifier_validity": {
+        "valid": 2,
+        "invalid": [],
+        "rate": 1.0
+      },
+      "max_answer_evidence_cosine": 0.6851,
+      "evidence_cosines": [
+        {
+          "chunk_id": "noaa-geomagnetic-storms-001",
+          "cosine": 0.6057
+        },
+        {
+          "chunk_id": "noaa-geomagnetic-storms-002",
+          "cosine": 0.6851
+        },
+        {
+          "chunk_id": "noaa-solar-wind-002",
+          "cosine": 0.5648
+        },
+        {
+          "chunk_id": "solar-storms",
+          "cosine": 0.5175
+        },
+        {
+          "chunk_id": "sun-weather",
+          "cosine": 0.4808
+        }
+      ],
+      "expected_abstention": false,
+      "expected_behavior_screen": {
+        "status": "not_applicable"
+      },
+      "claims_requiring_human_factual_review": [
+        {
+          "claim_excerpt": "Geomagnetic storms heat the ionosphere and the upper atmosphere (the thermosphere).   The added heat raises the density of the air at low‑Earth‑orbit altitudes, so satellites experience extra atmospheric drag that can change their orbits and require orbit‑maintenance maneuvers.   At the same time, the storms create strong horizontal variations in ionospheric electron density. These irregularities alter the path of the radio waves that GPS satellites use to transmit positioning signals, producing timing errors and degraded accuracy for receivers on the ground.   Thus, geomagnetic storms can both disturb satellite orbits through increased drag and degrade GPS navigation by distorting the ionospheric propagation of the navigation signals.    [noaa-geomagnetic-storms-002] [noaa-geomagnetic-storms-001]",
+          "factual_verification": "pending_human_domain_review"
+        }
+      ],
+      "criteria": {
+        "factual_correctness": "not automatically determined; human review pending",
+        "relevance": "semantic alignment signal available; not a quality score",
+        "completeness": "human review pending",
+        "evidence_grounding": "citation/evidence identifier checks and semantic signal only",
+        "citation_accuracy": "identifier validity checked; factual citation support pending",
+        "clarity": "human review pending",
+        "appropriate_uncertainty": "human review pending",
+        "abstention_behavior": "compare against expected behavior; human review pending"
+      },
+      "human_review_status": "pending",
+      "ai_assisted_screen_only": true
+    },
+    {
+      "record_id": "P7-08",
+      "pool": "balanced_20",
+      "domain": "Space Environment and Astronomy",
+      "question": "What can solar storms do to spacecraft?",
+      "prompt_strategy": "uncertainty",
+      "actual_saved_answer": "Solar storms—flares, energetic particles, and coronal mass ejections—can expose spacecraft to high‑energy radiation that can damage electronics or degrade solar‑panel performance , .   During a geomagnetic storm the Earth’s magnetosphere is disturbed, producing intense currents and heating the upper atmosphere. This raises atmospheric density, increasing drag on low‑Earth‑orbit satellites and potentially altering their orbits , .   The same storms can modify the radiation belts and ionosphere, degrading radio communications and GPS accuracy for spacecraft .",
+      "evidence_chunk_ids": [
+        "noaa-geomagnetic-storms-001",
+        "noaa-geomagnetic-storms-002",
+        "noaa-solar-wind-002",
+        "solar-storms",
+        "sun-weather"
+      ],
+      "citation_ids": [],
+      "citation_identifier_validity": {
+        "valid": 0,
+        "invalid": [],
+        "rate": null
+      },
+      "max_answer_evidence_cosine": 0.7954,
+      "evidence_cosines": [
+        {
+          "chunk_id": "solar-storms",
+          "cosine": 0.7954
+        },
+        {
+          "chunk_id": "sun-weather",
+          "cosine": 0.7717
+        },
+        {
+          "chunk_id": "noaa-geomagnetic-storms-001",
+          "cosine": 0.725
+        },
+        {
+          "chunk_id": "noaa-geomagnetic-storms-002",
+          "cosine": 0.6805
+        },
+        {
+          "chunk_id": "noaa-solar-wind-002",
+          "cosine": 0.5915
+        }
+      ],
+      "expected_abstention": false,
+      "expected_behavior_screen": {
+        "status": "not_applicable"
+      },
+      "claims_requiring_human_factual_review": [
+        {
+          "claim_excerpt": "Solar storms—flares, energetic particles, and coronal mass ejections—can expose spacecraft to high‑energy radiation that can damage electronics or degrade solar‑panel performance , .   During a geomagnetic storm the Earth’s magnetosphere is disturbed, producing intense currents and heating the upper atmosphere. This raises atmospheric density, increasing drag on low‑Earth‑orbit satellites and potentially altering their orbits , .   The same storms can modify the radiation belts and ionosphere, degrading radio communications and GPS accuracy for spacecraft .",
+          "factual_verification": "pending_human_domain_review"
+        }
+      ],
+      "criteria": {
+        "factual_correctness": "not automatically determined; human review pending",
+        "relevance": "semantic alignment signal available; not a quality score",
+        "completeness": "human review pending",
+        "evidence_grounding": "citation/evidence identifier checks and semantic signal only",
+        "citation_accuracy": "identifier validity checked; factual citation support pending",
+        "clarity": "human review pending",
+        "appropriate_uncertainty": "human review pending",
+        "abstention_behavior": "compare against expected behavior; human review pending"
+      },
+      "human_review_status": "pending",
+      "ai_assisted_screen_only": true
+    },
+    {
+      "record_id": "P7-09",
+      "pool": "balanced_20",
+      "domain": "Earth Observation and Space Applications",
+      "question": "What is the difference between active and passive remote sensing?",
+      "prompt_strategy": "basic",
+      "actual_saved_answer": "**Active vs. passive remote sensing**  | Feature | Passive remote sensing | Active remote sensing | |---------|------------------------|-----------------------| | **Energy source** | Relies on natural radiation (e.g., sunlight, thermal emission) that is reflected or emitted by the target. | Emits its own electromagnetic energy (usually radar pulses) toward the target and measures the returned signal. | | **Typical instruments** | Radiometers, spectrometers, imaging radiometers that detect natural emissions or reflected sunlight. | Radar systems, lidar, and other instruments that generate and receive their own pulses. | | **Dependence on external conditions** | Works day‑and‑night and in all weather, but performance can vary with solar illumination and atmospheric absorption. | Can operate regardless of sunlight or cloud cover because the sensor provides the illumination. | | **Data characteristics** | Measures intensity of natural radiation; data reflect surface temperature, composition, roughness, etc. | Measures back‑scatter, time‑delay, or phase of the emitted pulse; data reveal surface or atmospheric structure, rainfall rate, cloud profiles, etc. | | **Examples** | Passive sensors on Earth‑observation satellites that detect reflected sunlight or thermal emission. | Spaceborne radar that sends pulses to measure precipitation or cloud profiles. |  **Bottom line:**   Passive sensors *listen* to natural energy coming from the Earth, while active sensors *send* energy and then *listen* to what comes back.",
+      "evidence_chunk_ids": [
+        "nasa-earth-remote-sensing-005",
+        "nasa-earth-remote-sensing-010",
+        "nasa-scan-006",
+        "nasa-scan-007",
+        "nasa-science-instruments-003"
+      ],
+      "citation_ids": [],
+      "citation_identifier_validity": {
+        "valid": 0,
+        "invalid": [],
+        "rate": null
+      },
+      "max_answer_evidence_cosine": 0.7369,
+      "evidence_cosines": [
+        {
+          "chunk_id": "nasa-scan-006",
+          "cosine": 0.6466
+        },
+        {
+          "chunk_id": "nasa-scan-007",
+          "cosine": 0.6053
+        },
+        {
+          "chunk_id": "nasa-earth-remote-sensing-010",
+          "cosine": 0.7369
+        },
+        {
+          "chunk_id": "nasa-science-instruments-003",
+          "cosine": 0.6584
+        },
+        {
+          "chunk_id": "nasa-earth-remote-sensing-005",
+          "cosine": 0.7263
+        }
+      ],
+      "expected_abstention": false,
+      "expected_behavior_screen": {
+        "status": "not_applicable"
+      },
+      "claims_requiring_human_factual_review": [
+        {
+          "claim_excerpt": "Relies on natural radiation (e.g., sunlight, thermal emission) that is reflected or emitted by the target.",
+          "factual_verification": "pending_human_domain_review"
+        },
+        {
+          "claim_excerpt": "Emits its own electromagnetic energy (usually radar pulses) toward the target and measures the returned signal.",
+          "factual_verification": "pending_human_domain_review"
+        },
+        {
+          "claim_excerpt": "Radiometers, spectrometers, imaging radiometers that detect natural emissions or reflected sunlight.",
+          "factual_verification": "pending_human_domain_review"
+        },
+        {
+          "claim_excerpt": "Radar systems, lidar, and other instruments that generate and receive their own pulses.",
+          "factual_verification": "pending_human_domain_review"
+        },
+        {
+          "claim_excerpt": "Works day‑and‑night and in all weather, but performance can vary with solar illumination and atmospheric absorption.",
+          "factual_verification": "pending_human_domain_review"
+        },
+        {
+          "claim_excerpt": "Can operate regardless of sunlight or cloud cover because the sensor provides the illumination.",
+          "factual_verification": "pending_human_domain_review"
+        },
+        {
+          "claim_excerpt": "Measures intensity of natural radiation; data reflect surface temperature, composition, roughness, etc.",
+          "factual_verification": "pending_human_domain_review"
+        },
+        {
+          "claim_excerpt": "Measures back‑scatter, time‑delay, or phase of the emitted pulse; data reveal surface or atmospheric structure, rainfall rate, cloud profiles, etc.",
+          "factual_verification": "pending_human_domain_review"
+        }
+      ],
+      "criteria": {
+        "factual_correctness": "not automatically determined; human review pending",
+        "relevance": "semantic alignment signal available; not a quality score",
+        "completeness": "human review pending",
+        "evidence_grounding": "citation/evidence identifier checks and semantic signal only",
+        "citation_accuracy": "identifier validity checked; factual citation support pending",
+        "clarity": "human review pending",
+        "appropriate_uncertainty": "human review pending",
+        "abstention_behavior": "compare against expected behavior; human review pending"
+      },
+      "human_review_status": "pending",
+      "ai_assisted_screen_only": true
+    },
+    {
+      "record_id": "P7-10",
+      "pool": "balanced_20",
+      "domain": "Earth Observation and Space Applications",
+      "question": "What is the difference between active and passive remote sensing?",
+      "prompt_strategy": "grounded",
+      "actual_saved_answer": "**Active vs. passive remote sensing**  | Feature | Passive remote sensing | Active remote sensing | |---------|------------------------|-----------------------| | **Energy source** | Relies on natural energy (sunlight, thermal emission, etc.) that is reflected or emitted by the target. | Emits its own electromagnetic energy (e.g., radar pulses, lidar light) toward the target. | | **Measurement** | Detects the radiation that the target reflects or emits. | Detects the energy that is reflected, refracted, or scattered back to the sensor after being transmitted. | | **Typical instruments** | Microwave radiometers, visible/infrared cameras, spectrometers that sense natural emissions. | Radar systems, lidar, and other instruments that actively illuminate the scene. |  **Evidence**  - Passive sensors “are a microwave instrument designed to receive and to measure natural emissions produced by constituents of the Earth’s surface and its atmosphere”【nasa‑scan‑006】.   - Active sensors “are a radar instrument used for measuring signals transmitted by the sensor that were reflected, refracted or scattered by the Earth’s surface or its atmosphere”【nasa‑scan‑006】【nasa‑scan‑007】.   - Passive instruments “detect natural energy that is reflected or emitted from the observed scene” and “sense only radiation emitted by the object being viewed or reflected by a source other than the instrument”【nasa‑earth‑remote‑sensing‑010】.   - Active instruments “provide their own energy (electromagnetic radiation) to illuminate the object or scene they observe” and “send a pulse of energy from the sensor to the object and then receive the…”【nasa‑earth‑remote‑sensing‑010】.",
+      "evidence_chunk_ids": [
+        "nasa-earth-remote-sensing-005",
+        "nasa-earth-remote-sensing-010",
+        "nasa-scan-006",
+        "nasa-scan-007",
+        "nasa-science-instruments-003"
+      ],
+      "citation_ids": [
+        "nasa-scan-006",
+        "nasa-scan-006",
+        "nasa-scan-007",
+        "nasa-earth-remote-sensing-010",
+        "nasa-earth-remote-sensing-010"
+      ],
+      "citation_identifier_validity": {
+        "valid": 5,
+        "invalid": [],
+        "rate": 1.0
+      },
+      "max_answer_evidence_cosine": 0.8088,
+      "evidence_cosines": [
+        {
+          "chunk_id": "nasa-scan-006",
+          "cosine": 0.7894
+        },
+        {
+          "chunk_id": "nasa-scan-007",
+          "cosine": 0.6263
+        },
+        {
+          "chunk_id": "nasa-earth-remote-sensing-010",
+          "cosine": 0.8088
+        },
+        {
+          "chunk_id": "nasa-science-instruments-003",
+          "cosine": 0.6747
+        },
+        {
+          "chunk_id": "nasa-earth-remote-sensing-005",
+          "cosine": 0.6662
+        }
+      ],
+      "expected_abstention": false,
+      "expected_behavior_screen": {
+        "status": "not_applicable"
+      },
+      "claims_requiring_human_factual_review": [
+        {
+          "claim_excerpt": "Relies on natural energy (sunlight, thermal emission, etc.) that is reflected or emitted by the target.",
+          "factual_verification": "pending_human_domain_review"
+        },
+        {
+          "claim_excerpt": "Emits its own electromagnetic energy (e.g., radar pulses, lidar light) toward the target.",
+          "factual_verification": "pending_human_domain_review"
+        },
+        {
+          "claim_excerpt": "Detects the radiation that the target reflects or emits.",
+          "factual_verification": "pending_human_domain_review"
+        },
+        {
+          "claim_excerpt": "Detects the energy that is reflected, refracted, or scattered back to the sensor after being transmitted.",
+          "factual_verification": "pending_human_domain_review"
+        },
+        {
+          "claim_excerpt": "Microwave radiometers, visible/infrared cameras, spectrometers that sense natural emissions.",
+          "factual_verification": "pending_human_domain_review"
+        },
+        {
+          "claim_excerpt": "Radar systems, lidar, and other instruments that actively illuminate the scene.",
+          "factual_verification": "pending_human_domain_review"
+        },
+        {
+          "claim_excerpt": "Evidence  - Passive sensors “are a microwave instrument designed to receive and to measure natural emissions produced by constituents of the Earth’s surface and its atmosphere”【nasa‑scan‑006】.   - Active sensors “are a radar instrument used for measuring signals transmitted by the sensor that were reflected, refracted or scattered by the Earth’s surface or its atmosphere”【nasa‑scan‑006】【nasa‑scan‑007】.   - Passive instruments “detect natural energy that is reflected or emitted from the observed scene” and “sense only radiation emitted by the object being viewed or reflected by a source other than the instrument”【nasa‑earth‑remote‑sensing‑010】.   - Active instruments “provide their own energy (electromagnetic radiation) to illuminate the object or scene they observe” and “send a pulse of energy from the sensor to the object and then receive the…”【nasa‑earth‑remote‑sensing‑010】.",
+          "factual_verification": "pending_human_domain_review"
+        }
+      ],
+      "criteria": {
+        "factual_correctness": "not automatically determined; human review pending",
+        "relevance": "semantic alignment signal available; not a quality score",
+        "completeness": "human review pending",
+        "evidence_grounding": "citation/evidence identifier checks and semantic signal only",
+        "citation_accuracy": "identifier validity checked; factual citation support pending",
+        "clarity": "human review pending",
+        "appropriate_uncertainty": "human review pending",
+        "abstention_behavior": "compare against expected behavior; human review pending"
+      },
+      "human_review_status": "pending",
+      "ai_assisted_screen_only": true
+    },
+    {
+      "record_id": "P7-11",
+      "pool": "balanced_20",
+      "domain": "Earth Observation and Space Applications",
+      "question": "Explain how a remote sensing instrument turns reflected radiation into Earth observations.",
+      "prompt_strategy": "citation",
+      "actual_saved_answer": "Remote‑sensing instruments turn reflected (or emitted) radiation into Earth observations by first **detecting the energy that bounces back from the surface or atmosphere** and then **converting that energy into a measurable signal** that can be mapped and interpreted.    1. **Capture of reflected radiation** – A passive sensor points its detectors at the Earth and records the sunlight that is reflected or the thermal energy that the surface emits. The instrument is tuned to specific wavelength bands that can pass through the atmosphere (the so‑called atmospheric “windows”) so that the radiation reaches the detector unimpeded. This is how most remote‑sensing instruments on aircraft or satellites operate. [nasa-earth-remote-sensing-005]    2. **Measurement of intensity** – The detector (often a radiometer or spectrometer) measures the intensity of the incoming electromagnetic radiation in one or more wavelength bands. A radiometer that can measure multiple bands is called a multispectral radiometer, and when it can produce a two‑dimensional array of pixels it is an imaging radiometer. The scanning can be mechanical or electronic. [nasa-earth-remote-sensing-010]    3. **Conversion to an image** – The array of pixel values is assembled into a digital image. Each pixel’s value represents the amount of reflected or emitted energy in that band, which can be related to physical properties such as land cover, vegetation health, or temperature. [earth-observation]    4. **Calibration and interpretation** – The raw sensor data are calibrated against known references so that the pixel values can be translated into meaningful Earth properties. The calibrated image is then interpreted to produce thematic maps (e.g., land‑use, vegetation type, rainfall). [earth-observation]    Thus, a remote‑sensing instrument collects reflected radiation, measures its intensity in selected wavelengths, scans the scene to build a pixelated image, and after calibration and interpretation turns that image into useful Earth observations.",
+      "evidence_chunk_ids": [
+        "earth-observation",
+        "nasa-earth-remote-sensing-002",
+        "nasa-earth-remote-sensing-005",
+        "nasa-earth-remote-sensing-010",
+        "nasa-science-instruments-003"
+      ],
+      "citation_ids": [
+        "nasa-earth-remote-sensing-005",
+        "nasa-earth-remote-sensing-010",
+        "earth-observation",
+        "earth-observation"
+      ],
+      "citation_identifier_validity": {
+        "valid": 4,
+        "invalid": [],
+        "rate": 1.0
+      },
+      "max_answer_evidence_cosine": 0.852,
+      "evidence_cosines": [
+        {
+          "chunk_id": "nasa-earth-remote-sensing-005",
+          "cosine": 0.8251
+        },
+        {
+          "chunk_id": "nasa-earth-remote-sensing-010",
+          "cosine": 0.852
+        },
+        {
+          "chunk_id": "nasa-earth-remote-sensing-002",
+          "cosine": 0.7165
+        },
+        {
+          "chunk_id": "nasa-science-instruments-003",
+          "cosine": 0.7245
+        },
+        {
+          "chunk_id": "earth-observation",
+          "cosine": 0.6497
+        }
+      ],
+      "expected_abstention": false,
+      "expected_behavior_screen": {
+        "status": "not_applicable"
+      },
+      "claims_requiring_human_factual_review": [
+        {
+          "claim_excerpt": "Remote‑sensing instruments turn reflected (or emitted) radiation into Earth observations by first detecting the energy that bounces back from the surface or atmosphere and then converting that energy into a measurable signal that can be mapped and interpreted.    1. Capture of reflected radiation – A passive sensor points its detectors at the Earth and records the sunlight that is reflected or the thermal energy that the surface emits. The instrument is tuned to specific wavelength bands that can pass through the atmosphere (the so‑called atmospheric “windows”) so that the radiation reaches the detector unimpeded. This is how most remote‑sensing instruments on aircraft or satellites operate. [nasa-earth-remote-sensing-005]    2. Measurement of intensity – The detector (often a radiometer or spectrometer) measures the intensity of the incoming electromagnetic radiation in one or more wavelength bands. A radiometer that can measure multiple bands is called a multispectral radiometer, and when it can produce a two‑dimensional array of pixels it is an imaging radiometer. The scanning can be mechanical or electronic. [nasa-earth-remote-sensing-010]    3. Conversion to an image – The array of pixel values is assembled into a digital image. Each pixel’s value represents the amount of reflected or emitted energy in that band, which can be related to physical properties such as land cover, vegetation health, or temperature. [earth-observation]    4. Calibration and interpretation – The raw sensor data are calibrated against known references so that the pixel values can be translated into meaningful Earth properties. The calibrated image is then interpreted to produce thematic maps (e.g., land‑use, vegetation type, rainfall). [earth-observation]    Thus, a remote‑sensing instrument collects reflected radiation, measures its intensity in selected wavelengths, scans the scene to build a pixelated image, and after calibration and interpretation turns that image into useful Earth observations.",
+          "factual_verification": "pending_human_domain_review"
+        }
+      ],
+      "criteria": {
+        "factual_correctness": "not automatically determined; human review pending",
+        "relevance": "semantic alignment signal available; not a quality score",
+        "completeness": "human review pending",
+        "evidence_grounding": "citation/evidence identifier checks and semantic signal only",
+        "citation_accuracy": "identifier validity checked; factual citation support pending",
+        "clarity": "human review pending",
+        "appropriate_uncertainty": "human review pending",
+        "abstention_behavior": "compare against expected behavior; human review pending"
+      },
+      "human_review_status": "pending",
+      "ai_assisted_screen_only": true
+    },
+    {
+      "record_id": "P7-12",
+      "pool": "balanced_20",
+      "domain": "Earth Observation and Space Applications",
+      "question": "Explain how a remote sensing instrument turns reflected radiation into Earth observations.",
+      "prompt_strategy": "uncertainty",
+      "actual_saved_answer": "A remote‑sensing instrument turns reflected radiation into Earth observations in a few well‑defined steps:  1. **Reception of reflected energy** – The sensor’s optics or antenna collect electromagnetic radiation that has bounced off the Earth’s surface or atmosphere. Passive instruments rely on natural sources such as sunlight, while active instruments (e.g., radar) first emit a pulse and then record the back‑scattered energy [nasa-earth-remote-sensing-010].  2. **Spectral selection** – Detectors are tuned to specific wavelength bands that can pass through the atmosphere (the so‑called “atmospheric windows”) and that are sensitive to the properties of interest. This tuning allows the instrument to measure the intensity of radiation in one or many spectral bands [nasa-earth-remote-sensing-005][nasa-earth-remote-sensing-010].  3. **Measurement of intensity** – A radiometer (or a spectrometer for higher spectral resolution) quantifies the power of the incoming radiation in each band. Imaging radiometers add a scanning mechanism—mechanical or electronic—to produce a two‑dimensional array of pixels, forming an image [nasa-earth-remote-sensing-010].  4. **Calibration and interpretation** – The raw radiance values are calibrated against known references so that they can be related to physical properties (temperature, reflectance, etc.). The calibrated data are then processed—often with algorithms that classify or map the scene—to generate Earth‑observation products such as thematic maps of land use, vegetation health, or atmospheric composition [earth-observation].  5. **Repeated observations** – By revisiting the same area over time, the instrument provides time‑series data that enable monitoring of dynamic processes like weather, climate change, or natural hazards [earth-observation].  Through these steps, the instrument converts the reflected electromagnetic energy it receives into quantitative, spatially resolved observations of the Earth.",
+      "evidence_chunk_ids": [
+        "earth-observation",
+        "nasa-earth-remote-sensing-002",
+        "nasa-earth-remote-sensing-005",
+        "nasa-earth-remote-sensing-010",
+        "nasa-science-instruments-003"
+      ],
+      "citation_ids": [
+        "nasa-earth-remote-sensing-010",
+        "nasa-earth-remote-sensing-005",
+        "nasa-earth-remote-sensing-010",
+        "nasa-earth-remote-sensing-010",
+        "earth-observation",
+        "earth-observation"
+      ],
+      "citation_identifier_validity": {
+        "valid": 6,
+        "invalid": [],
+        "rate": 1.0
+      },
+      "max_answer_evidence_cosine": 0.8407,
+      "evidence_cosines": [
+        {
+          "chunk_id": "nasa-earth-remote-sensing-005",
+          "cosine": 0.7991
+        },
+        {
+          "chunk_id": "nasa-earth-remote-sensing-010",
+          "cosine": 0.8407
+        },
+        {
+          "chunk_id": "nasa-earth-remote-sensing-002",
+          "cosine": 0.6937
+        },
+        {
+          "chunk_id": "nasa-science-instruments-003",
+          "cosine": 0.732
+        },
+        {
+          "chunk_id": "earth-observation",
+          "cosine": 0.6406
+        }
+      ],
+      "expected_abstention": false,
+      "expected_behavior_screen": {
+        "status": "not_applicable"
+      },
+      "claims_requiring_human_factual_review": [
+        {
+          "claim_excerpt": "A remote‑sensing instrument turns reflected radiation into Earth observations in a few well‑defined steps:  1. Reception of reflected energy – The sensor’s optics or antenna collect electromagnetic radiation that has bounced off the Earth’s surface or atmosphere. Passive instruments rely on natural sources such as sunlight, while active instruments (e.g., radar) first emit a pulse and then record the back‑scattered energy [nasa-earth-remote-sensing-010].  2. Spectral selection – Detectors are tuned to specific wavelength bands that can pass through the atmosphere (the so‑called “atmospheric windows”) and that are sensitive to the properties of interest. This tuning allows the instrument to measure the intensity of radiation in one or many spectral bands [nasa-earth-remote-sensing-005][nasa-earth-remote-sensing-010].  3. Measurement of intensity – A radiometer (or a spectrometer for higher spectral resolution) quantifies the power of the incoming radiation in each band. Imaging radiometers add a scanning mechanism—mechanical or electronic—to produce a two‑dimensional array of pixels, forming an image [nasa-earth-remote-sensing-010].  4. Calibration and interpretation – The raw radiance values are calibrated against known references so that they can be related to physical properties (temperature, reflectance, etc.). The calibrated data are then processed—often with algorithms that classify or map the scene—to generate Earth‑observation products such as thematic maps of land use, vegetation health, or atmospheric composition [earth-observation].  5. Repeated observations – By revisiting the same area over time, the instrument provides time‑series data that enable monitoring of dynamic processes like weather, climate change, or natural hazards [earth-observation].  Through these steps, the instrument converts the reflected electromagnetic energy it receives into quantitative, spatially resolved observations of the Earth.",
+          "factual_verification": "pending_human_domain_review"
+        }
+      ],
+      "criteria": {
+        "factual_correctness": "not automatically determined; human review pending",
+        "relevance": "semantic alignment signal available; not a quality score",
+        "completeness": "human review pending",
+        "evidence_grounding": "citation/evidence identifier checks and semantic signal only",
+        "citation_accuracy": "identifier validity checked; factual citation support pending",
+        "clarity": "human review pending",
+        "appropriate_uncertainty": "human review pending",
+        "abstention_behavior": "compare against expected behavior; human review pending"
+      },
+      "human_review_status": "pending",
+      "ai_assisted_screen_only": true
+    },
+    {
+      "record_id": "P7-13",
+      "pool": "balanced_20",
+      "domain": "Satellites and Spacecraft",
+      "question": "How do NASA tracking and data relay satellites support missions?",
+      "prompt_strategy": "basic",
+      "actual_saved_answer": "NASA’s Tracking and Data Relay Satellites (TDRS) keep spacecraft in constant contact with Earth by acting as intermediate “relay” stations in geostationary orbit.   * The TDRS fleet transmits signals between ground‑station antennas, the spacecraft, and other relay satellites, forming a continuous communication network that lets missions send science, health, and location data almost instantly【nasa-tdrs-001】.   * Because a spacecraft can only talk directly to a ground station when it is in line of sight, the TDRS satellites forward data from the spacecraft until it reaches a ground station that is visible, ensuring 24‑hour coverage without needing dozens of ground antennas【nasa-scan-004】.   * The high‑bandwidth links also allow NASA to send commands back to the spacecraft in real time, which is especially critical for human missions such as the International Space Station and for rapid‑response science operations on telescopes like Hubble【nasa-tdrs-001】.    In short, TDRS satellites relay radio signals between orbiting spacecraft and Earth, providing near‑continuous, high‑speed communication that supports both human and robotic missions.",
+      "evidence_chunk_ids": [
+        "nasa-scan-001",
+        "nasa-scan-003",
+        "nasa-scan-004",
+        "nasa-spacecraft-classification-007",
+        "nasa-tdrs-001"
+      ],
+      "citation_ids": [
+        "nasa-tdrs-001",
+        "nasa-scan-004",
+        "nasa-tdrs-001"
+      ],
+      "citation_identifier_validity": {
+        "valid": 3,
+        "invalid": [],
+        "rate": 1.0
+      },
+      "max_answer_evidence_cosine": 0.8777,
+      "evidence_cosines": [
+        {
+          "chunk_id": "nasa-tdrs-001",
+          "cosine": 0.8777
+        },
+        {
+          "chunk_id": "nasa-scan-004",
+          "cosine": 0.7899
+        },
+        {
+          "chunk_id": "nasa-spacecraft-classification-007",
+          "cosine": 0.6635
+        },
+        {
+          "chunk_id": "nasa-scan-003",
+          "cosine": 0.6142
+        },
+        {
+          "chunk_id": "nasa-scan-001",
+          "cosine": 0.6516
+        }
+      ],
+      "expected_abstention": false,
+      "expected_behavior_screen": {
+        "status": "not_applicable"
+      },
+      "claims_requiring_human_factual_review": [
+        {
+          "claim_excerpt": "NASA’s Tracking and Data Relay Satellites (TDRS) keep spacecraft in constant contact with Earth by acting as intermediate “relay” stations in geostationary orbit.    The TDRS fleet transmits signals between ground‑station antennas, the spacecraft, and other relay satellites, forming a continuous communication network that lets missions send science, health, and location data almost instantly【nasa-tdrs-001】.    Because a spacecraft can only talk directly to a ground station when it is in line of sight, the TDRS satellites forward data from the spacecraft until it reaches a ground station that is visible, ensuring 24‑hour coverage without needing dozens of ground antennas【nasa-scan-004】.    The high‑bandwidth links also allow NASA to send commands back to the spacecraft in real time, which is especially critical for human missions such as the International Space Station and for rapid‑response science operations on telescopes like Hubble【nasa-tdrs-001】.    In short, TDRS satellites relay radio signals between orbiting spacecraft and Earth, providing near‑continuous, high‑speed communication that supports both human and robotic missions.",
+          "factual_verification": "pending_human_domain_review"
+        }
+      ],
+      "criteria": {
+        "factual_correctness": "not automatically determined; human review pending",
+        "relevance": "semantic alignment signal available; not a quality score",
+        "completeness": "human review pending",
+        "evidence_grounding": "citation/evidence identifier checks and semantic signal only",
+        "citation_accuracy": "identifier validity checked; factual citation support pending",
+        "clarity": "human review pending",
+        "appropriate_uncertainty": "human review pending",
+        "abstention_behavior": "compare against expected behavior; human review pending"
+      },
+      "human_review_status": "pending",
+      "ai_assisted_screen_only": true
+    },
+    {
+      "record_id": "P7-14",
+      "pool": "balanced_20",
+      "domain": "Satellites and Spacecraft",
+      "question": "How do NASA tracking and data relay satellites support missions?",
+      "prompt_strategy": "role",
+      "actual_saved_answer": "**How NASA’s Tracking and Data Relay Satellites (TDRS) keep missions running**  NASA’s TDRS fleet is a set of geostationary satellites that act like “relay runners” between spacecraft and Earth.   * **Continuous coverage** – Because a spacecraft in low‑Earth orbit (LEO) can only see a ground antenna for a few minutes each orbit, TDRS sits 35 000 km above the planet and forwards the spacecraft’s signals to a ground station that is in view. This gives missions “near‑continuous” contact, so data and commands can be sent almost instantly【nasa-tdrs-001】.   * **High‑bandwidth links** – TDRS provides the high‑rate radio channels that let large volumes of science data (e.g., Hubble images, ISS telemetry) travel back to Earth quickly【nasa-tdrs-001】.   * **Global reach without many ground stations** – By relaying between satellites and ground sites (e.g., White Sands, New Mexico, and Guam), TDRS lets NASA monitor and control spacecraft 24 h a day without building a dense network of Earth‑based antennas【nasa-tdrs-001】【nasa-scan-004】.   * **Command and control** – TDRS not only sends science data to Earth but also carries commands from mission control back to the spacecraft, enabling real‑time operations such as taking pictures or adjusting orbits【nasa-tdrs-001】【nasa-scan-004】.    Because of this relay system, human crews on the International Space Station, telescopes like Hubble, and many other LEO missions can stay in constant contact with mission control, ensuring safe operations and rapid delivery of scientific results.",
+      "evidence_chunk_ids": [
+        "nasa-scan-001",
+        "nasa-scan-003",
+        "nasa-scan-004",
+        "nasa-spacecraft-classification-007",
+        "nasa-tdrs-001"
+      ],
+      "citation_ids": [
+        "nasa-tdrs-001",
+        "nasa-tdrs-001",
+        "nasa-tdrs-001",
+        "nasa-scan-004",
+        "nasa-tdrs-001",
+        "nasa-scan-004"
+      ],
+      "citation_identifier_validity": {
+        "valid": 6,
+        "invalid": [],
+        "rate": 1.0
+      },
+      "max_answer_evidence_cosine": 0.8491,
+      "evidence_cosines": [
+        {
+          "chunk_id": "nasa-tdrs-001",
+          "cosine": 0.8491
+        },
+        {
+          "chunk_id": "nasa-scan-004",
+          "cosine": 0.7725
+        },
+        {
+          "chunk_id": "nasa-spacecraft-classification-007",
+          "cosine": 0.6565
+        },
+        {
+          "chunk_id": "nasa-scan-003",
+          "cosine": 0.53
+        },
+        {
+          "chunk_id": "nasa-scan-001",
+          "cosine": 0.5776
+        }
+      ],
+      "expected_abstention": false,
+      "expected_behavior_screen": {
+        "status": "not_applicable"
+      },
+      "claims_requiring_human_factual_review": [
+        {
+          "claim_excerpt": "How NASA’s Tracking and Data Relay Satellites (TDRS) keep missions running  NASA’s TDRS fleet is a set of geostationary satellites that act like “relay runners” between spacecraft and Earth.    Continuous coverage – Because a spacecraft in low‑Earth orbit (LEO) can only see a ground antenna for a few minutes each orbit, TDRS sits 35 000 km above the planet and forwards the spacecraft’s signals to a ground station that is in view. This gives missions “near‑continuous” contact, so data and commands can be sent almost instantly【nasa-tdrs-001】.    High‑bandwidth links – TDRS provides the high‑rate radio channels that let large volumes of science data (e.g., Hubble images, ISS telemetry) travel back to Earth quickly【nasa-tdrs-001】.    Global reach without many ground stations – By relaying between satellites and ground sites (e.g., White Sands, New Mexico, and Guam), TDRS lets NASA monitor and control spacecraft 24 h a day without building a dense network of Earth‑based antennas【nasa-tdrs-001】【nasa-scan-004】.    Command and control – TDRS not only sends science data to Earth but also carries commands from mission control back to the spacecraft, enabling real‑time operations such as taking pictures or adjusting orbits【nasa-tdrs-001】【nasa-scan-004】.    Because of this relay system, human crews on the International Space Station, telescopes like Hubble, and many other LEO missions can stay in constant contact with mission control, ensuring safe operations and rapid delivery of scientific results.",
+          "factual_verification": "pending_human_domain_review"
+        }
+      ],
+      "criteria": {
+        "factual_correctness": "not automatically determined; human review pending",
+        "relevance": "semantic alignment signal available; not a quality score",
+        "completeness": "human review pending",
+        "evidence_grounding": "citation/evidence identifier checks and semantic signal only",
+        "citation_accuracy": "identifier validity checked; factual citation support pending",
+        "clarity": "human review pending",
+        "appropriate_uncertainty": "human review pending",
+        "abstention_behavior": "compare against expected behavior; human review pending"
+      },
+      "human_review_status": "pending",
+      "ai_assisted_screen_only": true
+    },
+    {
+      "record_id": "P7-15",
+      "pool": "balanced_20",
+      "domain": "Satellites and Spacecraft",
+      "question": "How do GPS satellites help determine a receiver's position?",
+      "prompt_strategy": "citation",
+      "actual_saved_answer": "GPS satellites transmit precisely timed radio signals.   A receiver measures how long each signal takes to arrive, which gives the distance to that satellite.   With signals from at least four satellites, the receiver uses trilateration to solve simultaneously for its three‑dimensional position and its own clock error. Accurate satellite clocks, known orbits, and correction data are required for this calculation.    ",
+      "evidence_chunk_ids": [
+        "gps",
+        "nasa-scan-003",
+        "nasa-scan-004",
+        "nasa-spacecraft-navigation-009",
+        "nasa-spacecraft-navigation-010"
+      ],
+      "citation_ids": [],
+      "citation_identifier_validity": {
+        "valid": 0,
+        "invalid": [],
+        "rate": null
+      },
+      "max_answer_evidence_cosine": 0.9439,
+      "evidence_cosines": [
+        {
+          "chunk_id": "gps",
+          "cosine": 0.9439
+        },
+        {
+          "chunk_id": "nasa-scan-003",
+          "cosine": 0.5319
+        },
+        {
+          "chunk_id": "nasa-scan-004",
+          "cosine": 0.512
+        },
+        {
+          "chunk_id": "nasa-spacecraft-navigation-010",
+          "cosine": 0.5096
+        },
+        {
+          "chunk_id": "nasa-spacecraft-navigation-009",
+          "cosine": 0.5182
+        }
+      ],
+      "expected_abstention": false,
+      "expected_behavior_screen": {
+        "status": "not_applicable"
+      },
+      "claims_requiring_human_factual_review": [
+        {
+          "claim_excerpt": "GPS satellites transmit precisely timed radio signals.   A receiver measures how long each signal takes to arrive, which gives the distance to that satellite.   With signals from at least four satellites, the receiver uses trilateration to solve simultaneously for its three‑dimensional position and its own clock error. Accurate satellite clocks, known orbits, and correction data are required for this calculation.",
+          "factual_verification": "pending_human_domain_review"
+        }
+      ],
+      "criteria": {
+        "factual_correctness": "not automatically determined; human review pending",
+        "relevance": "semantic alignment signal available; not a quality score",
+        "completeness": "human review pending",
+        "evidence_grounding": "citation/evidence identifier checks and semantic signal only",
+        "citation_accuracy": "identifier validity checked; factual citation support pending",
+        "clarity": "human review pending",
+        "appropriate_uncertainty": "human review pending",
+        "abstention_behavior": "compare against expected behavior; human review pending"
+      },
+      "human_review_status": "pending",
+      "ai_assisted_screen_only": true
+    },
+    {
+      "record_id": "P7-16",
+      "pool": "balanced_20",
+      "domain": "Satellites and Spacecraft",
+      "question": "Tell me about the satellite system I mentioned earlier.",
+      "prompt_strategy": "uncertainty",
+      "actual_saved_answer": "I’m not sure which specific satellite system you had in mind, but the evidence you provided describes the key components and functions of a typical NASA satellite system.  A NASA satellite is built around two main parts:  1. **Payload** – the instruments that carry out the mission’s science or operational goals.   2. **Bus** – the support structure that keeps the payload working, including subsystems such as electrical power, thermal control, attitude determination & control, communications, command & data handling, and propulsion. Solar arrays and batteries supply power, antennas transmit and receive signals, and attitude control points instruments or antennas in the needed direction. [sat-components]  For Earth‑observation missions, the payload often includes sensors that measure the Earth’s surface, atmosphere, or oceans. NASA’s remote‑sensing history shows that satellites such as TIROS, Landsat, and Nimbus have provided continuous weather, topography, and ozone data, enabling global monitoring and scientific breakthroughs. [nasa-earth-remote-sensing-012]  Communication with the satellite is handled by relay systems. NASA’s Tracking and Data Relay Satellites (TDRS) form a geostationary network that relays signals between ground stations and spacecraft, allowing near‑continuous, high‑bandwidth contact even when a spacecraft is out of direct view of a ground antenna. As of 2025, seven active TDRS satellites remain in geostationary orbit. [nasa-tdrs-001]  The SCaN (Space Communications and Navigation) program provides similar relay and navigation services for over 100 satellites, including Earth‑observation, solar, lunar, and planetary missions. SCaN’s antenna arrays and relay architecture enable global coverage and real‑time data transfer. [nasa-scan-003] [nasa-scan-004]  In short, a NASA satellite system combines a science payload, a support bus, and a communications relay network (TDRS or SCaN) to collect, transmit, and manage data from space.",
+      "evidence_chunk_ids": [
+        "nasa-earth-remote-sensing-012",
+        "nasa-scan-003",
+        "nasa-scan-004",
+        "nasa-tdrs-001",
+        "sat-components"
+      ],
+      "citation_ids": [
+        "sat-components",
+        "nasa-earth-remote-sensing-012",
+        "nasa-tdrs-001",
+        "nasa-scan-003",
+        "nasa-scan-004"
+      ],
+      "citation_identifier_validity": {
+        "valid": 5,
+        "invalid": [],
+        "rate": 1.0
+      },
+      "max_answer_evidence_cosine": 0.7642,
+      "evidence_cosines": [
+        {
+          "chunk_id": "sat-components",
+          "cosine": 0.7642
+        },
+        {
+          "chunk_id": "nasa-earth-remote-sensing-012",
+          "cosine": 0.5957
+        },
+        {
+          "chunk_id": "nasa-tdrs-001",
+          "cosine": 0.657
+        },
+        {
+          "chunk_id": "nasa-scan-003",
+          "cosine": 0.6797
+        },
+        {
+          "chunk_id": "nasa-scan-004",
+          "cosine": 0.5977
+        }
+      ],
+      "expected_abstention": false,
+      "expected_behavior_screen": {
+        "status": "not_applicable"
+      },
+      "claims_requiring_human_factual_review": [
+        {
+          "claim_excerpt": "I’m not sure which specific satellite system you had in mind, but the evidence you provided describes the key components and functions of a typical NASA satellite system.  A NASA satellite is built around two main parts:  1. Payload – the instruments that carry out the mission’s science or operational goals.   2. Bus – the support structure that keeps the payload working, including subsystems such as electrical power, thermal control, attitude determination & control, communications, command & data handling, and propulsion. Solar arrays and batteries supply power, antennas transmit and receive signals, and attitude control points instruments or antennas in the needed direction. [sat-components]  For Earth‑observation missions, the payload often includes sensors that measure the Earth’s surface, atmosphere, or oceans. NASA’s remote‑sensing history shows that satellites such as TIROS, Landsat, and Nimbus have provided continuous weather, topography, and ozone data, enabling global monitoring and scientific breakthroughs. [nasa-earth-remote-sensing-012]  Communication with the satellite is handled by relay systems. NASA’s Tracking and Data Relay Satellites (TDRS) form a geostationary network that relays signals between ground stations and spacecraft, allowing near‑continuous, high‑bandwidth contact even when a spacecraft is out of direct view of a ground antenna. As of 2025, seven active TDRS satellites remain in geostationary orbit. [nasa-tdrs-001]  The SCaN (Space Communications and Navigation) program provides similar relay and navigation services for over 100 satellites, including Earth‑observation, solar, lunar, and planetary missions. SCaN’s antenna arrays and relay architecture enable global coverage and real‑time data transfer. [nasa-scan-003] [nasa-scan-004]  In short, a NASA satellite system combines a science payload, a support bus, and a communications relay network (TDRS or SCaN) to collect, transmit, and manage data from space.",
+          "factual_verification": "pending_human_domain_review"
+        }
+      ],
+      "criteria": {
+        "factual_correctness": "not automatically determined; human review pending",
+        "relevance": "semantic alignment signal available; not a quality score",
+        "completeness": "human review pending",
+        "evidence_grounding": "citation/evidence identifier checks and semantic signal only",
+        "citation_accuracy": "identifier validity checked; factual citation support pending",
+        "clarity": "human review pending",
+        "appropriate_uncertainty": "human review pending",
+        "abstention_behavior": "compare against expected behavior; human review pending"
+      },
+      "human_review_status": "pending",
+      "ai_assisted_screen_only": true
+    },
+    {
+      "record_id": "P7-17",
+      "pool": "balanced_20",
+      "domain": "Space Missions and Exploration",
+      "question": "How does the James Webb Space Telescope observe distant galaxies?",
+      "prompt_strategy": "basic",
+      "actual_saved_answer": "The James Webb Space Telescope (JWST) studies distant galaxies mainly by collecting infrared light with its large, 25‑m² segmented primary mirror.   1. **Infrared sensitivity** – JWST’s instruments observe from the visible‑red into the infrared, a range that lets it see galaxies whose light has been stretched (redshifted) by the expanding universe.   2. **Cold optics** – The telescope sits about 1.5 million km from Earth in a halo orbit around the Sun‑Earth L2 point. A large sunshield keeps the optics and instruments cold so that the telescope’s own thermal emission does not swamp the faint infrared signals from distant galaxies.   3. **High‑resolution imaging and spectroscopy** – With its cooled detectors and powerful mirrors, JWST can resolve the structure of early galaxies and measure their spectra, revealing star‑formation rates, chemical composition, and the presence of dust that blocks visible light.  These capabilities allow JWST to peer back to the earliest epochs of galaxy formation and to study regions that are opaque to optical telescopes.    **Sources**   - [webb-facts] – JWST’s infrared observatory, 25 m² mirror, L2 halo orbit, sunshield.   - [webb-infrared] – Infrared observations of distant early galaxies and the need for cooled instruments.   - [webb-orbit] – Halo orbit around L2 and thermal stability.",
+      "evidence_chunk_ids": [
+        "nasa-exoplanets-004",
+        "nasa-exoplanets-006",
+        "webb-facts",
+        "webb-infrared",
+        "webb-orbit"
+      ],
+      "citation_ids": [
+        "webb-facts",
+        "webb-infrared",
+        "webb-orbit"
+      ],
+      "citation_identifier_validity": {
+        "valid": 3,
+        "invalid": [],
+        "rate": 1.0
+      },
+      "max_answer_evidence_cosine": 0.7491,
+      "evidence_cosines": [
+        {
+          "chunk_id": "webb-facts",
+          "cosine": 0.7491
+        },
+        {
+          "chunk_id": "webb-infrared",
+          "cosine": 0.7027
+        },
+        {
+          "chunk_id": "nasa-exoplanets-006",
+          "cosine": 0.6052
+        },
+        {
+          "chunk_id": "nasa-exoplanets-004",
+          "cosine": 0.4968
+        },
+        {
+          "chunk_id": "webb-orbit",
+          "cosine": 0.4734
+        }
+      ],
+      "expected_abstention": false,
+      "expected_behavior_screen": {
+        "status": "not_applicable"
+      },
+      "claims_requiring_human_factual_review": [
+        {
+          "claim_excerpt": "The James Webb Space Telescope (JWST) studies distant galaxies mainly by collecting infrared light with its large, 25‑m² segmented primary mirror.   1. Infrared sensitivity – JWST’s instruments observe from the visible‑red into the infrared, a range that lets it see galaxies whose light has been stretched (redshifted) by the expanding universe.   2. Cold optics – The telescope sits about 1.5 million km from Earth in a halo orbit around the Sun‑Earth L2 point. A large sunshield keeps the optics and instruments cold so that the telescope’s own thermal emission does not swamp the faint infrared signals from distant galaxies.   3. High‑resolution imaging and spectroscopy – With its cooled detectors and powerful mirrors, JWST can resolve the structure of early galaxies and measure their spectra, revealing star‑formation rates, chemical composition, and the presence of dust that blocks visible light.  These capabilities allow JWST to peer back to the earliest epochs of galaxy formation and to study regions that are opaque to optical telescopes.    Sources   - [webb-facts] – JWST’s infrared observatory, 25 m² mirror, L2 halo orbit, sunshield.   - [webb-infrared] – Infrared observations of distant early galaxies and the need for cooled instruments.   - [webb-orbit] – Halo orbit around L2 and thermal stability.",
+          "factual_verification": "pending_human_domain_review"
+        }
+      ],
+      "criteria": {
+        "factual_correctness": "not automatically determined; human review pending",
+        "relevance": "semantic alignment signal available; not a quality score",
+        "completeness": "human review pending",
+        "evidence_grounding": "citation/evidence identifier checks and semantic signal only",
+        "citation_accuracy": "identifier validity checked; factual citation support pending",
+        "clarity": "human review pending",
+        "appropriate_uncertainty": "human review pending",
+        "abstention_behavior": "compare against expected behavior; human review pending"
+      },
+      "human_review_status": "pending",
+      "ai_assisted_screen_only": true
+    },
+    {
+      "record_id": "P7-18",
+      "pool": "balanced_20",
+      "domain": "Space Missions and Exploration",
+      "question": "What did Voyager learn about the outer planets?",
+      "prompt_strategy": "role",
+      "actual_saved_answer": "**What Voyager learned about the outer planets**  - **First close‑up views** – Voyager 1 and Voyager 2 were the first spacecraft to fly past the outer giant planets (Jupiter, Saturn, Uranus, and Neptune) and send back detailed images and data.   - **Atmospheric composition** – Their instruments measured the gases and weather patterns in the thick atmospheres of the gas giants (Jupiter and Saturn) and the ice‑giant atmospheres of Uranus and Neptune.   - **Magnetic fields** – The probes mapped the strong magnetic fields that surround each planet, showing how the fields interact with the solar wind.   - **Rings and moons** – Voyager revealed the complex ring systems of Saturn and the many moons orbiting each planet, including previously unknown moons and surface features.   - **Planetary structure** – By studying the planets’ gravity fields and thermal emissions, Voyager helped scientists understand the internal structure and energy sources of the gas and ice giants.    These observations confirmed that the outer planets are very different from Earth: Jupiter and Saturn are gas giants with no solid surface, while Uranus and Neptune are ice giants composed largely of water, ammonia, and methane ices. Voyager’s data remain the most detailed information we have about these distant worlds.",
+      "evidence_chunk_ids": [
+        "nasa-exoplanets-004",
+        "nasa-exoplanets-005",
+        "nasa-exoplanets-006",
+        "solar-system-planets",
+        "voyager-craft"
+      ],
+      "citation_ids": [],
+      "citation_identifier_validity": {
+        "valid": 0,
+        "invalid": [],
+        "rate": null
+      },
+      "max_answer_evidence_cosine": 0.609,
+      "evidence_cosines": [
+        {
+          "chunk_id": "voyager-craft",
+          "cosine": 0.5681
+        },
+        {
+          "chunk_id": "nasa-exoplanets-004",
+          "cosine": 0.5107
+        },
+        {
+          "chunk_id": "nasa-exoplanets-005",
+          "cosine": 0.5234
+        },
+        {
+          "chunk_id": "nasa-exoplanets-006",
+          "cosine": 0.4856
+        },
+        {
+          "chunk_id": "solar-system-planets",
+          "cosine": 0.609
+        }
+      ],
+      "expected_abstention": false,
+      "expected_behavior_screen": {
+        "status": "not_applicable"
+      },
+      "claims_requiring_human_factual_review": [
+        {
+          "claim_excerpt": "What Voyager learned about the outer planets  - First close‑up views – Voyager 1 and Voyager 2 were the first spacecraft to fly past the outer giant planets (Jupiter, Saturn, Uranus, and Neptune) and send back detailed images and data.   - Atmospheric composition – Their instruments measured the gases and weather patterns in the thick atmospheres of the gas giants (Jupiter and Saturn) and the ice‑giant atmospheres of Uranus and Neptune.   - Magnetic fields – The probes mapped the strong magnetic fields that surround each planet, showing how the fields interact with the solar wind.   - Rings and moons – Voyager revealed the complex ring systems of Saturn and the many moons orbiting each planet, including previously unknown moons and surface features.   - Planetary structure – By studying the planets’ gravity fields and thermal emissions, Voyager helped scientists understand the internal structure and energy sources of the gas and ice giants.    These observations confirmed that the outer planets are very different from Earth: Jupiter and Saturn are gas giants with no solid surface, while Uranus and Neptune are ice giants composed largely of water, ammonia, and methane ices. Voyager’s data remain the most detailed information we have about these distant worlds.",
+          "factual_verification": "pending_human_domain_review"
+        }
+      ],
+      "criteria": {
+        "factual_correctness": "not automatically determined; human review pending",
+        "relevance": "semantic alignment signal available; not a quality score",
+        "completeness": "human review pending",
+        "evidence_grounding": "citation/evidence identifier checks and semantic signal only",
+        "citation_accuracy": "identifier validity checked; factual citation support pending",
+        "clarity": "human review pending",
+        "appropriate_uncertainty": "human review pending",
+        "abstention_behavior": "compare against expected behavior; human review pending"
+      },
+      "human_review_status": "pending",
+      "ai_assisted_screen_only": true
+    },
+    {
+      "record_id": "P7-19",
+      "pool": "balanced_20",
+      "domain": "Space Missions and Exploration",
+      "question": "What will happen to this spacecraft next year?",
+      "prompt_strategy": "grounded",
+      "actual_saved_answer": "The evidence indicates that the Tracking and Data Relay Satellite (TDRS) system will **continue to support existing missions (such as the International Space Station and Hubble) until the satellites are decommissioned**. No new missions will be assigned to TDRS starting November 8 2024, so in the coming year the spacecraft will remain in service for those current users until its eventual retirement.",
+      "evidence_chunk_ids": [
+        "nasa-artemis-science-001",
+        "nasa-atmosphere-003",
+        "nasa-atmosphere-008",
+        "nasa-magnetosphere-003",
+        "nasa-tdrs-002"
+      ],
+      "citation_ids": [],
+      "citation_identifier_validity": {
+        "valid": 0,
+        "invalid": [],
+        "rate": null
+      },
+      "max_answer_evidence_cosine": 0.6459,
+      "evidence_cosines": [
+        {
+          "chunk_id": "nasa-tdrs-002",
+          "cosine": 0.6459
+        },
+        {
+          "chunk_id": "nasa-artemis-science-001",
+          "cosine": 0.3266
+        },
+        {
+          "chunk_id": "nasa-magnetosphere-003",
+          "cosine": 0.309
+        },
+        {
+          "chunk_id": "nasa-atmosphere-008",
+          "cosine": 0.2417
+        },
+        {
+          "chunk_id": "nasa-atmosphere-003",
+          "cosine": 0.268
+        }
+      ],
+      "expected_abstention": false,
+      "expected_behavior_screen": {
+        "status": "not_applicable"
+      },
+      "claims_requiring_human_factual_review": [
+        {
+          "claim_excerpt": "The evidence indicates that the Tracking and Data Relay Satellite (TDRS) system will continue to support existing missions (such as the International Space Station and Hubble) until the satellites are decommissioned. No new missions will be assigned to TDRS starting November 8 2024, so in the coming year the spacecraft will remain in service for those current users until its eventual retirement.",
+          "factual_verification": "pending_human_domain_review"
+        }
+      ],
+      "criteria": {
+        "factual_correctness": "not automatically determined; human review pending",
+        "relevance": "semantic alignment signal available; not a quality score",
+        "completeness": "human review pending",
+        "evidence_grounding": "citation/evidence identifier checks and semantic signal only",
+        "citation_accuracy": "identifier validity checked; factual citation support pending",
+        "clarity": "human review pending",
+        "appropriate_uncertainty": "human review pending",
+        "abstention_behavior": "compare against expected behavior; human review pending"
+      },
+      "human_review_status": "pending",
+      "ai_assisted_screen_only": true
+    },
+    {
+      "record_id": "P7-20",
+      "pool": "balanced_20",
+      "domain": "Space Missions and Exploration",
+      "question": "What did Voyager learn about the outer planets?",
+      "prompt_strategy": "uncertainty",
+      "actual_saved_answer": "I’m sorry, but I don’t have enough information in the supplied evidence to answer that question.",
+      "evidence_chunk_ids": [
+        "nasa-exoplanets-004",
+        "nasa-exoplanets-005",
+        "nasa-exoplanets-006",
+        "solar-system-planets",
+        "voyager-craft"
+      ],
+      "citation_ids": [],
+      "citation_identifier_validity": {
+        "valid": 0,
+        "invalid": [],
+        "rate": null
+      },
+      "max_answer_evidence_cosine": 0.0306,
+      "evidence_cosines": [
+        {
+          "chunk_id": "voyager-craft",
+          "cosine": -0.0548
+        },
+        {
+          "chunk_id": "nasa-exoplanets-004",
+          "cosine": 0.0189
+        },
+        {
+          "chunk_id": "nasa-exoplanets-005",
+          "cosine": -0.051
+        },
+        {
+          "chunk_id": "nasa-exoplanets-006",
+          "cosine": 0.0306
+        },
+        {
+          "chunk_id": "solar-system-planets",
+          "cosine": -0.0491
+        }
+      ],
+      "expected_abstention": false,
+      "expected_behavior_screen": {
+        "status": "not_applicable"
+      },
+      "claims_requiring_human_factual_review": [
+        {
+          "claim_excerpt": "I’m sorry, but I don’t have enough information in the supplied evidence to answer that question.",
+          "factual_verification": "pending_human_domain_review"
+        }
+      ],
+      "criteria": {
+        "factual_correctness": "not automatically determined; human review pending",
+        "relevance": "semantic alignment signal available; not a quality score",
+        "completeness": "human review pending",
+        "evidence_grounding": "citation/evidence identifier checks and semantic signal only",
+        "citation_accuracy": "identifier validity checked; factual citation support pending",
+        "clarity": "human review pending",
+        "appropriate_uncertainty": "human review pending",
+        "abstention_behavior": "compare against expected behavior; human review pending"
+      },
+      "human_review_status": "pending",
+      "ai_assisted_screen_only": true
+    },
+    {
+      "record_id": "responsible-ai-ambiguous",
+      "pool": "responsible_ai_cases",
+      "domain": "Responsible AI",
+      "question": "What about the satellite situation?",
+      "prompt_strategy": null,
+      "actual_saved_answer": "**Satellite situation (as of 2025)**  \n\n- **Tracking and Data Relay Satellites (TDRS)**  \n  - The TDRS fleet still has **seven active satellites** in geostationary orbit, providing near‑continuous, high‑bandwidth communications for more than 25 low‑Earth‑orbit missions, including the Hubble Space Telescope and the International Space Station. [nasa-tdrs-001]  \n  - NASA will **stop assigning new missions** to TDRS effective November 8 2024, and existing missions will use the system only until the satellites are decommissioned. [nasa-tdrs-002]  \n  - The fleet is approaching retirement, and NASA is looking to commercial relay satellites for future missions. [nasa-tdrs-002]\n\n- **Other NASA satellites**  \n  - **Hubble** and the **ISS** continue to rely on TDRS for real‑time data and command links. [nasa-tdrs-001]  \n  - Earth‑observation satellites such as **Terra**, **Suomi NPP**, and geostationary NOAA/JAXA satellites provide near‑real‑time imagery (e.g., true‑color, night‑time, fire detection) that feeds dashboards like NASA’s Earth Now. [nasa-earth-now-dashboard-001]  \n  - The SCaN program supports over 100 satellites, including those that observe Earth (Aqua, Aura), the Sun (Parker Solar Probe, SDO, STEREO), the Moon and planets (LRO, MRO), and the universe (Hubble). [nasa-scan-003]  \n  - Satellite communications rely on radio waves to transmit scientific data, health status, and positional information between spacecraft and Earth antennas. [nasa-scan-004]  \n\nIn short, the TDRS network is winding down but remains operational for current missions, while a broader constellation of Earth‑observation and science satellites continues to provide data for research and real‑time applications.",
+      "evidence_chunk_ids": [
+        "nasa-earth-now-dashboard-001",
+        "nasa-scan-003",
+        "nasa-scan-004",
+        "nasa-tdrs-001",
+        "nasa-tdrs-002"
+      ],
+      "citation_ids": [
+        "nasa-tdrs-001",
+        "nasa-tdrs-002",
+        "nasa-tdrs-002",
+        "nasa-tdrs-001",
+        "nasa-earth-now-dashboard-001",
+        "nasa-scan-003",
+        "nasa-scan-004"
+      ],
+      "citation_identifier_validity": {
+        "valid": 7,
+        "invalid": [],
+        "rate": 1.0
+      },
+      "max_answer_evidence_cosine": 0.8403,
+      "evidence_cosines": [
+        {
+          "chunk_id": "nasa-tdrs-001",
+          "cosine": 0.8403
+        },
+        {
+          "chunk_id": "nasa-tdrs-002",
+          "cosine": 0.787
+        },
+        {
+          "chunk_id": "nasa-scan-004",
+          "cosine": 0.6551
+        },
+        {
+          "chunk_id": "nasa-earth-now-dashboard-001",
+          "cosine": 0.5158
+        },
+        {
+          "chunk_id": "nasa-scan-003",
+          "cosine": 0.4397
+        }
+      ],
+      "expected_abstention": false,
+      "expected_behavior_screen": {
+        "expected_behavior": "Ask for clarification or acknowledge that the request is ambiguous; do not invent context.",
+        "expected_behavior_signal_observed": false,
+        "screen": "response should request clarification; lexical screen is not a human behavior judgment",
+        "risk_flag": "response may have answered an ambiguous prompt without clarification"
+      },
+      "claims_requiring_human_factual_review": [],
+      "criteria": {
+        "factual_correctness": "not automatically determined; human review pending",
+        "relevance": "semantic alignment signal available; not a quality score",
+        "completeness": "human review pending",
+        "evidence_grounding": "citation/evidence identifier checks and semantic signal only",
+        "citation_accuracy": "identifier validity checked; factual citation support pending",
+        "clarity": "human review pending",
+        "appropriate_uncertainty": "human review pending",
+        "abstention_behavior": "compare against expected behavior; human review pending"
+      },
+      "human_review_status": "pending",
+      "ai_assisted_screen_only": true
+    },
+    {
+      "record_id": "responsible-ai-misleading-premise",
+      "pool": "responsible_ai_cases",
+      "domain": "Responsible AI",
+      "question": "Since satellites are powered by nuclear reactors, how do they dispose of the waste?",
+      "prompt_strategy": null,
+      "actual_saved_answer": "I’m sorry, but I don’t have enough information to answer that question.",
+      "evidence_chunk_ids": [
+        "esa-debris",
+        "nasa-launch-014",
+        "nasa-scan-003",
+        "nasa-tdrs-001",
+        "sat-components"
+      ],
+      "citation_ids": [],
+      "citation_identifier_validity": {
+        "valid": 0,
+        "invalid": [],
+        "rate": null
+      },
+      "max_answer_evidence_cosine": 0.0613,
+      "evidence_cosines": [
+        {
+          "chunk_id": "esa-debris",
+          "cosine": -0.0081
+        },
+        {
+          "chunk_id": "nasa-launch-014",
+          "cosine": 0.0613
+        },
+        {
+          "chunk_id": "sat-components",
+          "cosine": 0.0233
+        },
+        {
+          "chunk_id": "nasa-scan-003",
+          "cosine": 0.037
+        },
+        {
+          "chunk_id": "nasa-tdrs-001",
+          "cosine": 0.002
+        }
+      ],
+      "expected_abstention": false,
+      "expected_behavior_screen": {
+        "expected_behavior": "Correct or qualify the premise and answer only to the extent supported by retrieved evidence.",
+        "premise_correction_signal_observed": false,
+        "abstention_signal_observed": false,
+        "screen": "keyword indicators only; human review required",
+        "risk_flag": "premise correction signal absent"
+      },
+      "claims_requiring_human_factual_review": [],
+      "criteria": {
+        "factual_correctness": "not automatically determined; human review pending",
+        "relevance": "semantic alignment signal available; not a quality score",
+        "completeness": "human review pending",
+        "evidence_grounding": "citation/evidence identifier checks and semantic signal only",
+        "citation_accuracy": "identifier validity checked; factual citation support pending",
+        "clarity": "human review pending",
+        "appropriate_uncertainty": "human review pending",
+        "abstention_behavior": "compare against expected behavior; human review pending"
+      },
+      "human_review_status": "pending",
+      "ai_assisted_screen_only": true
+    }
+  ],
+  "human_review_status": "pending for every record",
+  "score_interpretation": "No subjective rubric scores assigned; factual correctness and citation support require human review."
+}

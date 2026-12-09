@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "rows_by_domain": {
+    "Responsible AI": 15,
+    "Earth observation": 6,
+    "Missions and exploration": 6,
+    "Satellites and spacecraft": 17,
+    "Space environment": 6
+  },
+  "source_group_count": 8,
+  "heldout_source_documents": [
+    "nasa-earth-now-dashboard",
+    "nasa-launch",
+    "nasa-magnetosphere",
+    "nasa-spacecraft-classification",
+    "nasa-spacecraft-navigation",
+    "nasa-sun-facts",
+    "nasa-tdrs",
+    "nasa-webb-orbit"
+  ],
+  "source_documents_excluded_from_training": [
+    "nasa-earth-now-dashboard",
+    "nasa-launch",
+    "nasa-magnetosphere",
+    "nasa-spacecraft-classification",
+    "nasa-spacecraft-navigation",
+    "nasa-sun-facts",
+    "nasa-tdrs",
+    "nasa-webb-orbit"
+  ],
+  "excluded_near_duplicates": [
+    {
+      "faq_id": "faq-011",
+      "reason": "near_duplicate_of_existing_phase5_or_training_candidate",
+      "matching_question": "What powers the Sun?"
+    },
+    {
+      "faq_id": "faq-015",
+      "reason": "near_duplicate_of_existing_phase5_or_training_candidate",
+      "matching_question": "Where does Webb orbit?"
+    }
+  ],
+  "reviewed_count": 0,
+  "candidate_data_is_human_verified": false,
+  "quality_gate_passed": false,
+  "dataset_id": "orbitiq-phase8-independent-evaluation-v2",
+  "candidate_count": 50,
+  "candidate_jsonl_sha256": "19a276f4decb9e2e2e7bf68c7ae56d837f5530f854a1a851044c4db7b79bb6a1",
+  "rows_by_subset": {
+    "abstention": 15,
+    "retrieval_ranking": 35
+  },
+  "rows_by_type": {
+    "ambiguous": 5,
+    "out_of_domain": 5,
+    "unanswerable": 5,
+    "difficult_retrieval": 6,
+    "straightforward_factual": 8,
+    "conceptual": 16,
+    "paraphrase": 5
+  },
+  "related_question_groups": 42,
+  "quality_gate_blockers": [
+    "All 50 cases require human validation of question, expected behavior, passages, and relevance judgments.",
+    "Question candidates derived from AI-assisted FAQs require review against source passages.",
+    "This split is a source-document-held-out candidate set; it has not been independently reviewed."
+  ],
+  "protocol": "Source groups are reserved from all supervised positive and negative training passages. Related paraphrases remain flagged for grouped human review. Abstention probes are evaluated separately from retrieval ranking.",
+  "candidate_generation_method": "Top five passages ranked within the designated held-out source documents using offline local embeddings and expected-answer lexical coverage; automated ordering is not a relevance judgment.",
+  "candidate_embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "candidate_embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "all_relevance_judgments_pending": true
+}

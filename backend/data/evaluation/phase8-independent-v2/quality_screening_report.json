@@ -1,0 +1,1521 @@
+{
+  "dataset_id": "orbitiq-phase8-independent-evaluation-v2",
+  "method": "offline local embeddings and lexical coverage; no provider calls and no human decisions",
+  "all_50_expected_answers_inspected": true,
+  "record_audit": [
+    {
+      "record_id": "ambiguous:01",
+      "status": "abstention_case_no_expected_answer",
+      "candidate_count": 0,
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "ambiguous:02",
+      "status": "abstention_case_no_expected_answer",
+      "candidate_count": 0,
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "ambiguous:03",
+      "status": "abstention_case_no_expected_answer",
+      "candidate_count": 0,
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "ambiguous:04",
+      "status": "abstention_case_no_expected_answer",
+      "candidate_count": 0,
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "ambiguous:05",
+      "status": "abstention_case_no_expected_answer",
+      "candidate_count": 0,
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "out_of_domain:01",
+      "status": "abstention_case_no_expected_answer",
+      "candidate_count": 0,
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "out_of_domain:02",
+      "status": "abstention_case_no_expected_answer",
+      "candidate_count": 0,
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "out_of_domain:03",
+      "status": "abstention_case_no_expected_answer",
+      "candidate_count": 0,
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "out_of_domain:04",
+      "status": "abstention_case_no_expected_answer",
+      "candidate_count": 0,
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "out_of_domain:05",
+      "status": "abstention_case_no_expected_answer",
+      "candidate_count": 0,
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "unanswerable:01",
+      "status": "abstention_case_no_expected_answer",
+      "candidate_count": 0,
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "unanswerable:02",
+      "status": "abstention_case_no_expected_answer",
+      "candidate_count": 0,
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "unanswerable:03",
+      "status": "abstention_case_no_expected_answer",
+      "candidate_count": 0,
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "unanswerable:04",
+      "status": "abstention_case_no_expected_answer",
+      "candidate_count": 0,
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "unanswerable:05",
+      "status": "abstention_case_no_expected_answer",
+      "candidate_count": 0,
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "difficult:nasa-earth-now-dashboard",
+      "question": "What should analysts consider when applying near-real-time satellite observations to disaster response or agriculture?",
+      "expected_answer": "Expedited satellite products can help responders monitor hazards such as fires or floods and understand changing conditions. They complement other information and are not a substitute for local observations or official warnings. NASA describes these observations as expedited products for time-sensitive monitoring and decision support. Analysts should consult the product documentation for its processing level, uncertainty, and intended use before drawing quantitative conclusions. Satellite measurements can help monitor vegetation, water use, and crop conditions over large areas. Farmers and water managers can use these observations alongside local measurements and other information when planning irrigation or assessing conditions.",
+      "source_document_ids": [
+        "nasa-earth-now-dashboard"
+      ],
+      "candidate_count": 2,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-earth-now-dashboard-001",
+          "score": 0.5313,
+          "answer_cosine": 0.6541,
+          "question_cosine": 0.596,
+          "answer_lexical_coverage": 0.2931
+        },
+        {
+          "chunk_id": "nasa-earth-now-dashboard-002",
+          "score": 0.3251,
+          "answer_cosine": 0.3824,
+          "question_cosine": 0.3844,
+          "answer_lexical_coverage": 0.1897
+        }
+      ],
+      "best_score": 0.5313,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-075",
+      "question": "What kinds of information are shown in NASA's Earth Now dashboard?",
+      "expected_answer": "The dashboard presents satellite observations of Earth features such as land, ecosystems, water, air temperature, and climate-related conditions. The observations can support monitoring and research applications.",
+      "source_document_ids": [
+        "nasa-earth-now-dashboard"
+      ],
+      "candidate_count": 2,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-earth-now-dashboard-001",
+          "score": 0.6947,
+          "answer_cosine": 0.712,
+          "question_cosine": 0.6131,
+          "answer_lexical_coverage": 0.7368
+        },
+        {
+          "chunk_id": "nasa-earth-now-dashboard-002",
+          "score": 0.3936,
+          "answer_cosine": 0.4782,
+          "question_cosine": 0.3349,
+          "answer_lexical_coverage": 0.3158
+        }
+      ],
+      "best_score": 0.6947,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-076",
+      "question": "How can near-real-time satellite observations help disaster response?",
+      "expected_answer": "Expedited satellite products can help responders monitor hazards such as fires or floods and understand changing conditions. They complement other information and are not a substitute for local observations or official warnings.",
+      "source_document_ids": [
+        "nasa-earth-now-dashboard"
+      ],
+      "candidate_count": 2,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-earth-now-dashboard-001",
+          "score": 0.5173,
+          "answer_cosine": 0.5478,
+          "question_cosine": 0.5615,
+          "answer_lexical_coverage": 0.4348
+        },
+        {
+          "chunk_id": "nasa-earth-now-dashboard-002",
+          "score": 0.306,
+          "answer_cosine": 0.3143,
+          "question_cosine": 0.3451,
+          "answer_lexical_coverage": 0.2609
+        }
+      ],
+      "best_score": 0.5173,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-077",
+      "question": "Why should analysts check how a near-real-time satellite product was processed?",
+      "expected_answer": "NASA describes these observations as expedited products for time-sensitive monitoring and decision support. Analysts should consult the product documentation for its processing level, uncertainty, and intended use before drawing quantitative conclusions.",
+      "source_document_ids": [
+        "nasa-earth-now-dashboard"
+      ],
+      "candidate_count": 2,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-earth-now-dashboard-001",
+          "score": 0.4977,
+          "answer_cosine": 0.5869,
+          "question_cosine": 0.5025,
+          "answer_lexical_coverage": 0.36
+        },
+        {
+          "chunk_id": "nasa-earth-now-dashboard-002",
+          "score": 0.2785,
+          "answer_cosine": 0.3276,
+          "question_cosine": 0.2843,
+          "answer_lexical_coverage": 0.2
+        }
+      ],
+      "best_score": 0.4977,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-078",
+      "question": "How can Earth observations support agriculture?",
+      "expected_answer": "Satellite measurements can help monitor vegetation, water use, and crop conditions over large areas. Farmers and water managers can use these observations alongside local measurements and other information when planning irrigation or assessing conditions.",
+      "source_document_ids": [
+        "nasa-earth-now-dashboard"
+      ],
+      "candidate_count": 2,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-earth-now-dashboard-001",
+          "score": 0.458,
+          "answer_cosine": 0.6042,
+          "question_cosine": 0.4718,
+          "answer_lexical_coverage": 0.2273
+        },
+        {
+          "chunk_id": "nasa-earth-now-dashboard-002",
+          "score": 0.3487,
+          "answer_cosine": 0.3876,
+          "question_cosine": 0.3153,
+          "answer_lexical_coverage": 0.3182
+        }
+      ],
+      "best_score": 0.458,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "paraphrase:phase3-faq-075",
+      "question": "What information about Earth does NASA's Earth Now dashboard display?",
+      "expected_answer": "The dashboard presents satellite observations of Earth features such as land, ecosystems, water, air temperature, and climate-related conditions. The observations can support monitoring and research applications.",
+      "source_document_ids": [
+        "nasa-earth-now-dashboard"
+      ],
+      "candidate_count": 2,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-earth-now-dashboard-001",
+          "score": 0.694,
+          "answer_cosine": 0.712,
+          "question_cosine": 0.6102,
+          "answer_lexical_coverage": 0.7368
+        },
+        {
+          "chunk_id": "nasa-earth-now-dashboard-002",
+          "score": 0.3965,
+          "answer_cosine": 0.4782,
+          "question_cosine": 0.3463,
+          "answer_lexical_coverage": 0.3158
+        }
+      ],
+      "best_score": 0.694,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "difficult:nasa-launch",
+      "question": "How do launch-site location and launch-window timing affect mission planning?",
+      "expected_answer": "A launch site contributes to the energy and direction available for a launch. Earth's rotation and the site's latitude can help or constrain the velocity needed to reach a chosen orbit or trajectory. A launch window identifies times when a vehicle can depart and still meet the required target geometry and trajectory. The window depends on orbital positions and mission constraints, not just weather at the launch site.",
+      "source_document_ids": [
+        "nasa-launch"
+      ],
+      "candidate_count": 5,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-launch-012",
+          "score": 0.5399,
+          "answer_cosine": 0.5975,
+          "question_cosine": 0.5013,
+          "answer_lexical_coverage": 0.4857
+        },
+        {
+          "chunk_id": "nasa-launch-001",
+          "score": 0.5031,
+          "answer_cosine": 0.6471,
+          "question_cosine": 0.5048,
+          "answer_lexical_coverage": 0.2857
+        },
+        {
+          "chunk_id": "nasa-launch-013",
+          "score": 0.4958,
+          "answer_cosine": 0.5537,
+          "question_cosine": 0.5408,
+          "answer_lexical_coverage": 0.3714
+        },
+        {
+          "chunk_id": "nasa-launch-011",
+          "score": 0.4187,
+          "answer_cosine": 0.4915,
+          "question_cosine": 0.3443,
+          "answer_lexical_coverage": 0.3714
+        },
+        {
+          "chunk_id": "nasa-launch-016",
+          "score": 0.3755,
+          "answer_cosine": 0.4869,
+          "question_cosine": 0.454,
+          "answer_lexical_coverage": 0.1429
+        }
+      ],
+      "best_score": 0.5399,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-051",
+      "question": "What happens during a spacecraft launch?",
+      "expected_answer": "A launch vehicle provides powered flight to raise a spacecraft above the atmosphere and accelerate it. After the final stage shuts down and separates, the spacecraft continues along its trajectory in free fall.",
+      "source_document_ids": [
+        "nasa-launch"
+      ],
+      "candidate_count": 5,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-launch-001",
+          "score": 0.588,
+          "answer_cosine": 0.6271,
+          "question_cosine": 0.623,
+          "answer_lexical_coverage": 0.5
+        },
+        {
+          "chunk_id": "nasa-launch-016",
+          "score": 0.5168,
+          "answer_cosine": 0.581,
+          "question_cosine": 0.6396,
+          "answer_lexical_coverage": 0.3182
+        },
+        {
+          "chunk_id": "nasa-launch-017",
+          "score": 0.4574,
+          "answer_cosine": 0.5373,
+          "question_cosine": 0.5898,
+          "answer_lexical_coverage": 0.2273
+        },
+        {
+          "chunk_id": "nasa-launch-002",
+          "score": 0.4209,
+          "answer_cosine": 0.4742,
+          "question_cosine": 0.4482,
+          "answer_lexical_coverage": 0.3182
+        },
+        {
+          "chunk_id": "nasa-launch-011",
+          "score": 0.4167,
+          "answer_cosine": 0.4951,
+          "question_cosine": 0.3937,
+          "answer_lexical_coverage": 0.3182
+        }
+      ],
+      "best_score": 0.588,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-052",
+      "question": "Why can a launch site's location affect a mission?",
+      "expected_answer": "A launch site contributes to the energy and direction available for a launch. Earth's rotation and the site's latitude can help or constrain the velocity needed to reach a chosen orbit or trajectory.",
+      "source_document_ids": [
+        "nasa-launch"
+      ],
+      "candidate_count": 5,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-launch-011",
+          "score": 0.5213,
+          "answer_cosine": 0.5855,
+          "question_cosine": 0.3959,
+          "answer_lexical_coverage": 0.5294
+        },
+        {
+          "chunk_id": "nasa-launch-012",
+          "score": 0.4929,
+          "answer_cosine": 0.5347,
+          "question_cosine": 0.4444,
+          "answer_lexical_coverage": 0.4706
+        },
+        {
+          "chunk_id": "nasa-launch-001",
+          "score": 0.4822,
+          "answer_cosine": 0.6061,
+          "question_cosine": 0.4144,
+          "answer_lexical_coverage": 0.3529
+        },
+        {
+          "chunk_id": "nasa-launch-013",
+          "score": 0.4354,
+          "answer_cosine": 0.4567,
+          "question_cosine": 0.4253,
+          "answer_lexical_coverage": 0.4118
+        },
+        {
+          "chunk_id": "nasa-launch-016",
+          "score": 0.337,
+          "answer_cosine": 0.4279,
+          "question_cosine": 0.3659,
+          "answer_lexical_coverage": 0.1765
+        }
+      ],
+      "best_score": 0.5213,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-053",
+      "question": "Why are launch windows important?",
+      "expected_answer": "A launch window identifies times when a vehicle can depart and still meet the required target geometry and trajectory. The window depends on orbital positions and mission constraints, not just weather at the launch site.",
+      "source_document_ids": [
+        "nasa-launch"
+      ],
+      "candidate_count": 5,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-launch-012",
+          "score": 0.5194,
+          "answer_cosine": 0.52,
+          "question_cosine": 0.4559,
+          "answer_lexical_coverage": 0.5714
+        },
+        {
+          "chunk_id": "nasa-launch-013",
+          "score": 0.4553,
+          "answer_cosine": 0.5443,
+          "question_cosine": 0.3272,
+          "answer_lexical_coverage": 0.4286
+        },
+        {
+          "chunk_id": "nasa-launch-001",
+          "score": 0.4144,
+          "answer_cosine": 0.5303,
+          "question_cosine": 0.4173,
+          "answer_lexical_coverage": 0.2381
+        },
+        {
+          "chunk_id": "nasa-launch-016",
+          "score": 0.379,
+          "answer_cosine": 0.4497,
+          "question_cosine": 0.4207,
+          "answer_lexical_coverage": 0.2381
+        },
+        {
+          "chunk_id": "nasa-launch-011",
+          "score": 0.3099,
+          "answer_cosine": 0.3186,
+          "question_cosine": 0.2661,
+          "answer_lexical_coverage": 0.3333
+        }
+      ],
+      "best_score": 0.5194,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-054",
+      "question": "Why do rockets carry oxidizer?",
+      "expected_answer": "A rocket carries both fuel and oxidizer, so combustion can occur without relying on oxygen from the surrounding atmosphere. That allows rocket propulsion to work in the near-vacuum of space.",
+      "source_document_ids": [
+        "nasa-launch"
+      ],
+      "candidate_count": 5,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-launch-002",
+          "score": 0.4042,
+          "answer_cosine": 0.5122,
+          "question_cosine": 0.4422,
+          "answer_lexical_coverage": 0.2105
+        },
+        {
+          "chunk_id": "nasa-launch-008",
+          "score": 0.3345,
+          "answer_cosine": 0.4341,
+          "question_cosine": 0.3041,
+          "answer_lexical_coverage": 0.2105
+        },
+        {
+          "chunk_id": "nasa-launch-009",
+          "score": 0.2743,
+          "answer_cosine": 0.3151,
+          "question_cosine": 0.214,
+          "answer_lexical_coverage": 0.2632
+        },
+        {
+          "chunk_id": "nasa-launch-010",
+          "score": 0.256,
+          "answer_cosine": 0.3189,
+          "question_cosine": 0.2605,
+          "answer_lexical_coverage": 0.1579
+        },
+        {
+          "chunk_id": "nasa-launch-003",
+          "score": 0.2422,
+          "answer_cosine": 0.2642,
+          "question_cosine": 0.2406,
+          "answer_lexical_coverage": 0.2105
+        }
+      ],
+      "best_score": 0.4042,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "paraphrase:phase3-faq-051",
+      "question": "What are the main events in a spacecraft launch?",
+      "expected_answer": "A launch vehicle provides powered flight to raise a spacecraft above the atmosphere and accelerate it. After the final stage shuts down and separates, the spacecraft continues along its trajectory in free fall.",
+      "source_document_ids": [
+        "nasa-launch"
+      ],
+      "candidate_count": 5,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-launch-001",
+          "score": 0.583,
+          "answer_cosine": 0.6271,
+          "question_cosine": 0.6034,
+          "answer_lexical_coverage": 0.5
+        },
+        {
+          "chunk_id": "nasa-launch-016",
+          "score": 0.4928,
+          "answer_cosine": 0.581,
+          "question_cosine": 0.5434,
+          "answer_lexical_coverage": 0.3182
+        },
+        {
+          "chunk_id": "nasa-launch-017",
+          "score": 0.4218,
+          "answer_cosine": 0.5373,
+          "question_cosine": 0.4474,
+          "answer_lexical_coverage": 0.2273
+        },
+        {
+          "chunk_id": "nasa-launch-007",
+          "score": 0.4087,
+          "answer_cosine": 0.4375,
+          "question_cosine": 0.4108,
+          "answer_lexical_coverage": 0.3636
+        },
+        {
+          "chunk_id": "nasa-launch-002",
+          "score": 0.4005,
+          "answer_cosine": 0.4742,
+          "question_cosine": 0.3665,
+          "answer_lexical_coverage": 0.3182
+        }
+      ],
+      "best_score": 0.583,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "difficult:nasa-spacecraft-classification",
+      "question": "How do orbiters, landers, rovers, sample-return missions, and space observatories differ in their roles?",
+      "expected_answer": "A flyby spacecraft passes a target during a brief encounter and gathers observations as it goes by. An orbiter enters a path around the target, allowing observations over a longer period. A lander reaches a body's surface and conducts investigations from its landing location. A rover is a surface vehicle that can move between locations to investigate a wider area. A sample-return mission collects material at a target and includes a way to deliver that material back to Earth for laboratory analysis. A space observatory is a spacecraft whose instruments observe astronomical objects or phenomena. Operating above Earth's atmosphere can provide access to observations that the atmosphere absorbs or distorts.",
+      "source_document_ids": [
+        "nasa-spacecraft-classification"
+      ],
+      "candidate_count": 5,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-spacecraft-classification-006",
+          "score": 0.4464,
+          "answer_cosine": 0.5636,
+          "question_cosine": 0.4616,
+          "answer_lexical_coverage": 0.2581
+        },
+        {
+          "chunk_id": "nasa-spacecraft-classification-004",
+          "score": 0.4411,
+          "answer_cosine": 0.5494,
+          "question_cosine": 0.4851,
+          "answer_lexical_coverage": 0.2419
+        },
+        {
+          "chunk_id": "nasa-spacecraft-classification-002",
+          "score": 0.42,
+          "answer_cosine": 0.5841,
+          "question_cosine": 0.4737,
+          "answer_lexical_coverage": 0.129
+        },
+        {
+          "chunk_id": "nasa-spacecraft-classification-001",
+          "score": 0.4062,
+          "answer_cosine": 0.5367,
+          "question_cosine": 0.5233,
+          "answer_lexical_coverage": 0.1129
+        },
+        {
+          "chunk_id": "nasa-spacecraft-classification-003",
+          "score": 0.3921,
+          "answer_cosine": 0.5491,
+          "question_cosine": 0.4056,
+          "answer_lexical_coverage": 0.1452
+        }
+      ],
+      "best_score": 0.4464,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "difficult:nasa-spacecraft-navigation",
+      "question": "How do reference trajectories, orbit determination, and path corrections work together in spacecraft navigation?",
+      "expected_answer": "A mission reference trajectory is the planned path used as a baseline for navigation. Flight teams compare observations with that plan to estimate where a spacecraft is and how its path is changing. Orbit determination is the process of estimating a spacecraft's trajectory from tracking and other measurements. The estimate supports decisions about whether a course adjustment is needed. Navigation teams estimate the spacecraft's path and plan propulsive maneuvers when needed. The maneuver changes the spacecraft's velocity so its later trajectory moves closer to the mission plan.",
+      "source_document_ids": [
+        "nasa-spacecraft-navigation"
+      ],
+      "candidate_count": 5,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-spacecraft-navigation-001",
+          "score": 0.6101,
+          "answer_cosine": 0.6765,
+          "question_cosine": 0.6828,
+          "answer_lexical_coverage": 0.45
+        },
+        {
+          "chunk_id": "nasa-spacecraft-navigation-003",
+          "score": 0.5665,
+          "answer_cosine": 0.6479,
+          "question_cosine": 0.5896,
+          "answer_lexical_coverage": 0.425
+        },
+        {
+          "chunk_id": "nasa-spacecraft-navigation-002",
+          "score": 0.5632,
+          "answer_cosine": 0.6827,
+          "question_cosine": 0.6338,
+          "answer_lexical_coverage": 0.325
+        },
+        {
+          "chunk_id": "nasa-spacecraft-navigation-004",
+          "score": 0.5041,
+          "answer_cosine": 0.5781,
+          "question_cosine": 0.5559,
+          "answer_lexical_coverage": 0.35
+        },
+        {
+          "chunk_id": "nasa-spacecraft-navigation-015",
+          "score": 0.4879,
+          "answer_cosine": 0.6239,
+          "question_cosine": 0.5585,
+          "answer_lexical_coverage": 0.225
+        }
+      ],
+      "best_score": 0.6101,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "difficult:nasa-tdrs",
+      "question": "How do NASA relay satellites help low-orbit missions send information between spacecraft and Earth?",
+      "expected_answer": "TDRS spacecraft relay signals between low Earth orbit missions and ground stations, helping those missions maintain near-continuous communications with Earth. A spacecraft in low Earth orbit moves beyond the horizon of an individual ground antenna. Relay satellites extend the communications path so missions can transmit data through more of each orbit. TDRS receives signals from a spacecraft and relays them to ground antennas, and can carry commands in the reverse direction. The relay spacecraft work as part of a larger space and ground communications network.",
+      "source_document_ids": [
+        "nasa-tdrs"
+      ],
+      "candidate_count": 2,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-tdrs-001",
+          "score": 0.7048,
+          "answer_cosine": 0.8144,
+          "question_cosine": 0.7113,
+          "answer_lexical_coverage": 0.5349
+        },
+        {
+          "chunk_id": "nasa-tdrs-002",
+          "score": 0.4721,
+          "answer_cosine": 0.6353,
+          "question_cosine": 0.4659,
+          "answer_lexical_coverage": 0.2326
+        }
+      ],
+      "best_score": 0.7048,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-005",
+      "question": "What is the purpose of NASA's Tracking and Data Relay Satellites?",
+      "expected_answer": "TDRS spacecraft relay signals between low Earth orbit missions and ground stations, helping those missions maintain near-continuous communications with Earth.",
+      "source_document_ids": [
+        "nasa-tdrs"
+      ],
+      "candidate_count": 2,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-tdrs-001",
+          "score": 0.7502,
+          "answer_cosine": 0.7799,
+          "question_cosine": 0.6793,
+          "answer_lexical_coverage": 0.7647
+        },
+        {
+          "chunk_id": "nasa-tdrs-002",
+          "score": 0.4757,
+          "answer_cosine": 0.6484,
+          "question_cosine": 0.4534,
+          "answer_lexical_coverage": 0.2353
+        }
+      ],
+      "best_score": 0.7502,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-006",
+      "question": "Why do low Earth orbit spacecraft use data relay satellites?",
+      "expected_answer": "A spacecraft in low Earth orbit moves beyond the horizon of an individual ground antenna. Relay satellites extend the communications path so missions can transmit data through more of each orbit.",
+      "source_document_ids": [
+        "nasa-tdrs"
+      ],
+      "candidate_count": 2,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-tdrs-001",
+          "score": 0.6874,
+          "answer_cosine": 0.7095,
+          "question_cosine": 0.709,
+          "answer_lexical_coverage": 0.6364
+        },
+        {
+          "chunk_id": "nasa-tdrs-002",
+          "score": 0.4278,
+          "answer_cosine": 0.5207,
+          "question_cosine": 0.5011,
+          "answer_lexical_coverage": 0.2273
+        }
+      ],
+      "best_score": 0.6874,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-007",
+      "question": "Which NASA missions have used TDRS communications?",
+      "expected_answer": "NASA identifies the International Space Station and Hubble Space Telescope among the low Earth orbit missions supported by TDRS.",
+      "source_document_ids": [
+        "nasa-tdrs"
+      ],
+      "candidate_count": 2,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-tdrs-001",
+          "score": 0.6519,
+          "answer_cosine": 0.6037,
+          "question_cosine": 0.578,
+          "answer_lexical_coverage": 0.7857
+        },
+        {
+          "chunk_id": "nasa-tdrs-002",
+          "score": 0.6008,
+          "answer_cosine": 0.653,
+          "question_cosine": 0.6277,
+          "answer_lexical_coverage": 0.5
+        }
+      ],
+      "best_score": 0.6519,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-008",
+      "question": "How does a TDRS relay network connect a spacecraft to Earth?",
+      "expected_answer": "TDRS receives signals from a spacecraft and relays them to ground antennas, and can carry commands in the reverse direction. The relay spacecraft work as part of a larger space and ground communications network.",
+      "source_document_ids": [
+        "nasa-tdrs"
+      ],
+      "candidate_count": 2,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-tdrs-001",
+          "score": 0.6475,
+          "answer_cosine": 0.6917,
+          "question_cosine": 0.6781,
+          "answer_lexical_coverage": 0.5556
+        },
+        {
+          "chunk_id": "nasa-tdrs-002",
+          "score": 0.4874,
+          "answer_cosine": 0.567,
+          "question_cosine": 0.5958,
+          "answer_lexical_coverage": 0.2778
+        }
+      ],
+      "best_score": 0.6475,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-009",
+      "question": "What is the difference between a flyby spacecraft and an orbiter?",
+      "expected_answer": "A flyby spacecraft passes a target during a brief encounter and gathers observations as it goes by. An orbiter enters a path around the target, allowing observations over a longer period.",
+      "source_document_ids": [
+        "nasa-spacecraft-classification"
+      ],
+      "candidate_count": 5,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-spacecraft-classification-002",
+          "score": 0.4314,
+          "answer_cosine": 0.5523,
+          "question_cosine": 0.5313,
+          "answer_lexical_coverage": 0.1667
+        },
+        {
+          "chunk_id": "nasa-spacecraft-classification-001",
+          "score": 0.4041,
+          "answer_cosine": 0.5009,
+          "question_cosine": 0.4481,
+          "answer_lexical_coverage": 0.2222
+        },
+        {
+          "chunk_id": "nasa-spacecraft-classification-003",
+          "score": 0.3107,
+          "answer_cosine": 0.3648,
+          "question_cosine": 0.3861,
+          "answer_lexical_coverage": 0.1667
+        },
+        {
+          "chunk_id": "nasa-spacecraft-classification-007",
+          "score": 0.2633,
+          "answer_cosine": 0.3649,
+          "question_cosine": 0.2629,
+          "answer_lexical_coverage": 0.1111
+        },
+        {
+          "chunk_id": "nasa-spacecraft-classification-004",
+          "score": 0.2568,
+          "answer_cosine": 0.3274,
+          "question_cosine": 0.3045,
+          "answer_lexical_coverage": 0.1111
+        }
+      ],
+      "best_score": 0.4314,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-010",
+      "question": "How does a lander differ from a rover?",
+      "expected_answer": "A lander reaches a body's surface and conducts investigations from its landing location. A rover is a surface vehicle that can move between locations to investigate a wider area.",
+      "source_document_ids": [
+        "nasa-spacecraft-classification"
+      ],
+      "candidate_count": 5,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-spacecraft-classification-004",
+          "score": 0.4697,
+          "answer_cosine": 0.4845,
+          "question_cosine": 0.442,
+          "answer_lexical_coverage": 0.4706
+        },
+        {
+          "chunk_id": "nasa-spacecraft-classification-006",
+          "score": 0.3646,
+          "answer_cosine": 0.4178,
+          "question_cosine": 0.3532,
+          "answer_lexical_coverage": 0.2941
+        },
+        {
+          "chunk_id": "nasa-spacecraft-classification-005",
+          "score": 0.3296,
+          "answer_cosine": 0.3675,
+          "question_cosine": 0.3041,
+          "answer_lexical_coverage": 0.2941
+        },
+        {
+          "chunk_id": "nasa-spacecraft-classification-001",
+          "score": 0.2267,
+          "answer_cosine": 0.3623,
+          "question_cosine": 0.2546,
+          "answer_lexical_coverage": 0.0
+        },
+        {
+          "chunk_id": "nasa-spacecraft-classification-002",
+          "score": 0.2071,
+          "answer_cosine": 0.2941,
+          "question_cosine": 0.2284,
+          "answer_lexical_coverage": 0.0588
+        }
+      ],
+      "best_score": 0.4697,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-011",
+      "question": "What does a sample-return mission do?",
+      "expected_answer": "A sample-return mission collects material at a target and includes a way to deliver that material back to Earth for laboratory analysis.",
+      "source_document_ids": [
+        "nasa-spacecraft-classification"
+      ],
+      "candidate_count": 5,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-spacecraft-classification-004",
+          "score": 0.308,
+          "answer_cosine": 0.3875,
+          "question_cosine": 0.2575,
+          "answer_lexical_coverage": 0.2308
+        },
+        {
+          "chunk_id": "nasa-spacecraft-classification-006",
+          "score": 0.2992,
+          "answer_cosine": 0.3328,
+          "question_cosine": 0.2283,
+          "answer_lexical_coverage": 0.3077
+        },
+        {
+          "chunk_id": "nasa-spacecraft-classification-005",
+          "score": 0.2876,
+          "answer_cosine": 0.3208,
+          "question_cosine": 0.2958,
+          "answer_lexical_coverage": 0.2308
+        },
+        {
+          "chunk_id": "nasa-spacecraft-classification-003",
+          "score": 0.2848,
+          "answer_cosine": 0.3692,
+          "question_cosine": 0.2902,
+          "answer_lexical_coverage": 0.1538
+        },
+        {
+          "chunk_id": "nasa-spacecraft-classification-002",
+          "score": 0.2676,
+          "answer_cosine": 0.2942,
+          "question_cosine": 0.2641,
+          "answer_lexical_coverage": 0.2308
+        }
+      ],
+      "best_score": 0.308,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-012",
+      "question": "What is a space observatory?",
+      "expected_answer": "A space observatory is a spacecraft whose instruments observe astronomical objects or phenomena. Operating above Earth's atmosphere can provide access to observations that the atmosphere absorbs or distorts.",
+      "source_document_ids": [
+        "nasa-spacecraft-classification"
+      ],
+      "candidate_count": 5,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-spacecraft-classification-006",
+          "score": 0.4905,
+          "answer_cosine": 0.4965,
+          "question_cosine": 0.535,
+          "answer_lexical_coverage": 0.4444
+        },
+        {
+          "chunk_id": "nasa-spacecraft-classification-007",
+          "score": 0.4659,
+          "answer_cosine": 0.5488,
+          "question_cosine": 0.5422,
+          "answer_lexical_coverage": 0.2778
+        },
+        {
+          "chunk_id": "nasa-spacecraft-classification-003",
+          "score": 0.3891,
+          "answer_cosine": 0.4929,
+          "question_cosine": 0.4027,
+          "answer_lexical_coverage": 0.2222
+        },
+        {
+          "chunk_id": "nasa-spacecraft-classification-002",
+          "score": 0.3641,
+          "answer_cosine": 0.463,
+          "question_cosine": 0.4231,
+          "answer_lexical_coverage": 0.1667
+        },
+        {
+          "chunk_id": "nasa-spacecraft-classification-004",
+          "score": 0.339,
+          "answer_cosine": 0.4082,
+          "question_cosine": 0.3544,
+          "answer_lexical_coverage": 0.2222
+        }
+      ],
+      "best_score": 0.4905,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-021",
+      "question": "What is a mission reference trajectory?",
+      "expected_answer": "A mission reference trajectory is the planned path used as a baseline for navigation. Flight teams compare observations with that plan to estimate where a spacecraft is and how its path is changing.",
+      "source_document_ids": [
+        "nasa-spacecraft-navigation"
+      ],
+      "candidate_count": 5,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-spacecraft-navigation-001",
+          "score": 0.6108,
+          "answer_cosine": 0.6287,
+          "question_cosine": 0.6055,
+          "answer_lexical_coverage": 0.5882
+        },
+        {
+          "chunk_id": "nasa-spacecraft-navigation-002",
+          "score": 0.5788,
+          "answer_cosine": 0.6103,
+          "question_cosine": 0.5814,
+          "answer_lexical_coverage": 0.5294
+        },
+        {
+          "chunk_id": "nasa-spacecraft-navigation-003",
+          "score": 0.5199,
+          "answer_cosine": 0.5498,
+          "question_cosine": 0.525,
+          "answer_lexical_coverage": 0.4706
+        },
+        {
+          "chunk_id": "nasa-spacecraft-navigation-013",
+          "score": 0.4876,
+          "answer_cosine": 0.5564,
+          "question_cosine": 0.5254,
+          "answer_lexical_coverage": 0.3529
+        },
+        {
+          "chunk_id": "nasa-spacecraft-navigation-015",
+          "score": 0.4791,
+          "answer_cosine": 0.5551,
+          "question_cosine": 0.5643,
+          "answer_lexical_coverage": 0.2941
+        }
+      ],
+      "best_score": 0.6108,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-022",
+      "question": "What does orbit determination mean?",
+      "expected_answer": "Orbit determination is the process of estimating a spacecraft's trajectory from tracking and other measurements. The estimate supports decisions about whether a course adjustment is needed.",
+      "source_document_ids": [
+        "nasa-spacecraft-navigation"
+      ],
+      "candidate_count": 5,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-spacecraft-navigation-003",
+          "score": 0.5534,
+          "answer_cosine": 0.5978,
+          "question_cosine": 0.5021,
+          "answer_lexical_coverage": 0.5294
+        },
+        {
+          "chunk_id": "nasa-spacecraft-navigation-015",
+          "score": 0.5113,
+          "answer_cosine": 0.5735,
+          "question_cosine": 0.5189,
+          "answer_lexical_coverage": 0.4118
+        },
+        {
+          "chunk_id": "nasa-spacecraft-navigation-004",
+          "score": 0.4875,
+          "answer_cosine": 0.512,
+          "question_cosine": 0.4636,
+          "answer_lexical_coverage": 0.4706
+        },
+        {
+          "chunk_id": "nasa-spacecraft-navigation-002",
+          "score": 0.4784,
+          "answer_cosine": 0.5841,
+          "question_cosine": 0.5092,
+          "answer_lexical_coverage": 0.2941
+        },
+        {
+          "chunk_id": "nasa-spacecraft-navigation-001",
+          "score": 0.4707,
+          "answer_cosine": 0.5526,
+          "question_cosine": 0.4645,
+          "answer_lexical_coverage": 0.3529
+        }
+      ],
+      "best_score": 0.5534,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-023",
+      "question": "How can a spacecraft correct its flight path?",
+      "expected_answer": "Navigation teams estimate the spacecraft's path and plan propulsive maneuvers when needed. The maneuver changes the spacecraft's velocity so its later trajectory moves closer to the mission plan.",
+      "source_document_ids": [
+        "nasa-spacecraft-navigation"
+      ],
+      "candidate_count": 5,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-spacecraft-navigation-001",
+          "score": 0.6018,
+          "answer_cosine": 0.6367,
+          "question_cosine": 0.6294,
+          "answer_lexical_coverage": 0.5263
+        },
+        {
+          "chunk_id": "nasa-spacecraft-navigation-004",
+          "score": 0.5352,
+          "answer_cosine": 0.6258,
+          "question_cosine": 0.5091,
+          "answer_lexical_coverage": 0.4211
+        },
+        {
+          "chunk_id": "nasa-spacecraft-navigation-003",
+          "score": 0.5295,
+          "answer_cosine": 0.542,
+          "question_cosine": 0.511,
+          "answer_lexical_coverage": 0.5263
+        },
+        {
+          "chunk_id": "nasa-spacecraft-navigation-005",
+          "score": 0.4908,
+          "answer_cosine": 0.5606,
+          "question_cosine": 0.4488,
+          "answer_lexical_coverage": 0.4211
+        },
+        {
+          "chunk_id": "nasa-spacecraft-navigation-002",
+          "score": 0.49,
+          "answer_cosine": 0.5602,
+          "question_cosine": 0.5095,
+          "answer_lexical_coverage": 0.3684
+        }
+      ],
+      "best_score": 0.6018,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-024",
+      "question": "Why are tracking measurements interpreted in a reference frame?",
+      "expected_answer": "Measurements describe motion relative to observers and reference directions. Navigation teams use defined reference frames and models so observations can be combined into a consistent trajectory estimate.",
+      "source_document_ids": [
+        "nasa-spacecraft-navigation"
+      ],
+      "candidate_count": 5,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-spacecraft-navigation-007",
+          "score": 0.479,
+          "answer_cosine": 0.5489,
+          "question_cosine": 0.4227,
+          "answer_lexical_coverage": 0.4211
+        },
+        {
+          "chunk_id": "nasa-spacecraft-navigation-003",
+          "score": 0.3917,
+          "answer_cosine": 0.4937,
+          "question_cosine": 0.3625,
+          "answer_lexical_coverage": 0.2632
+        },
+        {
+          "chunk_id": "nasa-spacecraft-navigation-012",
+          "score": 0.3749,
+          "answer_cosine": 0.4843,
+          "question_cosine": 0.375,
+          "answer_lexical_coverage": 0.2105
+        },
+        {
+          "chunk_id": "nasa-spacecraft-navigation-015",
+          "score": 0.3712,
+          "answer_cosine": 0.4226,
+          "question_cosine": 0.4716,
+          "answer_lexical_coverage": 0.2105
+        },
+        {
+          "chunk_id": "nasa-spacecraft-navigation-010",
+          "score": 0.3588,
+          "answer_cosine": 0.4732,
+          "question_cosine": 0.3939,
+          "answer_lexical_coverage": 0.1579
+        }
+      ],
+      "best_score": 0.479,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "paraphrase:phase3-faq-005",
+      "question": "What role do NASA Tracking and Data Relay Satellites serve?",
+      "expected_answer": "TDRS spacecraft relay signals between low Earth orbit missions and ground stations, helping those missions maintain near-continuous communications with Earth.",
+      "source_document_ids": [
+        "nasa-tdrs"
+      ],
+      "candidate_count": 2,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-tdrs-001",
+          "score": 0.7589,
+          "answer_cosine": 0.7799,
+          "question_cosine": 0.714,
+          "answer_lexical_coverage": 0.7647
+        },
+        {
+          "chunk_id": "nasa-tdrs-002",
+          "score": 0.4888,
+          "answer_cosine": 0.6484,
+          "question_cosine": 0.5058,
+          "answer_lexical_coverage": 0.2353
+        }
+      ],
+      "best_score": 0.7589,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "paraphrase:phase3-faq-009",
+      "question": "How do a flyby spacecraft and an orbiter differ in their mission paths?",
+      "expected_answer": "A flyby spacecraft passes a target during a brief encounter and gathers observations as it goes by. An orbiter enters a path around the target, allowing observations over a longer period.",
+      "source_document_ids": [
+        "nasa-spacecraft-classification"
+      ],
+      "candidate_count": 5,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-spacecraft-classification-002",
+          "score": 0.4216,
+          "answer_cosine": 0.5523,
+          "question_cosine": 0.4923,
+          "answer_lexical_coverage": 0.1667
+        },
+        {
+          "chunk_id": "nasa-spacecraft-classification-001",
+          "score": 0.4044,
+          "answer_cosine": 0.5009,
+          "question_cosine": 0.4492,
+          "answer_lexical_coverage": 0.2222
+        },
+        {
+          "chunk_id": "nasa-spacecraft-classification-003",
+          "score": 0.2938,
+          "answer_cosine": 0.3648,
+          "question_cosine": 0.3183,
+          "answer_lexical_coverage": 0.1667
+        },
+        {
+          "chunk_id": "nasa-spacecraft-classification-007",
+          "score": 0.2594,
+          "answer_cosine": 0.3649,
+          "question_cosine": 0.2473,
+          "answer_lexical_coverage": 0.1111
+        },
+        {
+          "chunk_id": "nasa-spacecraft-classification-004",
+          "score": 0.2449,
+          "answer_cosine": 0.3274,
+          "question_cosine": 0.2572,
+          "answer_lexical_coverage": 0.1111
+        }
+      ],
+      "best_score": 0.4216,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "difficult:nasa-magnetosphere",
+      "question": "How does the magnetosphere respond to solar wind, and why is it not an impermeable shield?",
+      "expected_answer": "The magnetosphere is the region around Earth shaped by the planet's magnetic field and its interaction with the solar wind. It deflects much of the incoming solar material, while allowing some energy and particles to enter. No. It provides substantial protection from the solar wind, but it is permeable: energy and particles can enter and produce auroras and other space-weather effects. The solar wind compresses the magnetic field on Earth's dayside and stretches it into a long tail on the nightside. The structure changes as solar-wind conditions change.",
+      "source_document_ids": [
+        "nasa-magnetosphere"
+      ],
+      "candidate_count": 3,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-magnetosphere-001",
+          "score": 0.5693,
+          "answer_cosine": 0.6979,
+          "question_cosine": 0.5574,
+          "answer_lexical_coverage": 0.3864
+        },
+        {
+          "chunk_id": "nasa-magnetosphere-002",
+          "score": 0.4517,
+          "answer_cosine": 0.5426,
+          "question_cosine": 0.4484,
+          "answer_lexical_coverage": 0.3182
+        },
+        {
+          "chunk_id": "nasa-magnetosphere-003",
+          "score": 0.1957,
+          "answer_cosine": 0.233,
+          "question_cosine": 0.2271,
+          "answer_lexical_coverage": 0.1136
+        }
+      ],
+      "best_score": 0.5693,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-099",
+      "question": "What is Earth's magnetosphere?",
+      "expected_answer": "The magnetosphere is the region around Earth shaped by the planet's magnetic field and its interaction with the solar wind. It deflects much of the incoming solar material, while allowing some energy and particles to enter.",
+      "source_document_ids": [
+        "nasa-magnetosphere"
+      ],
+      "candidate_count": 3,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-magnetosphere-001",
+          "score": 0.6298,
+          "answer_cosine": 0.654,
+          "question_cosine": 0.6329,
+          "answer_lexical_coverage": 0.5909
+        },
+        {
+          "chunk_id": "nasa-magnetosphere-002",
+          "score": 0.5088,
+          "answer_cosine": 0.5681,
+          "question_cosine": 0.5217,
+          "answer_lexical_coverage": 0.4091
+        },
+        {
+          "chunk_id": "nasa-magnetosphere-003",
+          "score": 0.2519,
+          "answer_cosine": 0.2665,
+          "question_cosine": 0.3098,
+          "answer_lexical_coverage": 0.1818
+        }
+      ],
+      "best_score": 0.6298,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-100",
+      "question": "Is Earth's magnetosphere an impermeable shield?",
+      "expected_answer": "No. It provides substantial protection from the solar wind, but it is permeable: energy and particles can enter and produce auroras and other space-weather effects.",
+      "source_document_ids": [
+        "nasa-magnetosphere"
+      ],
+      "candidate_count": 3,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-magnetosphere-001",
+          "score": 0.5054,
+          "answer_cosine": 0.4803,
+          "question_cosine": 0.5923,
+          "answer_lexical_coverage": 0.4706
+        },
+        {
+          "chunk_id": "nasa-magnetosphere-002",
+          "score": 0.3985,
+          "answer_cosine": 0.3455,
+          "question_cosine": 0.4073,
+          "answer_lexical_coverage": 0.4706
+        },
+        {
+          "chunk_id": "nasa-magnetosphere-003",
+          "score": 0.2381,
+          "answer_cosine": 0.3069,
+          "question_cosine": 0.2589,
+          "answer_lexical_coverage": 0.1176
+        }
+      ],
+      "best_score": 0.5054,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-101",
+      "question": "How does the solar wind shape Earth's magnetosphere?",
+      "expected_answer": "The solar wind compresses the magnetic field on Earth's dayside and stretches it into a long tail on the nightside. The structure changes as solar-wind conditions change.",
+      "source_document_ids": [
+        "nasa-magnetosphere"
+      ],
+      "candidate_count": 3,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-magnetosphere-001",
+          "score": 0.4623,
+          "answer_cosine": 0.4928,
+          "question_cosine": 0.5621,
+          "answer_lexical_coverage": 0.3333
+        },
+        {
+          "chunk_id": "nasa-magnetosphere-002",
+          "score": 0.4342,
+          "answer_cosine": 0.4269,
+          "question_cosine": 0.4886,
+          "answer_lexical_coverage": 0.4
+        },
+        {
+          "chunk_id": "nasa-magnetosphere-003",
+          "score": 0.1488,
+          "answer_cosine": 0.1665,
+          "question_cosine": 0.2156,
+          "answer_lexical_coverage": 0.0667
+        }
+      ],
+      "best_score": 0.4623,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "faq:phase3-faq-102",
+      "question": "Why do scientists monitor the magnetosphere?",
+      "expected_answer": "Changes in the magnetosphere can affect satellites, navigation, communications, and power infrastructure. Monitoring it helps researchers understand space weather and improve forecasts of its effects.",
+      "source_document_ids": [
+        "nasa-magnetosphere"
+      ],
+      "candidate_count": 3,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-magnetosphere-001",
+          "score": 0.5195,
+          "answer_cosine": 0.5718,
+          "question_cosine": 0.5152,
+          "answer_lexical_coverage": 0.4444
+        },
+        {
+          "chunk_id": "nasa-magnetosphere-002",
+          "score": 0.4179,
+          "answer_cosine": 0.5,
+          "question_cosine": 0.5048,
+          "answer_lexical_coverage": 0.2222
+        },
+        {
+          "chunk_id": "nasa-magnetosphere-003",
+          "score": 0.2413,
+          "answer_cosine": 0.2933,
+          "question_cosine": 0.3707,
+          "answer_lexical_coverage": 0.0556
+        }
+      ],
+      "best_score": 0.5195,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    },
+    {
+      "record_id": "paraphrase:phase3-faq-099",
+      "question": "What is the name for the region surrounding Earth that interacts with solar wind?",
+      "expected_answer": "The magnetosphere is the region around Earth shaped by the planet's magnetic field and its interaction with the solar wind. It deflects much of the incoming solar material, while allowing some energy and particles to enter.",
+      "source_document_ids": [
+        "nasa-magnetosphere"
+      ],
+      "candidate_count": 3,
+      "candidate_scores": [
+        {
+          "chunk_id": "nasa-magnetosphere-001",
+          "score": 0.5675,
+          "answer_cosine": 0.654,
+          "question_cosine": 0.384,
+          "answer_lexical_coverage": 0.5909
+        },
+        {
+          "chunk_id": "nasa-magnetosphere-002",
+          "score": 0.4611,
+          "answer_cosine": 0.5681,
+          "question_cosine": 0.3309,
+          "answer_lexical_coverage": 0.4091
+        },
+        {
+          "chunk_id": "nasa-magnetosphere-003",
+          "score": 0.2441,
+          "answer_cosine": 0.2665,
+          "question_cosine": 0.2784,
+          "answer_lexical_coverage": 0.1818
+        }
+      ],
+      "best_score": 0.5675,
+      "expected_answer_screening": "needs_human_validation",
+      "human_review_status": "pending"
+    }
+  ],
+  "related_question_pairs": [
+    {
+      "record_id_a": "difficult:nasa-earth-now-dashboard",
+      "record_id_b": "faq:phase3-faq-076",
+      "cosine_similarity": 0.8256,
+      "previously_same_group": false
+    },
+    {
+      "record_id_a": "faq:phase3-faq-075",
+      "record_id_b": "paraphrase:phase3-faq-075",
+      "cosine_similarity": 0.9177,
+      "previously_same_group": true
+    },
+    {
+      "record_id_a": "difficult:nasa-tdrs",
+      "record_id_b": "faq:phase3-faq-006",
+      "cosine_similarity": 0.7805,
+      "previously_same_group": false
+    },
+    {
+      "record_id_a": "faq:phase3-faq-005",
+      "record_id_b": "paraphrase:phase3-faq-005",
+      "cosine_similarity": 0.9175,
+      "previously_same_group": true
+    },
+    {
+      "record_id_a": "faq:phase3-faq-009",
+      "record_id_b": "paraphrase:phase3-faq-009",
+      "cosine_similarity": 0.8522,
+      "previously_same_group": true
+    },
+    {
+      "record_id_a": "difficult:nasa-magnetosphere",
+      "record_id_b": "faq:phase3-faq-100",
+      "cosine_similarity": 0.7803,
+      "previously_same_group": false
+    },
+    {
+      "record_id_a": "faq:phase3-faq-099",
+      "record_id_b": "faq:phase3-faq-101",
+      "cosine_similarity": 0.8128,
+      "previously_same_group": false
+    }
+  ],
+  "all_human_reviews_pending": true
+}
